@@ -33,6 +33,21 @@ const definitions: Array<[string,string,string,string,string]> = [
  ['Which monosaccharides form lactose?','Galactose + glucose','Glucose + fructose','Glucose + glucose','Fructose + fructose'],
  ['What are the three components of a nucleotide?','오탄당, 질소 염기, 인산기','아미노산, 지방산, 인산기','포도당, 아미노기, 금속 이온','지방산, 글리세롤, 염기'],
  ['What are the complementary DNA base pairs?','A–T와 G–C','A–C와 G–T','A–G와 C–T','A–U와 G–C'],
+ ['What is the correct name for the structure called 3-methyl-4-isopropylpentane?','2,3,4-Trimethylhexane','2,3,4-Trimethylpentane','3,4-Dimethylheptane','2-Isopropyl-3-methylpentane'],
+ ['What is the systematic name of [Co(NH₃)₅Cl]Cl?','Pentaamminechlorocobalt(II) chloride','Pentaamminechlorocobalt(III) chloride','Pentaamminecobalt(II) dichloride','Pentaaquachlorocobalt(II) chloride'],
+ ['What is the metal oxidation state in [Fe(en)₂(NO₂)₂]₂SO₄?','+3','+2','+1','+4'],
+ ['What is the metal oxidation state in [Pt(NH₃)₃Br(NO₂)Cl]Cl?','+4','+2','+3','+5'],
+ ['What is the formula for triamminebromoplatinum(II) chloride?','[Pt(NH₃)₃Br]Cl','[Pt(NH₃)₃Br]Cl₂','[Pt(NH₃)₃Br₂]Cl','[Pt(NH₃)₃Cl]Br₂'],
+ ['What is the formula for aquatricarbonylplatinum(II) bromide?','[Pt(H₂O)(CO)₃]Br₂','[Pt(H₂O)(CO)₃]Br','[Pt(H₂O)₃(CO)]Br₂','[Pt(H₂O)(CO)₃Br₂]Br'],
+ ['For which listed ion does high spin have two more unpaired electrons than low spin: Fe²⁺, Fe³⁺, Cr²⁺ or Zn²⁺?','Cr²⁺','Fe²⁺','Fe³⁺','Zn²⁺'],
+ ['What is the name and classification of CH₃CH(OH)CH₂CH₃?','Butan-2-ol, secondary','Butan-1-ol, primary','Butan-2-ol, tertiary','Butan-1-ol, secondary'],
+ ['What is the name and classification of ClCH₂CH₂CH₂OH?','3-Chloropropan-1-ol, primary','1-Chloropropan-3-ol, tertiary','3-Chloropropan-2-ol, secondary','2-Chloropropan-1-ol, primary'],
+ ['Which has alkene cis–trans isomers: 2,3-dimethyl-2-butene or 3-methyl-2-pentene?','3-Methyl-2-pentene','2,3-Dimethyl-2-butene','둘 다 가능','둘 다 불가능'],
+ ['Which may have no sp² carbon: aldehyde, ketone, alcohol or alkene?','Alcohol','Aldehyde','Ketone','Alkene'],
+ ['Which is chiral: dichloromethane, 2-chloropropane, 2-chlorobutane or 3-chloropentane?','2-Chlorobutane','Dichloromethane','2-Chloropropane','3-Chloropentane'],
+ ['What are the three isomers of C₂H₂Br₂?','1,1-형과 cis·trans 1,2-형','1,1-형의 cis·trans와 1,2-형','1,1-형과 1,2-형 두 개뿐','cis·trans 1,2-형 두 개뿐'],
+ ['How many sequences are possible if 20 distinct amino acids each occur once in a 20-residue peptide?','20!','20²','20','2²⁰'],
+ ['How does ribose differ from 2-deoxyribose at the 2′ carbon?','Ribose는 2′-OH, 2-deoxyribose는 2′-H','Ribose는 2′-H, 2-deoxyribose는 2′-OH','두 당은 2′ 탄소의 치환기가 같다','Ribose에 2′ 탄소가 없다'],
 ];
 export const quizItems:QuizItem[] = definitions.map(([question,correct,...wrong])=>{const card=cards.find(c=>c.question===question);if(!card) throw new Error(`Quiz card missing: ${question}`);return {card,correct,choices:[correct,...wrong]};});
 export function shuffle<T>(items:T[]):T[]{const out=[...items];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}return out;}

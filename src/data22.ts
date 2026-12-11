@@ -97,7 +97,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.1 알케인|16|보통|What is an isopropyl group?|isopropyl기의 구조는?|Isopropyl (propan-2-yl): –CH(CH₃)₂. 가운데 탄소를 통해 주사슬에 결합한다.
 22.1 알케인|16|보통|What is a tert-butyl group?|tert-butyl기의 구조는?|tert-Butyl (1,1-dimethylethyl): –C(CH₃)₃. 중앙 탄소가 주사슬에 결합한다.
 22.1 알케인|19|보통|Which methylheptanes are distinct constitutional isomers of C₈H₁₈?|C₈H₁₈ 중 methylheptane으로 이름 붙이는 서로 다른 구조 이성질체는?|Methylheptanes: 2-methylheptane, 3-methylheptane, 4-methylheptane. 번호가 더 큰 대응 구조는 사슬을 거꾸로 번호 매기면 같다.
-22.1 알케인|21|보통|What is the correct name for the structure called 3-methyl-4-isopropylpentane?|3-methyl-4-isopropylpentane으로 잘못 부른 구조의 올바른 이름은?|2,3,4-Trimethylpentane: 같은 길이의 주사슬 후보 중 치환기가 더 많은 사슬을 선택한다.
+22.1 알케인|21|보통|What is the correct name for the structure called 3-methyl-4-isopropylpentane?|3-methyl-4-isopropylpentane으로 잘못 부른 구조의 올바른 이름은?|2,3,4-Trimethylhexane: 가장 긴 연속 탄소 사슬은 5개가 아니라 6개이며, 번호를 작은 쪽부터 매기면 methyl 치환기가 2, 3, 4번에 있다. 이전 카드의 trimethylpentane 답은 잘못된 것으로 수정했다.
 22.1 알케인|30|보통|What is the balanced equation for complete combustion of butane?|뷰테인의 완전 연소 반응식은?|Combustion: 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.
 22.2 알켄과 알카인|25|높음|Why does propene not have cis–trans isomers?|프로펜에는 왜 cis–trans 이성질체가 없는가?|Propene: 말단 이중결합 탄소에 같은 H 두 개가 결합해 geometric isomerism의 조건을 만족하지 않는다.
 22.2 알켄과 알카인|29|보통|Why is cis-1,2-dichloroethane not a valid fixed geometric isomer name?|cis-1,2-dichloroethane을 고정된 기하 이성질체 이름으로 쓸 수 없는 이유는?|Ethane has a C–C single bond: 단일 결합이 회전하므로 이 경우 구별 가능한 고정 cis/trans 이성질체가 아니다.
@@ -132,4 +132,57 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.5 고분자|69-71|높음|How do you derive an addition-polymer repeat unit from a vinyl monomer?|비닐 단량체에서 첨가 중합체 반복 단위를 어떻게 구하는가?|Vinyl polymer repeat unit: CH₂=CH–R의 π 결합을 열고 두 탄소에 사슬 연결을 표시해 [–CH₂–CH(R)–]ₙ로 쓴다. R은 곁사슬로 남는다. 예: R = Cl이면 PVC다.
 22.5 고분자|76-77|높음|Why is nylon classified as a polyamide?|나일론이 폴리아마이드로 분류되는 이유는?|Nylon is a polyamide: 반복 단위가 연결될 때 주사슬에 –C(=O)–NH– amide 결합이 반복된다. Diamine과 dicarboxylic acid의 축합이 대표적인 형성 경로다.
 22.6 천연 고분자|111-112|높음|How do anomers differ from enantiomers?|아노머와 거울상 이성질체의 차이는?|Anomers는 고리형 당의 anomeric carbon 배치만 다른 diastereomers다. Enantiomers는 서로 겹치지 않는 거울상 전체가 한 쌍이다. α-D-glucose와 β-D-glucose는 enantiomers가 아니다.
-22.6 천연 고분자|119-120|높음|Why do humans digest starch more readily than cellulose?|사람이 셀룰로스보다 녹말을 잘 소화하는 이유는?|Starch는 주로 α-glycosidic bonds, cellulose는 β(1→4) bonds로 연결된다. 사람의 소화 효소는 전자의 결합을 분해하지만 cellulose의 β(1→4) 결합을 효율적으로 분해하지 못한다.`;
+22.6 천연 고분자|119-120|높음|Why do humans digest starch more readily than cellulose?|사람이 셀룰로스보다 녹말을 잘 소화하는 이유는?|Starch는 주로 α-glycosidic bonds, cellulose는 β(1→4) bonds로 연결된다. 사람의 소화 효소는 전자의 결합을 분해하지만 cellulose의 β(1→4) 결합을 효율적으로 분해하지 못한다.
+22.1 알케인|18|보통|What is the condensed structure of 4-ethyl-3,5-dimethylnonane?|4-ethyl-3,5-dimethylnonane의 축약 구조식은?|CH₃CH₂CH(CH₃)CH(CH₂CH₃)CH(CH₃)CH₂CH₂CH₂CH₃. 9개 탄소의 주사슬에서 3·5번에 methyl, 4번에 ethyl이 결합한다.
+22.1 알케인|18|보통|What is the condensed structure of 4-tert-butylheptane?|4-tert-butylheptane의 축약 구조식은?|CH₃CH₂CH₂CH[C(CH₃)₃]CH₂CH₂CH₃. Heptane의 4번 탄소에 tert-butyl의 중심 탄소가 결합한다.
+22.1 알케인|20|보통|What is the name of cyclohexane with isopropyl and methyl groups at positions 1 and 3?|1,3 위치에 isopropyl과 methyl이 달린 cyclohexane의 이름은?|1-Isopropyl-3-methylcyclohexane. 교안의 isopropyl 관용명을 알파벳순으로 쓰면 i가 m보다 먼저다. 계통 치환기명 propan-2-yl을 쓰면 1-methyl-3-(propan-2-yl)cyclohexane으로 쓸 수 있다. 입체배치는 그림에 지정되지 않았다.
+22.1 알케인|20|보통|What is the name of cyclobutane with adjacent ethyl and propyl groups?|인접한 두 탄소에 ethyl과 propyl이 달린 cyclobutane의 이름은?|1-Ethyl-2-propylcyclobutane. 양쪽 번호가 1,2로 같을 때 알파벳순으로 앞선 ethyl에 1을 준다. 입체배치는 지정되지 않았다.
+22.1 알케인|22|보통|Which name is valid: 3,4-dichloropentane, cis-1,3-dimethylpropane or 2-bromo-1-chloro-4,4-diethyloctane?|교안의 세 명칭 중 올바른 것은?|2-Bromo-1-chloro-4,4-diethyloctane. 첫 명칭은 번호를 반대쪽에서 매겨 2,3-dichloropentane이 되고, 둘째는 고정된 cis/trans를 갖는 고리나 이중결합이 없다.
+22.1 알케인|22|보통|Which has the lowest boiling point: methane, ethane, propane or butane?|methane, ethane, propane, butane 중 끓는점이 가장 낮은 것은?|Methane: 네 분자 중 크기와 분극성이 가장 작아 London dispersion forces가 가장 약하다.
+22.2 알켄과 알카인|27|보통|What is the name of CH₃CH₂CH(CH₃)CH=CHCH₃ with the larger carbon substituents on opposite sides?|CH₃CH₂CH(CH₃)CH=CHCH₃에서 큰 탄소 치환기가 반대쪽인 이성질체의 이름은?| (E)-4-Methylhex-2-ene: 이중결합을 포함한 가장 긴 6탄소 사슬에 가까운 쪽부터 번호를 매긴다. 각 이중결합 탄소의 우선순위가 높은 탄소기가 서로 반대쪽이다.
+22.2 알켄과 알카인|27|보통|What is the name of CH₃CH₂C≡CCH(CH₂CH₃)CH₂CH₃?|CH₃CH₂C≡CCH(CH₂CH₃)CH₂CH₃의 이름은?|5-Ethylhept-3-yne: 삼중결합을 포함한 7탄소 주사슬의 삼중결합에 3번, ethyl 치환기에 5번을 준다.
+22.2 알켄과 알카인|28|보통|What is the name of CH₃CH=CHCH(CH₃)CH₂CH₃?|CH₃CH=CHCH(CH₃)CH₂CH₃의 이름은?|4-Methylhex-2-ene: 이중결합이 포함된 6탄소 사슬을 선택하면 이중결합은 2번, methyl은 4번이다. 입체배치가 명시되지 않았으므로 E/Z는 지정하지 않는다.
+22.2 알켄과 알카인|28|보통|What is the name of CH₃CH₂CH(CH₃)CH=CHCH(CH₃)CH₃?|CH₃CH₂CH(CH₃)CH=CHCH(CH₃)CH₃의 이름은?|2,5-Dimethylhept-3-ene: 오른쪽에서 번호를 매기면 이중결합 위치가 3이고 methyl기가 2번과 5번이다.
+22.2 알켄과 알카인|29|보통|What are the three isomers of C₂H₂Br₂?|C₂H₂Br₂의 이성질체 세 가지는?|1,1-Dibromoethene, cis-1,2-dibromoethene, trans-1,2-dibromoethene. 1,1형은 한 탄소에 Br 두 개가 있어 cis/trans를 만들지 않는다.
+22.4 작용기|49|보통|What is the name and classification of CH₃CH(OH)CH₂CH₃?|CH₃CH(OH)CH₂CH₃의 이름과 알코올 분류는?|Butan-2-ol is secondary: OH가 결합한 2번 탄소가 다른 탄소 두 개와 결합한다.
+22.4 작용기|49|보통|What is the name and classification of ClCH₂CH₂CH₂OH?|ClCH₂CH₂CH₂OH의 이름과 알코올 분류는?|3-Chloropropan-1-ol is primary: OH가 결합한 탄소가 다른 탄소 한 개와 결합한다. OH에 낮은 번호를 준다.
+22.4 작용기|49|보통|What is the name and classification of CH₃C(OH)(CH₃)CH₂CH₂CH₂CH₂Br?|CH₃C(OH)(CH₃)CH₂CH₂CH₂CH₂Br의 이름과 분류는?|6-Bromo-2-methylhexan-2-ol is tertiary: OH가 결합한 2번 탄소에 탄소기가 셋 결합한다.
+22.4 작용기|61|보통|Which has alkene cis–trans isomers: 2,3-dimethyl-2-butene or 3-methyl-2-pentene?|2,3-dimethyl-2-butene과 3-methyl-2-pentene 중 기하 이성질체가 가능한 것은?|3-Methylpent-2-ene: 양쪽 이중결합 탄소에 서로 다른 두 치환기가 있다. 2,3-dimethylbut-2-ene은 각 이중결합 탄소에 같은 methyl기가 둘이다.
+22.4 작용기|62|보통|Which may have no sp² carbon: aldehyde, ketone, alcohol or alkene?|aldehyde, ketone, alcohol, alkene 중 sp² 탄소가 없어도 되는 것은?|Alcohol: 예를 들어 methanol의 탄소는 sp³다. aldehyde와 ketone의 carbonyl 탄소 및 alkene의 이중결합 탄소는 보통 sp²다.
+22.4 작용기|62|보통|Which functional groups all have C=O: ester, aldehyde and ketone?|ester, aldehyde, ketone은 모두 어떤 결합을 갖는가?|Carbonyl C=O: 에스터, 알데하이드, 케톤 모두 carbonyl group을 포함한다.
+22.4 작용기|64|보통|Which is chiral: dichloromethane, 2-chloropropane, 2-chlorobutane or 3-chloropentane?|dichloromethane, 2-chloropropane, 2-chlorobutane, 3-chloropentane 중 키랄 분자는?|2-Chlorobutane: Cl이 붙은 탄소에 H, Cl, methyl, ethyl 네 가지가 결합한다. 다른 선택지는 그 탄소에 같은 치환기가 반복된다.
+22.5 고분자|71-72|보통|What are combination and disproportionation in radical polymerization?|자유 라디칼 중합의 combination과 disproportionation 종결은?|Combination은 두 라디칼 사슬이 결합해 하나가 된다. Disproportionation은 H 이동으로 한 사슬은 포화 말단, 다른 사슬은 불포화 말단이 된다.
+22.5 고분자|74-75|보통|What is the role of butyllithium in the lecture's acrylonitrile polymerization?|교안의 acrylonitrile 중합에서 butyllithium의 역할은?|Butyllithium is an initiator: 탄소 중심의 음이온성 활성 말단을 만들어 acrylonitrile의 연쇄 중합을 시작한다.
+22.5 고분자|78-80|보통|How do excess phenol and excess formaldehyde affect the phenol–formaldehyde product?|phenol 또는 formaldehyde 과량이 phenol–formaldehyde 생성물에 미치는 영향은?|Excess phenol under acid conditions gives relatively linear novolac; excess formaldehyde can form multifunctional methylol intermediates and cross-linked phenolic resin such as Bakelite.
+22.6 천연 고분자|109|보통|How many sequences are possible if 20 distinct amino acids each occur once in a 20-residue peptide?|서로 다른 아미노산 20종을 각각 한 번씩 쓰는 20개 잔기 펩타이드의 서열 수는?|20! = 2,432,902,008,176,640,000가지. 20개의 서로 다른 잔기를 각각 한 번씩 나열하는 순열이다. 교안은 사용 조건을 명확히 하지 않으므로 반복 가능 여부를 문제에서 확인한다.
+22.6 천연 고분자|112|보통|Does having four chiral centers mean a molecule has four enantiomers?|키랄 중심 네 개가 있으면 거울상 이성질체가 네 개인가?|No: 네 독립적 키랄 중심은 최대 2⁴ = 16개의 stereoisomers를 만들 수 있다. 각 특정 키랄 분자의 enantiomer는 거울상 한 분자다. 교안의 해당 표현은 각 중심의 두 배치와 enantiomer를 구분해야 한다.
+22.6 천연 고분자|112|보통|Are D-glucose, D-galactose and D-mannose the only sugars found in nature?|D-glucose, D-galactose, D-mannose만 자연에서 발견되는 당인가?|No: fructose와 ribose 등도 자연에 존재한다. 교안 112쪽의 세 가지가 자연에서 발견되는 유일한 형태라는 표현은 지나친 일반화다.
+22.6 천연 고분자|114|보통|How does the Fischer projection of D-galactose differ from D-glucose?|D-galactose와 D-glucose의 Fischer 투영식은 어떻게 다른가?|D-Galactose is the C4 epimer of D-glucose: 열린 사슬에서 C4의 OH 방향만 반대다. 교안 113쪽의 취소선 그림보다 114쪽 수정 그림을 적용한다.
+22.6 천연 고분자|117|보통|Is sucrose hydrolyzed by an enzyme in human saliva?|사람의 침 속 효소가 sucrose를 가수분해하는가?|Sucrase hydrolyzes sucrose in the small intestine. 교안 117쪽은 saliva의 효소라고 하나 사람의 소화에서는 소장 솔가장자리 sucrase가 sucrose를 glucose와 fructose로 분해한다.
+22.6 천연 고분자|122|보통|How does ribose differ from 2-deoxyribose at the 2′ carbon?|ribose와 2-deoxyribose는 2′ 탄소에서 어떻게 다른가?|Ribose has a 2′-OH; 2-deoxyribose has H at that position. 따라서 DNA의 당은 RNA의 당보다 산소 원자 하나가 적다.
+22.6 천연 고분자|128|보통|What do the DNA coding-strand triplets CCC, GAA and GTA encode?|DNA coding strand의 CCC, GAA, GTA는 각각 어떤 아미노산을 지정하는가?|CCC → proline, GAA → glutamic acid, GTA → valine. DNA coding strand의 T를 U로 바꾸면 mRNA codon이 된다. DNA template strand를 주면 먼저 상보 전사를 해야 한다.
+22.6 천연 고분자|96,99|보통|What is the side chain of glycine?|glycine의 곁사슬은?|Glycine (Gly, G): R = H. α-탄소에 H가 두 개 있어 일반적인 단백질 아미노산 중 비키랄이다.
+22.6 천연 고분자|96,99|보통|What is the side chain of alanine?|alanine의 곁사슬은?|Alanine (Ala, A): R = –CH₃. 비극성 methyl 곁사슬이다.
+22.6 천연 고분자|96,99|보통|What is the side chain of valine?|valine의 곁사슬은?|Valine (Val, V): R = –CH(CH₃)₂. 가지 친 비극성 곁사슬이다.
+22.6 천연 고분자|96,99|보통|What is the side chain of leucine?|leucine의 곁사슬은?|Leucine (Leu, L): R = –CH₂–CH(CH₃)₂. 가지 친 비극성 곁사슬이다.
+22.6 천연 고분자|96,99|보통|What is the side chain of isoleucine?|isoleucine의 곁사슬은?|Isoleucine (Ile, I): R = –CH(CH₃)–CH₂–CH₃. 가지가 α-탄소에 인접한 탄소에서 시작한다.
+22.6 천연 고분자|96,99|보통|What is the side chain of methionine?|methionine의 곁사슬은?|Methionine (Met, M): R = –CH₂–CH₂–S–CH₃. 황을 포함한 thioether가 있다.
+22.6 천연 고분자|96,99|보통|What is the side chain of proline?|proline의 곁사슬은?|Proline (Pro, P): 곁사슬 –(CH₂)₃–이 아미노 질소에 다시 결합해 고리를 만든다. 따라서 일반적인 독립 –NH₂형으로 그리면 안 된다.
+22.6 천연 고분자|96,99|보통|What is the side chain of phenylalanine?|phenylalanine의 곁사슬은?|Phenylalanine (Phe, F): R = –CH₂–C₆H₅. 방향족 phenyl 고리를 포함한다.
+22.6 천연 고분자|96,99|보통|What is the side chain of tyrosine?|tyrosine의 곁사슬은?|Tyrosine (Tyr, Y): R = –CH₂–C₆H₄–OH. 방향족 고리의 para 위치에 phenolic OH가 있다.
+22.6 천연 고분자|96,99|보통|What is the side chain of tryptophan?|tryptophan의 곁사슬은?|Tryptophan (Trp, W): R = –CH₂–indol-3-yl. 질소를 포함한 융합 방향족 indole 고리가 있다.
+22.6 천연 고분자|96,99|보통|What is the side chain of serine?|serine의 곁사슬은?|Serine (Ser, S): R = –CH₂OH. 극성 hydroxyl기를 포함한다.
+22.6 천연 고분자|96,99|보통|What is the side chain of threonine?|threonine의 곁사슬은?|Threonine (Thr, T): R = –CH(OH)–CH₃. hydroxyl기를 가진 가지 친 곁사슬이다.
+22.6 천연 고분자|96,99|보통|What is the side chain of cysteine?|cysteine의 곁사슬은?|Cysteine (Cys, C): R = –CH₂–SH. 두 cysteine의 thiol은 산화되어 disulfide bond를 만들 수 있다.
+22.6 천연 고분자|99|낮음|What is the side chain of selenocysteine?|selenocysteine의 곁사슬은?|Selenocysteine (Sec, U): 중성형 R = –CH₂–SeH. 교안 99쪽 표는 일반적으로 다루는 20종 외에 selenium을 포함한 이 아미노산도 표시한다.
+22.6 천연 고분자|96,99|보통|What is the side chain of asparagine?|asparagine의 곁사슬은?|Asparagine (Asn, N): R = –CH₂–CONH₂. 극성 amide기를 포함한다.
+22.6 천연 고분자|96,99|보통|What is the side chain of glutamine?|glutamine의 곁사슬은?|Glutamine (Gln, Q): R = –CH₂–CH₂–CONH₂. asparagine보다 CH₂ 하나가 더 있다.
+22.6 천연 고분자|96,99|보통|What is the side chain of aspartic acid?|aspartic acid의 곁사슬은?|Aspartic acid (Asp, D): 중성 산형 R = –CH₂–COOH. 생리적 pH에서는 곁사슬이 대체로 –CH₂–COO⁻다.
+22.6 천연 고분자|96,99|보통|What is the side chain of glutamic acid?|glutamic acid의 곁사슬은?|Glutamic acid (Glu, E): 중성 산형 R = –CH₂–CH₂–COOH. 생리적 pH에서는 곁사슬이 대체로 –CH₂–CH₂–COO⁻다.
+22.6 천연 고분자|96,99|보통|What is the side chain of lysine?|lysine의 곁사슬은?|Lysine (Lys, K): 중성형 R = –(CH₂)₄–NH₂. 생리적 pH에서는 말단이 주로 –NH₃⁺다.
+22.6 천연 고분자|96,99|보통|What is the side chain of arginine?|arginine의 곁사슬은?|Arginine (Arg, R): 중성형 R = –(CH₂)₃–NH–C(=NH)–NH₂. guanidino기는 생리적 pH에서 주로 양전하다.
+22.6 천연 고분자|96,99|보통|What is the side chain of histidine?|histidine의 곁사슬은?|Histidine (His, H): R = –CH₂–imidazolyl. imidazole 고리는 pH에 따라 양성자를 주고받을 수 있다.
+22.3 방향족 화합물|39|보통|How is a benzene ring numbered in 1-bromo-3-nitrobenzene?|1-bromo-3-nitrobenzene의 치환기 위치는?|1-Bromo-3-nitrobenzene: bromo와 nitro가 1,3 위치인 meta 이치환 벤젠이다. 같은 위치 번호 집합에서는 알파벳순 bromo에 1번을 준다.
+22.4 작용기|65|높음|Why is the boiling point of methanol much higher than that of ethane?|methanol의 끓는점이 ethane보다 훨씬 높은 이유는?|Hydrogen bonding: methanol의 O–H는 분자 간 수소 결합을 형성하지만 ethane은 분산력만 가진다. 비슷한 분자량이라도 끓는점 차이가 커진다.
+22.6 천연 고분자|104|보통|What is a random coil region in a protein?|단백질의 random coil 영역은?|Random coil: α-helix나 β-sheet처럼 규칙적으로 반복되지 않는 사슬 영역이다. 유연한 굽힘을 만들 수 있으며 무조건 기능이 없는 것은 아니다.
+22.6 천연 고분자|124|높음|What are the components of adenosine monophosphate (AMP)?|AMP를 이루는 세 성분은?|AMP: adenine 염기, ribose 당, 인산기 한 개로 이루어진 nucleotide이다. 해당 deoxy 형태에서는 당의 2′-OH가 2′-H로 바뀐다.`;
