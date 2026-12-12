@@ -23,7 +23,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.2 알켄과 알카인|33|높음|What happens in alkene hydrogenation?|알켄 수소화에서 무슨 일이 일어나는가?|Hydrogenation: H₂가 C=C에 첨가되어 알케인이 된다. Ni, Pd 또는 Pt 촉매를 사용한다.
 22.2 알켄과 알카인|34|높음|What happens in alkene halogenation?|알켄 할로젠화에서 무슨 일이 일어나는가?|Halogenation: X₂가 C=C에 첨가되어 인접한 탄소에 할로젠 두 원자가 결합한다.
 22.2 알켄과 알카인|29|보통|How many isomers does C₂H₂Br₂ have including cis and trans?|C₂H₂Br₂의 구조 및 기하 이성질체는 몇 개인가?|Three isomers: 1,1-dibromoethene, cis-1,2-dibromoethene, trans-1,2-dibromoethene.
-22.3 방향족 화합물|36|높음|What is the structure of benzene?|벤젠의 구조는?|Benzene: C₆H₆의 평면 육각 고리이며 각 탄소는 sp² 혼성이다. π 전자는 고리 전체에 비편재화된다.
+22.3 방향족 화합물|36|높음|What is the structure of benzene?|벤젠의 구조는?|Benzene: C₆H₆의 평면 육각 고리이며 각 탄소는 sp² 혼성이다. 결합각은 120°이며 π 전자는 고리 전체에 비편재화된다. 두 공명식은 같은 분자를 나타낸다.
 22.3 방향족 화합물|37|높음|What reaction is characteristic of benzene?|벤젠의 대표적인 반응은?|Aromatic substitution: π 전자 비편재화가 안정성을 주므로 수소가 다른 원자 또는 기로 치환되는 반응이 대표적이다.
 22.3 방향족 화합물|38|높음|What do ortho, meta and para mean?|ortho, meta, para 위치의 의미는?|Ortho (o-) = 1,2; meta (m-) = 1,3; para (p-) = 1,4 위치다.
 22.3 방향족 화합물|40|낮음|What are naphthalene, anthracene and phenanthrene?|나프탈렌, 안트라센, 페난트렌이란?|Polycyclic aromatic hydrocarbons: 여러 벤젠 고리가 융합된 방향족 화합물이다.
@@ -36,7 +36,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.4 작용기|50|높음|What is the structure of an ether?|에터의 구조는?|Ether: R–O–R′. 산소가 두 탄소기 사이에 결합한다.
 22.4 작용기|51-52|높음|What is the structure and suffix of an aldehyde?|알데하이드의 구조와 접미사는?|Aldehyde: R–CHO로 carbonyl carbon에 H가 결합하며 접미사는 -al이다.
 22.4 작용기|51-52|높음|What is the structure and suffix of a ketone?|케톤의 구조와 접미사는?|Ketone: R–C(=O)–R′로 carbonyl carbon이 두 탄소기에 결합하며 접미사는 -one이다.
-22.4 작용기|63-64|높음|What can primary alcohol oxidation produce?|1차 알코올의 산화 생성물은?|Primary alcohol oxidation: R–CH₂OH가 산화되면 R–CHO인 aldehyde를 만들고, 추가 산화가 일어나면 R–COOH인 carboxylic acid가 된다. 산화제와 조건에 따라 어느 단계에서 멈추는지가 달라진다.
+22.4 작용기|63-64|높음|What can primary alcohol oxidation produce?|1차 알코올의 산화 생성물은?|Primary alcohol oxidation: R–CH₂OH가 산화되면 R–CHO인 aldehyde를 만들고, 추가 산화가 일어나면 R–COOH인 carboxylic acid가 된다. 산화제와 조건에 따라 어느 단계에서 멈추는지가 달라진다. 64쪽 선택지에서는 첫 산화 생성물 aldehyde를 고른다.
 22.4 작용기|63|높음|What does secondary alcohol oxidation produce?|2차 알코올의 산화 생성물은?|Secondary alcohol oxidation: 일반적으로 ketone이 생성된다.
 22.4 작용기|54|높음|What is a carboxylic acid?|카복실산의 구조와 성질은?|Carboxylic acid: R–COOH이며 수용액에서 보통 weak acid로 작용한다. 접미사는 -oic acid다.
 22.4 작용기|55|높음|What is esterification?|에스터화란?|Esterification: carboxylic acid의 R–COOH와 alcohol의 R′–OH가 반응해 R–COO–R′와 H₂O를 만든다. 예: acetic acid + ethanol ⇌ ethyl acetate + water. 대표적인 산 촉매 반응은 가역적이다.
@@ -45,7 +45,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.4 작용기|58|높음|How are primary, secondary and tertiary amines classified?|아민의 1차, 2차, 3차 분류 기준은?|Amine classification: 질소에 직접 결합한 탄소기의 수가 각각 1, 2, 3개다.
 22.4 작용기|60|높음|What is the structure of an amide?|아마이드의 구조는?|Amide: R–C(=O)–NR′R″. 질소가 carbonyl carbon에 직접 결합한다.
 22.4 작용기|60|높음|How can an amide form from a carboxylic acid and an amine?|카복실산과 아민에서 아마이드가 어떻게 형성되는가?|Amide formation: 축합 시 water가 제거된다. 실제로는 염 형성이 경쟁하므로 가열이나 활성화가 필요할 수 있다.
-22.4 작용기|64|높음|What is a chiral carbon?|키랄 탄소란?|Chiral carbon: 일반적으로 서로 다른 네 치환기에 결합한 사면체 탄소다. 분자 전체의 대칭성도 광학 활성 판단에 필요하다.
+22.4 작용기|64|높음|What is a chiral carbon?|키랄 탄소란?|Chiral carbon: 일반적으로 서로 다른 네 치환기에 결합한 사면체 탄소다. 분자 전체의 대칭성도 광학 활성 판단에 필요하다. 순수한 한 거울상과 달리 racemic mixture는 광회전이 상쇄된다.
 22.5 고분자|69|높음|What are monomers and polymers?|단량체와 고분자란?|Monomer: 반복적으로 결합하는 작은 분자. Polymer: 많은 반복 단위로 이루어진 큰 분자다.
 22.5 고분자|69-70|높음|What is addition polymerization?|첨가 중합이란?|Addition polymerization: 불포화 monomer가 연쇄적으로 결합하며 반복 단위가 된다. 보통 작은 부산물이 생성되지 않는다.
 22.5 고분자|70-72|보통|What are the stages of free-radical polymerization?|자유 라디칼 중합의 단계는?|Free-radical polymerization: initiation, propagation, termination으로 진행한다.
@@ -64,7 +64,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.5 고분자|89|높음|What is syndiotactic polypropylene?|syndiotactic 폴리프로필렌이란?|Syndiotactic: 입체중심의 배열이 교대로 바뀌어 곁가지가 번갈아 배열된다.
 22.5 고분자|89|높음|What is atactic polypropylene?|atactic 폴리프로필렌이란?|Atactic: 입체중심의 배열이 불규칙하여 곁가지 배치가 무작위다.
 22.5 고분자|80|보통|What is Bakelite?|베이클라이트란?|Bakelite: phenol과 formaldehyde가 만드는 가교된 phenolic resin으로 초기 합성 플라스틱이다.
-22.5 고분자|91|보통|What monomers are represented in ABS?|ABS를 이루는 단량체는?|ABS: acrylonitrile, butadiene, styrene을 조합한 copolymer다.
+22.5 고분자|91|보통|What monomers are represented in ABS?|ABS를 이루는 단량체는?|ABS: acrylonitrile, butadiene, styrene을 조합한 copolymer다. 단단하고 충격에 강해 키보드와 조립 블록에 쓰인다.
 22.6 천연 고분자|94-95|높음|What is an α-amino acid?|α-아미노산이란?|α-Amino acid: amino group과 carboxyl group이 같은 α-carbon에 결합한 화합물이다.
 22.6 천연 고분자|94|높음|What is an amino-acid zwitterion?|아미노산의 쯔비터 이온이란?|Zwitterion: 중성 부근에서 일반적으로 –NH₃⁺와 –COO⁻를 함께 가진 형태다.
 22.6 천연 고분자|94|보통|Why is glycine achiral?|글라이신이 비키랄인 이유는?|Glycine: α-carbon에 수소가 두 개 결합해 네 치환기가 서로 다르지 않다.
@@ -101,9 +101,9 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.1 알케인|30|보통|What is the balanced equation for complete combustion of butane?|뷰테인의 완전 연소 반응식은?|Combustion: 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.
 22.2 알켄과 알카인|25|높음|Why does propene not have cis–trans isomers?|프로펜에는 왜 cis–trans 이성질체가 없는가?|Propene: 말단 이중결합 탄소에 같은 H 두 개가 결합해 geometric isomerism의 조건을 만족하지 않는다.
 22.2 알켄과 알카인|29|보통|Why is cis-1,2-dichloroethane not a valid fixed geometric isomer name?|cis-1,2-dichloroethane을 고정된 기하 이성질체 이름으로 쓸 수 없는 이유는?|Ethane has a C–C single bond: 단일 결합이 회전하므로 이 경우 구별 가능한 고정 cis/trans 이성질체가 아니다.
-22.3 방향족 화합물|41|보통|How many distinct tetramethylbenzene substitution patterns exist?|서로 다른 테트라메틸벤젠 치환 패턴은 몇 개인가?|Tetramethylbenzene has three patterns: 남은 두 수소의 상대 위치가 ortho, meta 또는 para다.
+22.3 방향족 화합물|41|보통|How many distinct tetramethylbenzene substitution patterns exist?|서로 다른 테트라메틸벤젠 치환 패턴은 몇 개인가?|Tetramethylbenzene has three patterns: 남은 두 수소의 상대 위치가 ortho, meta 또는 para다. 번호로 쓰면 1,2,3,4- / 1,2,3,5- / 1,2,4,5-의 세 가지다.
 22.4 작용기|45|보통|Why is methanol dangerous to ingest?|메탄올을 마시면 위험한 이유는?|Methanol is toxic: 체내 대사 산물이 시신경과 대사에 손상을 주어 실명 또는 사망을 일으킬 수 있다.
-22.4 작용기|46|보통|What are the products of glucose fermentation to ethanol?|포도당의 에탄올 발효 생성물은?|Fermentation: C₆H₁₂O₆ → 2 CH₃CH₂OH + 2 CO₂. 효모가 관여한다.
+22.4 작용기|46|보통|What are the products of glucose fermentation to ethanol?|포도당의 에탄올 발효 생성물은?|Fermentation: C₆H₁₂O₆ → 2 CH₃CH₂OH + 2 CO₂. 효모가 관여한다. 에탄올 농도가 높아지면 발효가 억제되어 더 높은 농도를 얻으려면 증류 등을 이용한다.
 22.4 작용기|46|보통|How is ethanol made industrially from ethene?|에텐에서 에탄올을 공업적으로 만드는 반응은?|Ethene hydration: CH₂=CH₂ + H₂O → CH₃CH₂OH. 산 촉매가 사용된다.
 22.4 작용기|51|높음|Which functional groups contain a carbonyl group?|어떤 작용기들이 카보닐기를 포함하는가?|Carbonyl-containing groups: aldehydes, ketones, carboxylic acids, esters, amides에는 C=O가 있다.
 22.4 작용기|55|보통|What are the products of acetic acid reacting with ethanol?|아세트산과 에탄올의 에스터화 생성물은?|Ethyl ethanoate (ethyl acetate) and water: CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O.
@@ -127,7 +127,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.6 천연 고분자|122|보통|How do a nucleoside and a nucleotide differ?|뉴클레오사이드와 뉴클레오타이드의 차이는?|Nucleoside = sugar + base; nucleotide = nucleoside + phosphate group(s).
 22.6 천연 고분자|123|높음|What forms the backbone of a DNA strand?|DNA 한 가닥의 골격은 무엇으로 이루어지는가?|Sugar–phosphate backbone: deoxyribose와 phosphate가 phosphodiester bonds로 반복 연결된다.
 22.6 천연 고분자|128|보통|What is a gene?|유전자란?|Gene: 기능성 산물을 만드는 데 필요한 정보를 담은 DNA의 구간이다. 교안은 단백질 정보를 가진 유전자를 예로 설명한다.
-22.1 알케인|13-15|높음|How do you name a branched alkane step by step?|가지 친 알케인을 명명하는 순서는?|Alkane nomenclature: ① 가장 긴 연속 사슬을 골라 parent name을 정한다 ② 첫 차이점에서 더 작은 번호 집합이 되도록 번호를 붙인다 ③ 치환기와 위치를 적는다 ④ di-, tri-를 제외한 치환기 이름의 알파벳순으로 정렬한다.
+22.1 알케인|13-15|높음|How do you name a branched alkane step by step?|가지 친 알케인을 명명하는 순서는?|Alkane nomenclature: ① 가장 긴 연속 사슬을 골라 parent name을 정한다 ② 첫 차이점에서 더 작은 번호 집합이 되도록 번호를 붙인다 ③ 치환기와 위치를 적는다 ④ di-, tri-를 제외한 치환기 이름의 알파벳순으로 정렬한다. 교안에서 iso는 정렬에 포함하며 sec-, tert-는 무시한다. 숫자 사이는 쉼표, 숫자와 글자 사이는 붙임표로 구분한다.
 22.4 작용기|44,63|높음|Why do primary and secondary alcohols oxidize to different carbonyl products?|1차·2차 알코올의 산화 생성물이 다른 이유는?|Alcohol oxidation: –OH가 붙은 탄소가 1차면 산화 후 aldehyde를 거쳐 acid가 될 수 있고, 2차면 양쪽에 탄소기가 남아 ketone이 된다. 산화 조건에 따라 반응 범위는 달라진다.
 22.5 고분자|69-71|높음|How do you derive an addition-polymer repeat unit from a vinyl monomer?|비닐 단량체에서 첨가 중합체 반복 단위를 어떻게 구하는가?|Vinyl polymer repeat unit: CH₂=CH–R의 π 결합을 열고 두 탄소에 사슬 연결을 표시해 [–CH₂–CH(R)–]ₙ로 쓴다. R은 곁사슬로 남는다. 예: R = Cl이면 PVC다.
 22.5 고분자|76-77|높음|Why is nylon classified as a polyamide?|나일론이 폴리아마이드로 분류되는 이유는?|Nylon is a polyamide: 반복 단위가 연결될 때 주사슬에 –C(=O)–NH– amide 결합이 반복된다. Diamine과 dicarboxylic acid의 축합이 대표적인 형성 경로다.
@@ -153,14 +153,14 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.4 작용기|64|보통|Which is chiral: dichloromethane, 2-chloropropane, 2-chlorobutane or 3-chloropentane?|dichloromethane, 2-chloropropane, 2-chlorobutane, 3-chloropentane 중 키랄 분자는?|2-Chlorobutane: Cl이 붙은 탄소에 H, Cl, methyl, ethyl 네 가지가 결합한다. 다른 선택지는 그 탄소에 같은 치환기가 반복된다.
 22.5 고분자|71-72|보통|What are combination and disproportionation in radical polymerization?|자유 라디칼 중합의 combination과 disproportionation 종결은?|Combination은 두 라디칼 사슬이 결합해 하나가 된다. Disproportionation은 H 이동으로 한 사슬은 포화 말단, 다른 사슬은 불포화 말단이 된다.
 22.5 고분자|74-75|보통|What is the role of butyllithium in the lecture's acrylonitrile polymerization?|교안의 acrylonitrile 중합에서 butyllithium의 역할은?|Butyllithium is an initiator: 탄소 중심의 음이온성 활성 말단을 만들어 acrylonitrile의 연쇄 중합을 시작한다.
-22.5 고분자|78-80|보통|How do excess phenol and excess formaldehyde affect the phenol–formaldehyde product?|phenol 또는 formaldehyde 과량이 phenol–formaldehyde 생성물에 미치는 영향은?|Excess phenol under acid conditions gives relatively linear novolac; excess formaldehyde can form multifunctional methylol intermediates and cross-linked phenolic resin such as Bakelite.
+22.5 고분자|78-80|보통|How do excess phenol and excess formaldehyde affect the phenol–formaldehyde product?|phenol 또는 formaldehyde 과량이 phenol–formaldehyde 생성물에 미치는 영향은?|Novolac은 산성에서 페놀이 과량일 때 주로 생기는 선형 수지다. 포름알데하이드가 과량이면 여러 –CH₂OH를 가진 중간체가 생겨 Bakelite 같은 가교 구조를 만들 수 있다.
 22.6 천연 고분자|109|보통|How many sequences are possible if 20 distinct amino acids each occur once in a 20-residue peptide?|서로 다른 아미노산 20종을 각각 한 번씩 쓰는 20개 잔기 펩타이드의 서열 수는?|20! = 2,432,902,008,176,640,000가지. 20개의 서로 다른 잔기를 각각 한 번씩 나열하는 순열이다. 교안은 사용 조건을 명확히 하지 않으므로 반복 가능 여부를 문제에서 확인한다.
 22.6 천연 고분자|112|보통|Does having four chiral centers mean a molecule has four enantiomers?|키랄 중심 네 개가 있으면 거울상 이성질체가 네 개인가?|No: 네 독립적 키랄 중심은 최대 2⁴ = 16개의 stereoisomers를 만들 수 있다. 각 특정 키랄 분자의 enantiomer는 거울상 한 분자다. 교안의 해당 표현은 각 중심의 두 배치와 enantiomer를 구분해야 한다.
-22.6 천연 고분자|112|보통|Are D-glucose, D-galactose and D-mannose the only sugars found in nature?|D-glucose, D-galactose, D-mannose만 자연에서 발견되는 당인가?|No: fructose와 ribose 등도 자연에 존재한다. 교안 112쪽의 세 가지가 자연에서 발견되는 유일한 형태라는 표현은 지나친 일반화다.
-22.6 천연 고분자|114|보통|How does the Fischer projection of D-galactose differ from D-glucose?|D-galactose와 D-glucose의 Fischer 투영식은 어떻게 다른가?|D-Galactose is the C4 epimer of D-glucose: 열린 사슬에서 C4의 OH 방향만 반대다. 교안 113쪽의 취소선 그림보다 114쪽 수정 그림을 적용한다.
+22.6 천연 고분자|112|보통|Are D-glucose, D-galactose and D-mannose the only sugars found in nature?|D-glucose, D-galactose, D-mannose만 자연에서 발견되는 당인가?|No: fructose와 ribose 등도 자연에 존재한다. 교안 112쪽의 세 가지가 자연에서 발견되는 유일한 형태라는 표현은 지나친 일반화다. 16개는 conformers가 아니라 배치가 다른 stereoisomers다.
+22.6 천연 고분자|114|보통|How does the Fischer projection of D-galactose differ from D-glucose?|D-galactose와 D-glucose의 Fischer 투영식은 어떻게 다른가?|D-Galactose is the C4 epimer of D-glucose: 열린 사슬에서 C4의 OH 방향만 반대다. 교안 113쪽의 취소선 그림보다 114쪽 수정 그림을 적용한다. 위에서부터 OH 방향은 오른쪽–왼쪽–왼쪽–오른쪽이다.
 22.6 천연 고분자|117|보통|Is sucrose hydrolyzed by an enzyme in human saliva?|사람의 침 속 효소가 sucrose를 가수분해하는가?|Sucrase hydrolyzes sucrose in the small intestine. 교안 117쪽은 saliva의 효소라고 하나 사람의 소화에서는 소장 솔가장자리 sucrase가 sucrose를 glucose와 fructose로 분해한다.
 22.6 천연 고분자|122|보통|How does ribose differ from 2-deoxyribose at the 2′ carbon?|ribose와 2-deoxyribose는 2′ 탄소에서 어떻게 다른가?|Ribose has a 2′-OH; 2-deoxyribose has H at that position. 따라서 DNA의 당은 RNA의 당보다 산소 원자 하나가 적다.
-22.6 천연 고분자|128|보통|What do the DNA coding-strand triplets CCC, GAA and GTA encode?|DNA coding strand의 CCC, GAA, GTA는 각각 어떤 아미노산을 지정하는가?|CCC → proline, GAA → glutamic acid, GTA → valine. DNA coding strand의 T를 U로 바꾸면 mRNA codon이 된다. DNA template strand를 주면 먼저 상보 전사를 해야 한다.
+22.6 천연 고분자|128|보통|What do the DNA coding-strand triplets CCC, GAA and GTA encode?|DNA coding strand의 CCC, GAA, GTA는 각각 어떤 아미노산을 지정하는가?|CCC → proline, GAA → glutamic acid, GTA → valine. DNA coding strand의 T를 U로 바꾸면 mRNA codon이 된다. DNA template strand를 주면 먼저 상보 전사를 해야 한다. 교안의 AGA–GAG–AGA는 Arg–Glu–Arg다. GAG도 Glu, GTG도 coding DNA에서 Val에 해당한다.
 22.6 천연 고분자|96,99|보통|What is the side chain of glycine?|glycine의 곁사슬은?|Glycine (Gly, G): R = H. α-탄소에 H가 두 개 있어 일반적인 단백질 아미노산 중 비키랄이다.
 22.6 천연 고분자|96,99|보통|What is the side chain of alanine?|alanine의 곁사슬은?|Alanine (Ala, A): R = –CH₃. 비극성 methyl 곁사슬이다.
 22.6 천연 고분자|96,99|보통|What is the side chain of valine?|valine의 곁사슬은?|Valine (Val, V): R = –CH(CH₃)₂. 가지 친 비극성 곁사슬이다.
@@ -193,7 +193,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.1 알케인|17|보통|What is the condensed structure of hexane?|hexane의 축약 구조식은?|Hexane: CH₃–CH₂–CH₂–CH₂–CH₂–CH₃. 가지가 없는 탄소 여섯 개의 사슬이다.
 22.3 방향족 화합물|38|보통|What are the structures of ortho-, meta- and para-xylene?|ortho-, meta-, para-xylene의 구조는?|Xylene: 벤젠 고리에 CH₃가 두 개 결합한 dimethylbenzene이다. 두 치환기의 위치는 ortho 1,2, meta 1,3, para 1,4이다.
 22.3 방향족 화합물|40|보통|How do the ring arrangements of anthracene and phenanthrene differ?|anthracene과 phenanthrene의 고리 배열은 어떻게 다른가?|Anthracene has three linearly fused benzene rings; phenanthrene has three angularly fused rings. 둘은 모두 C₁₄H₁₀이지만 고리 연결 방식이 다른 구조 이성질체다.
-22.4 작용기|57|보통|What functional groups are present in aspirin?|aspirin에 포함된 작용기는?|Aspirin (acetylsalicylic acid): 방향족 고리에 carboxylic acid와 ester 작용기가 결합해 있다.
+22.4 작용기|57|보통|What functional groups are present in aspirin?|aspirin에 포함된 작용기는?|Aspirin (acetylsalicylic acid): 방향족 고리에 carboxylic acid와 ester 작용기가 결합해 있다. 교안은 salicylic acid의 페놀성 OH가 아세틸화되는 총괄식을 나타낸다. 카복실기는 남는다.
 22.1 알케인|16|보통|What is the structure of an isobutyl group?|isobutyl기의 구조는?|Isobutyl (2-methylpropyl): –CH₂–CH(CH₃)₂. 분자의 나머지 부분과 결합하는 위치는 CH₂다.
 22.1 알케인|16|보통|What is the structure of a sec-butyl group?|sec-butyl기의 구조는?|sec-Butyl (butan-2-yl): –CH(CH₃)–CH₂–CH₃. 분자의 나머지 부분과 결합하는 탄소가 2차 탄소다.
 22.4 작용기|45|보통|How is methanol produced from synthesis gas?|합성 가스에서 methanol을 만드는 반응은?|Methanol synthesis: CO + 2 H₂ → CH₃OH. 일산화탄소를 수소화하며 실제 공정에는 촉매와 조건이 필요하다.
@@ -232,4 +232,38 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.5 고분자|68,83|낮음|Which polymer has the largest share in the lecture's 2019 plastics chart?|교안의 2019년 플라스틱 생산 비율 도표에서 가장 큰 고분자는?|Polyethylene (PE): 교안의 2019년 도표에서 38%로 가장 큰 비율이다. 이 값은 해당 도표의 시점과 분류에 한정된다.
 22.6 천연 고분자|105|낮음|What does AlphaFold predict from an amino-acid sequence?|AlphaFold는 아미노산 서열에서 무엇을 예측하는가?|Protein structure prediction: AlphaFold는 아미노산 서열을 바탕으로 단백질의 3차원 구조를 예측하는 도구다. 예측은 실험 검증과 구별한다.
 22.6 천연 고분자|125,126|높음|How many hydrogen bonds are in the standard A–T and G–C base pairs?|표준 A–T와 G–C 염기쌍의 수소 결합 수는?|Base-pair hydrogen bonds: A–T는 두 개, G–C는 세 개다. 결합 개수와 염기쌍의 상보성을 함께 구별한다.
-22.4 작용기|64|보통|Which is chiral among dimethylamine, dichloromethane, 2-chloropropane, 2-chlorobutane and 3-chloropentane?|교안의 다섯 선택지 중 키랄 분자는?|2-Chlorobutane: 2번 탄소의 네 치환기는 H, Cl, methyl, ethyl로 서로 다르다. 나머지 분자는 같은 치환기가 반복되거나 안정적인 키랄 중심이 없다.`;
+22.4 작용기|64|보통|Which is chiral among dimethylamine, dichloromethane, 2-chloropropane, 2-chlorobutane and 3-chloropentane?|교안의 다섯 선택지 중 키랄 분자는?|2-Chlorobutane: 2번 탄소의 네 치환기는 H, Cl, methyl, ethyl로 서로 다르다. 나머지 분자는 같은 치환기가 반복되거나 안정적인 키랄 중심이 없다.
+22.1 알케인|2,3,5|보통|Which functional groups can you recognize in naproxen?|나프록센에서 구별할 수 있는 작용기는?|Naproxen에는 carboxylic acid(–COOH)와 ether(–OCH₃)가 있다. 두 고리가 융합된 방향족 골격과 구별한다.
+22.1 알케인|4,5|보통|How do the lecture’s fossil and renewable feedstocks differ?|교안의 화석 원료와 재생 원료 예시는 어떻게 다른가?|Fossil feedstocks의 예는 알케인과 방향족 탄화수소다. Renewable feedstocks인 당·리그닌·아미노산 등은 이미 산소나 질소를 포함한 작용기를 가질 수 있다.
+22.1 알케인|2,3,5|보통|What is the repeat unit of PMMA from methyl methacrylate?|MMA에서 얻는 PMMA 반복 단위는?|Methyl methacrylate의 CH₂=C(CH₃)COOCH₃에서 C=C가 열려 [–CH₂–C(CH₃)(COOCH₃)–]ₙ이 된다. 곁가지 ester는 남는다. 같은 도입 그림에서 polyketone은 주사슬에 C=O가 있다.
+22.1 알케인|7,8|보통|Why does a normal alkane have a zigzag backbone?|직쇄 알케인 골격이 지그재그인 이유는?|An unbranched chain은 가지가 없다는 뜻이다. sp³ 탄소의 결합각은 이상적인 정사면체 각 109.5°에 가까워서 탄소들이 일직선에 놓이지 않는다.
+22.1 알케인|8,9,10|보통|What are the two constitutional isomers of butane?|뷰테인의 두 구조 이성질체는?|Butane은 CH₃CH₂CH₂CH₃, 2-methylpropane은 (CH₃)₃CH이다. C₄H₁₀으로 분자식이 같지만 가지의 유무가 다르다.
+22.1 알케인|13-15|보통|Why is the bent six-carbon path in the second example the parent chain?|두 번째 예에서 꺾인 탄소 여섯 개를 주사슬로 잡는 이유는?|Longest chain은 그림에서 수평인 선과 무관하다. 위쪽 가지까지 따라가면 6개이며 남는 두 탄소가 ethyl이므로 3-ethylhexane이다.
+22.1 알케인|16|보통|What are the names of the C₁₁ and C₁₂ straight-chain alkanes?|직쇄 C₁₁과 C₁₂ 알케인의 명칭은?|Undecane은 C₁₁H₂₄, dodecane은 C₁₂H₂₆이다. 이웃한 동족체는 CH₂만큼 차이가 난다.
+22.2 알켄과 알카인|24|보통|How is the methylcyclopentene example numbered?|그림의 메틸사이클로펜텐은 어떻게 번호를 붙이는가?|4-Methylcyclopent-1-ene이다. 이중결합의 두 탄소부터 1과 2로 잡으면 반대편 꼭짓점의 methyl은 4번이다.
+22.1 알케인|30|보통|Which carbon-number ranges are associated with LPG and gasoline in the slide?|교안의 LPG와 휘발유 탄소 수 범위는?|LPG는 주로 C₃~C₄, gasoline은 교안에서 C₅~C₁₀으로 분류한다. 실제 연료는 혼합물로 범위가 겹칠 수 있다. 교안의 다른 예는 C₁~₂ 기체 연료, C₁₀~₁₈ 등유, C₁₅~₂₅ 경유, C₂₅ 초과 아스팔트다.
+22.1 알케인|31|보통|What is the sequence of products in successive chlorination of methane?|메테인의 연속 염소화 생성물 순서는?|Successive substitution에서 CH₄ → CH₃Cl → CH₂Cl₂ → CHCl₃ → CCl₄ 순으로 H가 Cl로 하나씩 치환된다. 매 단계 HCl도 나온다.
+22.2 알켄과 알카인|34|보통|What is the product of Br₂ addition to pent-1-ene?|1-펜텐에 Br₂를 첨가한 생성물은?|1,2-Dibromopentane은 BrCH₂–CHBr–CH₂–CH₂–CH₃이다. 이중결합의 두 탄소에 Br이 하나씩 결합한다.
+22.3 방향족 화합물|37,38|보통|What is formed when benzene undergoes methyl substitution with CH₃Cl?|벤젠에 메틸기가 치환되면 무엇이 되는가?|Toluene 또는 methylbenzene(C₆H₅CH₃)이 된다. 교안의 AlCl₃ 촉매 예에서 고리의 H 하나가 CH₃로 교체되고 HCl이 생긴다.
+22.3 방향족 화합물|39|보통|How do phenyl and benzyl differ?|페닐기와 벤질기는 어떻게 다른가?|Phenyl은 C₆H₅–로 고리에 직접 연결되고 benzyl은 C₆H₅CH₂–로 CH₂를 거친다. 그림의 4-chloro-2-phenylhexane 골격은 고리를 모체로 쓰면 (4-chlorohexan-2-yl)benzene이다.
+22.3 방향족 화합물|40|보통|Which five-ring aromatic compound is shown in Table 22.3?|표 22.3의 다섯 고리 방향족 화합물은?|Benzo[a]pyrene은 교안의 3,4-benzpyrene으로, 융합된 고리 다섯 개다. 세 고리인 anthracene이나 phenanthrene과 구별한다.
+22.4 작용기|42|보통|How is a haloalkane represented?|할로알케인의 일반적인 표기는?|Haloalkane은 R–X다. 포화 탄소에 F, Cl, Br, I 중 하나가 직접 결합한다. CH₃I는 iodomethane이다.
+22.4 작용기|43,65|보통|Do methanol and ethane have identical molar masses?|메탄올과 에테인의 몰질량이 같은가?|교안은 둘 다 30으로 적었지만 molar mass는 CH₃OH 약 32, C₂H₆ 약 30 g/mol이다. 끓는점 차이의 주된 원인은 메탄올 분자 간 수소 결합이다.
+22.4 작용기|48|보통|Which two products result from the cumene process?|큐멘 공정의 두 생성물은?|Phenol과 acetone이다. 교안의 반응도에서는 cumene hydroperoxide가 산성 조건에서 재배열·분해된다.
+22.4 작용기|52,53|보통|What is the systematic name of butyraldehyde?|뷰티르알데하이드의 계통명은?|Butanal은 CH₃CH₂CH₂CHO로 말단의 carbonyl 탄소도 네 탄소 중 하나다. 교안에서 산패한 버터의 냄새 예로 제시한다.
+22.4 작용기|54|보통|Which three starting materials lead to acetic acid in the slide?|교안에서 아세트산으로 전환되는 세 출발 물질은?|Ethanol과 ethanal은 산화로 CH₃COOH가 된다. Methanol의 carbonylation은 CH₃OH + CO → CH₃COOH로 탄소 수가 하나 늘어난다.
+22.4 작용기|55|보통|Which ester is associated with orange aroma in the lecture?|교안의 오렌지 향 에스터는?|Octyl ethanoate 또는 n-octyl acetate로 CH₃COO(CH₂)₇CH₃이다. O 쪽의 octyl은 알코올에서, ethanoate는 산에서 유래한다.
+22.4 작용기|57|보통|Which analgesic in the comparison contains an amide?|비교 그림의 진통제 중 아마이드가 있는 것은?|Acetaminophen은 –NH–C(=O)–와 phenolic OH를 가진다. Aspirin에는 ester와 carboxylic acid, ibuprofen에는 carboxylic acid가 있다.
+22.4 작용기|60|보통|Which amide corresponds to acetic acid and dimethylamine?|아세트산과 다이메틸아민에 대응하는 아마이드는?|N,N-Dimethylacetamide는 CH₃C(=O)N(CH₃)₂이다. 교안은 탈수의 총괄식이다. 단순 혼합 시에는 산·염기 염이 우선 형성될 수 있다.
+22.4 작용기|61|보통|Which shows cis–trans isomerism among 2,3-dimethylbut-2-ene, 3-methylpent-2-ene, 4,4-dimethylcyclohexanol and o-chlorotoluene?|61쪽 네 후보 중 cis/trans가 가능한 물질은?|3-Methylpent-2-ene만 이중결합 양 끝이 각각 서로 다른 두 치환기를 가진다. 첫 물질은 methyl이 반복되고 고리 알코올의 두 methyl은 같은 탄소에 있다. 방향족 ortho는 위치를 나타낸다.
+22.5 고분자|74,75|보통|What terminates the anionic growth of polyacrylonitrile in the diagram?|그림에서 PAN 음이온 사슬 성장을 종결하는 것은?|Proton transfer로 말단 음이온이 물에서 H⁺를 받아 중성 말단으로 변한다. 라디칼 두 개가 만나 결합하는 종결과 다르다.
+22.5 고분자|76,77|보통|How do the repeat units of nylon 6,6 and nylon 4,6 differ?|나일론 6,6과 4,6의 반복 단위 차이는?|Polyamides의 반복 단위 [–NH–(CH₂)ₘ–NH–CO–(CH₂)₄–CO–]ₙ에서 m은 각각 6과 4다. 두 번째 6은 카복실 탄소 둘까지 포함한 adipic acid의 탄소 수다.
+22.5 고분자|77,85|보통|What is the repeat unit of PET?|PET의 반복 단위는?|Polyethylene terephthalate는 [–O–CH₂CH₂–O–C(=O)–C₆H₄–C(=O)–]ₙ이다. para 위치에 연결된 방향족 고리와 ester 결합을 찾는다.
+22.5 고분자|88,89|보통|Why does isotactic polypropylene pack efficiently?|아이소택틱 폴리프로필렌이 잘 배열되는 이유는?|Stereoregularity가 높아 사슬이 규칙적으로 쌓이므로 무작위 배열보다 결정화하기 쉽다. 교안은 단단한 보관 용기를 예로 든다.
+22.5 고분자|90|보통|How are phenyl groups arranged in atactic polystyrene?|어택틱 폴리스타이렌의 페닐기 배열은?|Atactic polystyrene은 주사슬의 입체 배열이 불규칙하다. 평면 도식에서는 phenyl기가 양쪽에 무작위로 나타난다.
+22.6 천연 고분자|97,98|보통|How many peptide bonds are present in Lys–Ala–Leu?|Lys–Ala–Leu의 펩타이드 결합 수는?|Two peptide bonds가 있다. N말단 Lys에서 C말단 Leu까지 세 잔기가 연결되고, 자유 아미노산에서 출발한 순축합식으로는 물 두 분자가 빠진다.
+22.6 천연 고분자|110,111|보통|Which atoms form the new bond in glucopyranose ring closure?|글루코피라노스 고리화에서 새로 결합하는 원자는?|Glucopyranose는 C5의 OH 산소와 C1의 알데하이드 탄소가 결합한 고리형 hemiacetal이다. C1이 새 anomeric carbon이 된다.
+22.6 천연 고분자|116|보통|Why can fructose form both five- and six-membered rings?|과당이 오원환과 육원환을 모두 만드는 이유는?|Fructose의 C2 ketone에 C5의 OH가 결합하면 furanose, C6의 OH가 결합하면 pyranose다. 두 경우 모두 C2가 아노머 탄소다.
+22.6 천연 고분자|117,118|보통|Which anomeric carbons are joined in sucrose?|설탕에서 연결된 두 아노머 탄소는?|Sucrose는 α-D-glucose C1과 β-D-fructose C2가 산소를 통해 연결된다. 두 아노머 탄소가 모두 묶여 비환원당이다.
+22.6 천연 고분자|118|보통|How do the linkages in lactose and maltose differ?|젖당과 엿당의 결합 차이는?|Lactose는 galactose β(1→4) glucose, maltose는 glucose α(1→4) glucose이다. 왼쪽 당의 종류와 C1 배치를 함께 본다.
+22.6 천연 고분자|123,124|보통|Which bond connects successive nucleotides in a DNA strand?|한 DNA 가닥의 뉴클레오타이드를 잇는 결합은?|A 3′–5′ phosphodiester bond는 한 당의 3′ 산소와 다음 당의 5′ 산소를 인산으로 잇는다. 두 가닥 사이의 염기쌍은 수소 결합으로 연결된다.`;

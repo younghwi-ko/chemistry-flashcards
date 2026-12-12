@@ -1,273 +1,312 @@
-# 교안과 학습 카드 대조표
+# 일반화학 II 교안 대조표
 
-원본: Ch21_2026.pdf, Ch22_2026.pdf. 쪽수는 PDF 뷰어 기준입니다. 원본 PDF는 저장소에 포함하지 않습니다.
+수정 교안 217쪽을 281개 항목으로 나누어 카드 452장과 연결했습니다. 그림과 표는 비교하는 내용별로 묶고, 연습문제는 소문항별로 구분했습니다. 학습 목표·도입·빈 화면 9쪽은 제외 이유를 적었습니다.
 
-**판독 방법:** 아래 페이지 목록은 교안에서 추출한 주제 단서와 카드의 출처를 기계적으로 연결한 작업 목록입니다. 출처 연결만으로 페이지의 모든 그림·표·예제·문항이 구현됐거나 정답이 검증됐다는 뜻은 아닙니다. 세부 대조가 완료된 항목만 별도 표에 명시합니다. 그 외에는 항목별 추가 대조가 필요합니다.
+쪽 번호는 PDF 뷰어 기준입니다. 카드 ID 옆의 별표(★)는 다른 쪽에서 배운 내용을 함께 보면 좋은 경우입니다. 형식은 연결된 카드의 정답 화면 기준입니다. 구조식·도식·비교표는 직접 만든 학습 자료이며, 사진이나 표 전체를 옮기지 않은 경우에는 대표값과 해설로 정리했습니다.
 
-그림에만 있는 구조식이나 숫자는 텍스트에서 누락될 수 있으므로 원본 페이지를 직접 확인해야 합니다. [페이지별 카드 질문 상세 목록](reconciliation-items.md)도 볼 수 있습니다.
+[카드별 질문·정답 보기](reconciliation-items.md) · [직접 출처 목록](coverage.md)
 
-## 개별 대조한 연습문제
+## 원문과 다르게 읽어야 하는 부분
 
-| 교안 쪽 | 대조 결과 | 해당 쪽 출처 카드 ID |
-| --- | --- | --- |
-| Ch21 p.9 | Ti³⁺, Mn²⁺와 Sc⁺의 전자 배치 및 4s 전자의 우선 제거를 카드와 대조. | ch21-005, ch21-006, ch21-007, ch21-065 |
-| Ch21 p.36 | 네 명명 예제를 확인. NO₂의 배위 원자가 지정되지 않아 관련 카드에 N-결합 조건을 명시. | ch21-030, ch21-097, ch21-100, ch21-101, ch21-102, ch21-103, ch21-104 |
-| Ch21 p.37 | 이름에서 화학식을 만드는 두 예제의 전하 균형과 카드 답을 대조. | ch21-074, ch21-105 |
-| Ch21 p.38 | 세 명명 문제의 착이온 전하와 반대 이온 수를 카드와 대조. | ch21-075, ch21-106, ch21-107 |
-| Ch21 p.47 | 기하 이성질체 cis/trans와 cis의 광학 이성질체 여부를 관련 카드와 대조. | ch21-078, ch21-079 |
-| Ch21 p.48 | 네 이성질체 분류 선택지와 구조 이성질체 두 종류를 확인해 원문 전체 선택지 카드를 추가. | ch21-108, ch21-129, ch21-155 |
-| Ch21 p.56 | 두 Mn³⁺ 착물의 d⁴ 배치와 high/low spin 홀전자 수 4와 2를 대조. | ch21-081, ch21-082 |
-| Ch21 p.57 | Fe³⁺ d⁵와 강한 장 CN⁻에 대한 low-spin 오비탈 및 홀전자 1개를 대조. | ch21-050 |
-| Ch21 p.59 | Cr²⁺ d⁴와 강한 장 CN⁻에 대한 low-spin 오비탈 및 홀전자 2개를 대조. | ch21-051 |
-| Ch21 p.63 | 선택지 중 d⁰·d¹⁰인 Zn²⁺, Cu⁺, Ti⁴⁺, Ag⁺와 d–d 전이의 한계를 대조. | ch21-056, ch21-109 |
-| Ch21 p.66 | 사면체 Co²⁺ d⁷ 배치 e⁴t₂³, 홀전자 3개와 오비탈 도표를 대조. | ch21-058 |
-| Ch21 p.70 | 네 착이온 선택지의 산화수·d 전자수 및 홀전자 수를 대조해 원문 전체 선택지 카드를 추가. | ch21-083, ch21-110, ch21-122, ch21-156 |
-| Ch21 p.71 | Zn²⁺의 d¹⁰ 전자 배치와 d–d 전이가 없는 이유, 다른 발색 원인 예외를 대조. | ch21-056, ch21-109 |
-| Ch21 p.72 | 팔면체 Ni²⁺의 홀전자 2개와 중성 L을 가진 Fe²⁺의 d⁶을 대조. | ch21-052, ch21-084 |
-| Ch21 p.73 | 약한 장 Co³⁺ d⁶의 홀전자 4개와 팔면체 Ni²⁺ d⁸의 상자성을 대조. | ch21-052, ch21-121, ch21-123 |
-| Ch21 p.74 | V²⁺ d³에는 high/low 구분이 없고 Cr²⁺ d⁴는 홀전자 차이가 2개임을 대조. | ch21-053, ch21-085, ch21-111 |
-| Ch22 p.17 | C₆H₁₄ 구조 이성질체 다섯 개의 명칭과 구조 그림을 카드와 대조. | ch22-012, ch22-188, ch22-189, ch22-190, ch22-191, ch22-192 |
-| Ch22 p.18 | 두 명명 예제의 축약식과 골격 구조를 대조하고 구조 그림을 추가. | ch22-135, ch22-136 |
-| Ch22 p.19 | 주사슬이 heptane인 C₈H₁₈의 2-, 3-, 4-methylheptane을 대조. | ch22-098 |
-| Ch22 p.20 | 두 고리 알케인의 치환 위치, 명칭과 그림을 관련 카드와 대조. | ch22-137, ch22-138 |
-| Ch22 p.21 | 원문의 잘못된 명칭에 대한 가장 긴 사슬과 2,3,4-trimethylhexane을 대조. | ch22-099 |
-| Ch22 p.22 | 유효한 명칭 선택과 최저 끓는점 methane의 두 문제를 카드와 대조. | ch22-139, ch22-140 |
-| Ch22 p.27 | 두 알켄·알카인 명명 예제의 사슬, 번호와 관련 카드의 답을 대조. | ch22-141, ch22-142 |
-| Ch22 p.28 | 두 알켄의 주사슬 및 이중결합·치환기 번호를 카드와 대조. | ch22-143, ch22-144 |
-| Ch22 p.29 | 세 가지 C₂H₂Br₂ 이성질체의 연결·기하 이성질 관계를 대조하고 구조 그림을 추가. | ch22-024, ch22-102, ch22-145 |
-| Ch22 p.41 | tetramethylbenzene 세 패턴을 남은 두 수소의 상대 위치로 구별하는 답을 대조. | ch22-103 |
-| Ch22 p.49 | 세 알코올의 명칭과 OH가 붙은 탄소의 1차·2차·3차 분류를 대조. | ch22-146, ch22-147, ch22-148 |
-| Ch22 p.61 | tertiary amine 및 alkene 판별과 이중결합의 cis/trans 가능 조건을 대조. | ch22-109, ch22-149 |
-| Ch22 p.62 | sp² 탄소가 없는 alcohol 예와 C=O를 포함하는 작용기 선택지를 대조. | ch22-150, ch22-151 |
-| Ch22 p.63 | 2차 알코올의 ketone 산화와 1차 알코올의 aldehyde/acid 생성 조건을 대조. | ch22-038, ch22-039, ch22-110, ch22-130 |
-| Ch22 p.64 | 다섯 선택지를 포함하는 키랄성 문제 카드를 추가. | ch22-038, ch22-047, ch22-111, ch22-152, ch22-234 |
-| Ch22 p.65 | methanol과 ethane의 끓는점 차이를 분자 간 수소 결합으로 설명하는 답을 대조. | ch22-185 |
-| Ch22 p.109 | 세 아미노산의 여섯 서열 카드와 20종의 중복 조건을 확인. | ch22-120, ch22-156, ch22-203 |
-| Ch22 p.115 | 교안의 열린 사슬 aldopentose 예에서 키랄 탄소 C2, C3, C4를 대조. | ch22-122 |
+|쪽|교안 표현|카드의 설명|
+|---|---|---|
+|21장 9|Sc⁺ 예상 배치 3d²|[NIST Sc II](https://physics.nist.gov/PhysRefData/Handbook/Tables/scandiumtable6.htm)의 바닥상태는 3d¹4s¹이다. 3d²는 들뜬 배치다.|
+|21장 13|환원 전위 제목과 산화 방향 표|표의 반응을 뒤집으면 전위 부호도 바뀐다.|
+|21장 40|Cr 착염의 coordination isomerism|안팎의 음이온 교환은 보통 ionization isomerism으로 구별한다.|
+|21장 71|Zn²⁺ 착물이 모두 무색|d–d 전이가 없다는 설명이다. 다른 발색 원인은 가능하다.|
+|21장 86|산소가 적은 혈액을 파랑으로 표시|[UCSB 해설](https://scienceline.ucsb.edu/getkey.php?key=6854)에 따르면 실제 색은 암적색이다.|
+|22장 39|취소선 친 벤젠 명칭|아래의 1-bromo-3-nitrobenzene을 적용했다.|
+|22장 42~43|작용기에 이종 원소 필수, 두 몰질량 모두 30|C=C도 작용기다. 메탄올과 에테인은 각각 약 32와 30 g/mol이다.|
+|22장 112~114|conformers 표현과 취소한 갈락토스|배치 이성질체를 의미한다. 갈락토스는 114쪽 수정본을 사용했다.|
+|22장 117|침에서 설탕 가수분해|사람의 소장 sucrase가 담당한다.|
 
-## Chapter 21: 페이지별 대조 작업 목록
+## Ch21_2026.pdf
 
-| PDF 쪽 | 원문 주제 단서 | 직접 출처로 지정된 카드 ID | 세부 항목 상태 |
-| --- | --- | --- | --- |
-| 1 | (21.1) The transition metals: A survey / To discuss electron configurations and general trends in the properties of the first | — | 그림·표·예제별 대조 필요 |
-| 2 | Main-group Elements / Main-group | — | 그림·표·예제별 대조 필요 |
-| 3 | 이미지·도표: 시각적 항목 대조 필요 | — | 그림·표·예제별 대조 필요 |
-| 4 | 21.1 The Transition Metals: A Survey / Transition Metals | ch21-001 | 그림·표·예제별 대조 필요 |
-| 5 | 21.1 The Transition Metals: A Survey / Valence Electrons | ch21-002 | 그림·표·예제별 대조 필요 |
-| 6 | 이미지·도표: 시각적 항목 대조 필요 | ch21-152 | 그림·표·예제별 대조 필요 |
-| 7 | 21.1 The Transition Metals: A Survey | ch21-144, ch21-145, ch21-146, ch21-147, ch21-148, ch21-149, ch21-150, ch21-151 | 그림·표·예제별 대조 필요 |
-| 8 | 3d orbitals begin to fill after the 4s orbital is complete / Anomalous electron configurations | ch21-003, ch21-004, ch21-144, ch21-145, ch21-146, ch21-147, ch21-148, ch21-149, ch21-150, ch21-151 | 그림·표·예제별 대조 필요 |
-| 9 | 21.1 The Transition Metals: A Survey / First-row transition metal ions do not have 4s electrons | ch21-005, ch21-006, ch21-007, ch21-065 | 일부 문항 대조 (위 표) |
-| 10 | 21.1 The Transition Metals: A Survey / First-Row Transition Metals - Electron Configurations (see Chapter 7.11) | — | 그림·표·예제별 대조 필요 |
-| 11 | 21.1 The Transition Metals: A Survey / Oxidation States | ch21-119 | 그림·표·예제별 대조 필요 |
-| 12 | 21.1 The Transition Metals: A Survey / Ionization Energy | ch21-066 | 그림·표·예제별 대조 필요 |
-| 13 | 21.1 The Transition Metals: A Survey / Standard Reduction Potentials | ch21-009 | 그림·표·예제별 대조 필요 |
-| 14 | 21.1 The Transition Metals: A Survey / Figure 21.3 - Atomic Radii of the 3d, 4d, and 5d Transition Series | ch21-008 | 그림·표·예제별 대조 필요 |
-| 15 | Figure 21.3 - Atomic Radii / of the 3d, 4d, and 5d | ch21-008, ch21-067 | 그림·표·예제별 대조 필요 |
-| 16 | *The alkaline earth metals included for reference / 21.1 The Transition Metals: A Survey | ch21-118 | 그림·표·예제별 대조 필요 |
-| 17 | 3d transition metals / Scandium – chemistry strongly resembles lanthanides | ch21-130 | 그림·표·예제별 대조 필요 |
-| 18 | Used in alloys with titanium and iron / Hard and corrosion resistant | ch21-068, ch21-138 | 그림·표·예제별 대조 필요 |
-| 19 | 21.2 The First-Row Transition Metals / Rare element and an important industrial material | ch21-010, ch21-140 | 그림·표·예제별 대조 필요 |
-| 20 | 21.2 The First-Row Transition Metals / Manganese | ch21-011 | 그림·표·예제별 대조 필요 |
-| 21 | Most abundant heavy metal, highly / reactive toward oxidizing agents | ch21-139 | 그림·표·예제별 대조 필요 |
-| 22 | Silvery white metal that has high electric and thermal conductivity / Resistant to corrosion | ch21-130 | 그림·표·예제별 대조 필요 |
-| 23 | Widely abundant and high electrical / conductivity and its resistance to corrosion | ch21-069 | 그림·표·예제별 대조 필요 |
-| 24 | (21.3) Coordination compounds / To define terms used in coordination chemistry. | — | 그림·표·예제별 대조 필요 |
-| 25 | 21.3 Coordination Compounds / Introduction to Coordination Chemistry | ch21-012, ch21-013, ch21-014, ch21-070 | 그림·표·예제별 대조 필요 |
-| 26 | Formation of Coordination Complexes / Alfred Werner | ch21-016 | 그림·표·예제별 대조 필요 |
-| 27 | Formation of Coordination Complexes / Werner’s investigation: | ch21-015, ch21-016 | 그림·표·예제별 대조 필요 |
-| 28 | 21.3 Coordination Compounds / Coordination Number | ch21-017, ch21-018, ch21-071 | 그림·표·예제별 대조 필요 |
-| 29 | 이미지·도표: 시각적 항목 대조 필요 | ch21-023, ch21-131 | 그림·표·예제별 대조 필요 |
-| 30 | 21.3 Coordination Compounds / Neutral molecule or ion having a lone electron pair that is used to form a bond to | ch21-013, ch21-019, ch21-020, ch21-021, ch21-022 | 그림·표·예제별 대조 필요 |
-| 31 | 21.3 Coordination Compounds / Hexadentate ligand | ch21-124, ch21-125, ch21-126, ch21-141, ch21-142 | 그림·표·예제별 대조 필요 |
-| 32 | [Co(EDTA)]– / 1 hexadentate | ch21-072, ch21-125, ch21-126, ch21-142 | 그림·표·예제별 대조 필요 |
-| 33 | Rules for Naming Coordination Compounds / 21.3 Coordination Compounds | ch21-024, ch21-025, ch21-026, ch21-027, ch21-028, ch21-073 | 그림·표·예제별 대조 필요 |
-| 34 | 21.3 Coordination Compounds | ch21-127, ch21-128 | 그림·표·예제별 대조 필요 |
-| 35 | [Co(NH3)5Cl]Cl2 / 1. Cation is named before the anion. | ch21-029 | 그림·표·예제별 대조 필요 |
-| 36 | Interactive Example 21.1 - Naming Coordination Compounds I / Give the systematic name for the following coordination compoun | ch21-030, ch21-097, ch21-100, ch21-101, ch21-102, ch21-103, ch21-104 | 일부 문항 대조 (위 표) |
-| 37 | 21.3 Coordination Compounds / Interactive Example 21.2 - Naming Coordination Compounds II | ch21-074, ch21-105 | 일부 문항 대조 (위 표) |
-| 38 | 21.3 Coordination Compounds / Give formulas for the following: | ch21-075, ch21-106, ch21-107 | 일부 문항 대조 (위 표) |
-| 39 | 21.4 Isomerism / Concept of Isomerism | ch21-031 | 그림·표·예제별 대조 필요 |
-| 40 | 21.4 Isomerism / Structural Isomerism | ch21-032, ch21-033, ch21-098, ch21-129 | 그림·표·예제별 대조 필요 |
-| 41 | 21.4 Isomerism / Stereoisomerism | ch21-034, ch21-035 | 그림·표·예제별 대조 필요 |
-| 42 | 21.4 Isomerism / Stereoisomerism | ch21-034, ch21-036 | 그림·표·예제별 대조 필요 |
-| 43 | 21.4 Isomerism / Stereoisomerism | ch21-076 | 그림·표·예제별 대조 필요 |
-| 44 | d-enantiomer (or (+)) / l-enantiomer (or (-)) | ch21-076 | 그림·표·예제별 대조 필요 |
-| 45 | 21.4 Isomerism / Optical Activity | ch21-037, ch21-038, ch21-076, ch21-077 | 그림·표·예제별 대조 필요 |
-| 46 | 21.4 Isomerism / Geometric Isomers and Optical Isomers | ch21-039 | 그림·표·예제별 대조 필요 |
-| 47 | 21.4 Isomerism / Example 21.3 - Geometrical and Optical Isomerism | ch21-078, ch21-079 | 일부 문항 대조 (위 표) |
-| 48 | 21.4 Isomerism / Which of the following are structural isomers? | ch21-108, ch21-129, ch21-155 | 일부 문항 대조 (위 표) |
-| 49 | (21.5) Bonding in complex ions: The localized electron model / To use the localized electron model to explain the interaction | — | 그림·표·예제별 대조 필요 |
-| 50 | 21.5 Bonding in Complex Ion: The Localized Electron Model / The Localized Electron Model (see Chapters 8 and 9) | ch21-040, ch21-080 | 그림·표·예제별 대조 필요 |
-| 51 | Interaction between a metal ion and a ligand can be viewed as a Lewis acid– / base reaction | ch21-040 | 그림·표·예제별 대조 필요 |
-| 52 | 21.6 The Crystal Field Model / The Crystal Field Model | ch21-041 | 그림·표·예제별 대조 필요 |
-| 53 | 21.6 The Crystal Field Model / Octahedral Complexes | ch21-042, ch21-043, ch21-092, ch21-132, ch21-133 | 그림·표·예제별 대조 필요 |
-| 54 | 21.6 The Crystal Field Model / Magnetic properties | ch21-046, ch21-047, ch21-092, ch21-093, ch21-094, ch21-095, ch21-096 | 그림·표·예제별 대조 필요 |
-| 55 | 21.6 The Crystal Field Model / Magnetic properties | ch21-044, ch21-045, ch21-046, ch21-092, ch21-093, ch21-094, ch21-095, ch21-096 | 그림·표·예제별 대조 필요 |
-| 56 | 21.6 The Crystal Field Model / Q) Draw orbital-energy splitting diagram and electron configurations for the complex ions | ch21-081, ch21-082 | 일부 문항 대조 (위 표) |
-| 57 | 21.6 The Crystal Field Model / Interactive Example 21.4 - Crystal Field Model I | ch21-050 | 일부 문항 대조 (위 표) |
-| 58 | [Co(NH3)6]3+ : low-spin complex, NH3 is a strong-field ligand. / : high-spin complex, F- is a weak-field ligand. | ch21-048, ch21-049, ch21-081, ch21-082 | 그림·표·예제별 대조 필요 |
-| 59 | 21.6 The Crystal Field Model / Interactive Example 21.5 - Crystal Field Model II | ch21-051 | 일부 문항 대조 (위 표) |
-| 60 | 21.6 The Crystal Field Model / Complex Ion Colors | ch21-054, ch21-086, ch21-099 | 그림·표·예제별 대조 필요 |
-| 61 | 21.6 The Crystal Field Model / Table 21.16 - Approximate Relationship of Wavelength of Visible Light | ch21-099, ch21-113, ch21-114 | 그림·표·예제별 대조 필요 |
-| 62 | 21.6 The Crystal Field Model / Complex Ion Colors | ch21-055, ch21-099 | 그림·표·예제별 대조 필요 |
-| 63 | 21.6 The Crystal Field Model / Which of the following are expected to form colorless | ch21-056, ch21-109 | 일부 문항 대조 (위 표) |
-| 64 | Tetrahedral arrangement / None of the 3d orbitals point at the ligands | ch21-057, ch21-112 | 그림·표·예제별 대조 필요 |
-| 65 | 21.6 The Crystal Field Model | ch21-057 | 그림·표·예제별 대조 필요 |
-| 66 | 21.6 The Crystal Field Model / Interactive Example 21.6 - Crystal Field Model III | ch21-058 | 일부 문항 대조 (위 표) |
-| 67 | 21.6 The Crystal Field Model / Square Planar Complexes | ch21-059 | 그림·표·예제별 대조 필요 |
-| 68 | 21.6 The Crystal Field Model / Linear Complexes | ch21-087 | 그림·표·예제별 대조 필요 |
-| 69 | 21.6 The Crystal Field Model | — | 그림·표·예제별 대조 필요 |
-| 70 | 21.6 The Crystal Field Model / Which of the following is paramagnetic? | ch21-083, ch21-110, ch21-122, ch21-156 | 일부 문항 대조 (위 표) |
-| 71 | Complex ions of Zn2+ are all colorless / What is the most likely explanation for this phenomenon? | ch21-056, ch21-109 | 일부 문항 대조 (위 표) |
-| 72 | 21.6 The Crystal Field Model / Specify the number of unpaired electrons in the crystal field diagram for | ch21-052, ch21-084 | 일부 문항 대조 (위 표) |
-| 73 | Fluoride ion ranks low in the spectrochemical series and produces a weak crystal / field in complex ions | ch21-052, ch21-121, ch21-123 | 일부 문항 대조 (위 표) |
-| 74 | 21.6 The Crystal Field Model / For which of the following metal ions would there be no low-spin versus high- | ch21-053, ch21-085, ch21-111 | 일부 문항 대조 (위 표) |
-| 75 | 21.6 The Crystal Field Model | ch21-132, ch21-133, ch21-134, ch21-135, ch21-136, ch21-137 | 그림·표·예제별 대조 필요 |
-| 76 | Chapter 21 Transition Metals and Coordination Chemistry / (21.7) The biological importance of coordination complexes | — | 그림·표·예제별 대조 필요 |
-| 77 | 21.7 The Biological Importance of Coordination Complexes / Biological functions of transition metals | ch21-120 | 그림·표·예제별 대조 필요 |
-| 78 | 21.7 The Biological Importance of Coordination Complexes / Biological functions of transition metals | ch21-115 | 그림·표·예제별 대조 필요 |
-| 79 | 21.7 The Biological Importance of Coordination Complexes / Biological functions of transition metals | ch21-153, ch21-154 | 그림·표·예제별 대조 필요 |
-| 80 | Plays a central role in all living cells / Mammals gain energy from the oxidation of proteins, carbohydrates, and fats | ch21-060, ch21-090 | 그림·표·예제별 대조 필요 |
-| 81 | 21.7 The Biological Importance of Coordination Complexes / Biological Importance of Iron | ch21-061 | 그림·표·예제별 대조 필요 |
-| 82 | chlorins are tetrapyrrole / pigments that are partially | ch21-088 | 그림·표·예제별 대조 필요 |
-| 83 | These cytochromes / absorb visible light most | ch21-090 | 그림·표·예제별 대조 필요 |
-| 84 | 21.7 The Biological Importance of Coordination Complexes / Myoglobin is a relatively small protein that contains 150 | ch21-062, ch21-089 | 그림·표·예제별 대조 필요 |
-| 85 | 21.7 The Biological Importance of Coordination Complexes / Myoglobin | ch21-062, ch21-089 | 그림·표·예제별 대조 필요 |
-| 86 | Hemoglobin consists of two subunits of 141 amino acids and two / subunits of 146 amino acids, both similar to myoglobin; it  | ch21-062 | 그림·표·예제별 대조 필요 |
-| 87 | 21.8 Metallurgy and Iron and Steel Production / Metallurgy | ch21-063 | 그림·표·예제별 대조 필요 |
-| 88 | 21.8 Metallurgy and Iron and Steel Production / Extracting a Metal from Its Ore | ch21-063, ch21-116 | 그림·표·예제별 대조 필요 |
-| 89 | 21.8 Metallurgy and Iron and Steel Production / Metallurgy of Iron | ch21-063, ch21-064, ch21-091, ch21-117, ch21-143 | 그림·표·예제별 대조 필요 |
+|쪽|교안 항목|연결 카드|정답 화면|
+|---|---|---|---|
+| 1 | 주기율표와 21.1~2 도입 | ch21-157 | 비교표 |
+| 2 | 주족과 전이 영역 경계·하단 f 블록 | ch21-157 | 비교표 |
+| 3 | PubChem 주기율표에서 d 블록 찾기 | ch21-157 | 비교표 |
+| 4 | 정의와 부분 충전 조건 | ch21-001 | 해설 |
+| 4 | d·f 블록 확대도 | ch21-157 | 비교표 |
+| 5 | 주족과 원자가전자 비교 | ch21-002 | 해설 |
+| 5 | 전자 배치와 배위 모형·결정 사진의 색과 자성 | ch21-002, ch21-013★, ch21-047★, ch21-054★ | 도식 · 해설 |
+| 6 | 전기음성도 색상 지도에서 주기·족 경향 | ch21-152 | 해설 |
+| 7 | 표 21.2 중성 원자 10종 | ch21-144, ch21-145, ch21-146, ch21-147, ch21-148, ch21-149, ch21-150, ch21-151, ch21-003★, ch21-004★ | 해설 |
+| 7 | 반지름·이온화·전위·산화수·녹는점·밀도·전도도 | ch21-159, ch21-160, ch21-118★ | 비교표 · 해설 |
+| 8 | Cr과 Cu의 예외 | ch21-003, ch21-004 | 해설 |
+| 8 | 세 d 계열 비교 | ch21-158 | 비교표 |
+| 9 | Ti³⁺와 Mn²⁺ | ch21-005, ch21-007, ch21-006 | 해설 |
+| 9 | 문제 Sc⁺ 예상 답과 분광학적 정정 | ch21-065 | 해설 |
+| 10 | 3d 원자 배치표 반복 | ch21-158 | 비교표 |
+| 11 | 산화수 점도표의 최고값과 빈도 | ch21-119 | 해설 |
+| 12 | 그림 21.2 첫째·셋째 이온화 기울기 | ch21-066, ch21-159 | 비교표 · 해설 |
+| 13 | 산화 전위표 방향과 Cu 예외 | ch21-009, ch21-160 | 비교표 · 해설 |
+| 14 | 그림 21.3 계열 내 반지름과 Zr/Hf 크기 | ch21-161, ch21-008 | 비교표 · 해설 |
+| 15 | 같은 그래프의 4f 차폐 원인 | ch21-008, ch21-067 | 해설 |
+| 16 | 세 주기 녹는점 봉우리와 결합 | ch21-118 | 해설 |
+| 17 | Sc~Zn 용도 목록과 Ti·Zn·Ni | ch21-163, ch21-162, ch21-130 | 비교표 · 해설 |
+| 18 | V 합금·촉매 및 표 21.4의 네 색 | ch21-068, ch21-138 | 해설 |
+| 19 | Cr 산화환원식과 표 21.5의 화합물 | ch21-010, ch21-140 | 비교표 · 해설 |
+| 20 | 표 21.6 Mn 염·산화물·과망간산 | ch21-011, ch21-164 | 비교표 · 해설 |
+| 21 | 표 21.7 Fe 산화물과 혼합 원자가 | ch21-139 | 비교표 |
+| 21 | 표 21.8 Co 염 | ch21-165 | 비교표 |
+| 22 | 표 21.9 Ni(II)와 도금 | ch21-130, ch21-166 | 비교표 · 해설 |
+| 23 | 표 21.10 합금 조성 | ch21-167 | 비교표 |
+| 23 | 표 21.11 Cu(I/II) 염 | ch21-069 | 비교표 |
+| 24 | 21.3~4 학습 목표만 제시 | — | 카드 제외 |
+| 25 | 대괄호와 리간드·반대 이온·전하 | ch21-012, ch21-013, ch21-014, ch21-070 | 해설 |
+| 26 | Werner의 HCl 처리와 AgCl 실험 | ch21-016, ch21-168 | 비교표 |
+| 27 | 네 착염 구조·전도도·해리 입자 수 | ch21-015, ch21-168 | 비교표 · 해설 |
+| 28 | 금속별 배위수와 2·4·6의 모형 | ch21-017, ch21-018, ch21-071 | 비교표 · 해설 |
+| 29 | Ag⁺와 암모니아의 단계별 평형 및 상수 곱 | ch21-023, ch21-131 | 해설 |
+| 30 | 전자쌍 제공 그림과 한자리·킬레이트 분류 | ch21-013, ch21-019, ch21-020, ch21-021, ch21-022 | 해설 |
+| 31 | 표 21.13 en·oxalate·dien·EDTA의 주개 | ch21-124, ch21-125, ch21-126, ch21-141, ch21-142 | 구조식 |
+| 32 | 탄산·옥살산 이온과 en | ch21-125, ch21-126 | 구조식 |
+| 32 | Pt(en)₃와 Co–EDTA 모형 | ch21-072, ch21-169 | 해설 |
+| 33 | 명명 순서·배수사·산화수·음이온 어미 | ch21-024, ch21-025, ch21-026, ch21-027, ch21-028, ch21-073 | 해설 |
+| 34 | 리간드 결합 원자 표 | ch21-127, ch21-128 | 해설 |
+| 34 | 착물 명칭 예시표 | ch21-025★, ch21-170 | 비교표 · 해설 |
+| 35 | Co(III) 착염 단계별 명명 | ch21-029 | 해설 |
+| 36 | 문제 21.1a Co(II) | ch21-097, ch21-100 | 해설 |
+| 36 | 문제 21.1b Fe(III) | ch21-030 | 해설 |
+| 36 | 문제 21.1c en과 nitro | ch21-101, ch21-102 | 해설 |
+| 36 | 문제 21.1d Pt(IV) | ch21-103, ch21-104 | 해설 |
+| 36 | 표 21.15 라틴어명 | ch21-170 | 비교표 |
+| 37 | 문제 21.2a Pt 착염 | ch21-105 | 해설 |
+| 37 | 문제 21.2b Co 착염 | ch21-074 | 해설 |
+| 38 | 문제 a 염화코발트 착염 | ch21-075 | 해설 |
+| 38 | 문제 b aqua·carbonyl | ch21-106 | 해설 |
+| 38 | 문제 c en·iodide | ch21-107 | 해설 |
+| 39 | 그림 21.8 연결과 공간 배열의 분류 | ch21-031 | 해설 |
+| 40 | Cr 염의 분류 정정 | ch21-033, ch21-129 | 해설 |
+| 40 | Co–NO₂와 Co–ONO | ch21-032, ch21-098 | 해설 |
+| 41 | 그림 21.11 평면 Pt와 cisplatin | ch21-034, ch21-035 | 도식 |
+| 42 | 팔면체 Co의 두 Cl 위치 | ch21-171, ch21-034 | 도식 · 비교표 |
+| 42 | 심화 fac/mer는 세 동일 리간드로 확장 | ch21-036 | 비교표 |
+| 43 | 편광계 도식과 회전 방향 | ch21-076 | 해설 |
+| 44 | 손과 Co(en)₃ 거울상·회전 부호 | ch21-076, ch21-172 | 해설 |
+| 45 | 거울상 분자와 라세미 혼합물의 상쇄 | ch21-037, ch21-038, ch21-077 | 해설 |
+| 46 | Co(en)₂Cl₂의 trans 대칭·cis 거울상 | ch21-039 | 해설 |
+| 47 | 문제 21.3 기하 이성질 | ch21-078 | 해설 |
+| 47 | 문제 21.3 광학 활성 | ch21-079 | 해설 |
+| 48 | 문제 네 분류에서 I·II 선택 | ch21-108, ch21-129, ch21-155 | 해설 |
+| 49 | 21.5~6 학습 목표만 제시 | — | 카드 제외 |
+| 50 | 네 배위 모형과 혼성 대응 | ch21-040, ch21-080 | 비교표 · 해설 |
+| 51 | 리간드 전자쌍과 빈 오비탈의 겹침 | ch21-040 | 해설 |
+| 52 | 점전하 가정 | ch21-041 | 해설 |
+| 52 | 루비 격자 사진과 Cr 치환 | ch21-173 | 해설 |
+| 53 | 다섯 오비탈의 축 방향과 갈라짐 | ch21-042, ch21-043, ch21-092 | 도식 |
+| 53 | 에너지 기준선 | ch21-132, ch21-133 | 비교표 |
+| 54 | 그림 21.22 Co(III)의 두 자기 상태 | ch21-046, ch21-047 | 도식 · 해설 |
+| 54 | d⁵·d⁷ 응용 | ch21-093, ch21-094, ch21-095, ch21-096 | 도식 |
+| 55 | 강한 장과 약한 장의 짝지음 비교 | ch21-044, ch21-045 | 도식 |
+| 56 | 문제 a Mn aqua 배치도 | ch21-081 | 도식 |
+| 56 | 문제 b Mn cyano 배치도 | ch21-082 | 도식 |
+| 57 | 문제 21.4 Fe(III) 홀전자로 장 판정 | ch21-050 | 도식 |
+| 58 | 분광화학적 계열과 전하 | ch21-048, ch21-049 | 해설 |
+| 58 | Co·Mn 강약 비교 | ch21-081, ch21-082 | 도식 |
+| 59 | 문제 21.5 Cr(II) 오비탈 채우기 | ch21-051 | 도식 |
+| 60 | 필터·색상환과 Ti 시료 | ch21-054, ch21-086 | 도식 · 해설 |
+| 60 | Co 착물의 보색 | ch21-174 | 비교표 |
+| 61 | 표 21.16 흡수 파장과 관찰색 일곱 쌍 | ch21-099, ch21-113, ch21-114 | 도식 · 해설 |
+| 62 | 바닥·들뜬상태와 파장식 | ch21-055, ch21-099 | 해설 |
+| 62 | 표 21.17 Cr 착물 색 | ch21-174 | 비교표 |
+| 63 | 문제 열 이온에서 d⁰·d¹⁰ 선택 | ch21-056, ch21-109, ch21-175 | 해설 |
+| 64 | 사면체 다섯 오비탈 방향과 4/9 근사 | ch21-057, ch21-112 | 도식 · 해설 |
+| 65 | e와 t₂ 준위 순서 | ch21-057 | 도식 |
+| 66 | 문제 21.6 사면체 CoCl₄ 배치 | ch21-058 | 도식 |
+| 67 | 축 제거와 평면 사각형 준위 | ch21-059, ch21-176 | 비교표 |
+| 68 | z축만 남긴 선형 준위 | ch21-087 | 비교표 |
+| 69 | 구형·사면체·팔면체·왜곡·평면 사각형 비교 | ch21-176 | 비교표 |
+| 70 | 문제 네 착물의 상자성 | ch21-083, ch21-110, ch21-122, ch21-156 | 도식 · 해설 |
+| 71 | 문제 Zn 무색 설명과 예외 | ch21-056, ch21-109 | 해설 |
+| 72 | 문제 Ni 홀전자 | ch21-052 | 해설 |
+| 72 | 문제 Fe 전자 수 | ch21-084 | 해설 |
+| 73 | 문제 CoF₆ | ch21-121 | 도식 |
+| 73 | 문제 Ni 두 장 비교 | ch21-123 | 해설 |
+| 74 | 문제 V²⁺ 구분 불필요 | ch21-053, ch21-085 | 해설 |
+| 74 | 문제 Cr²⁺ 홀전자 차 | ch21-111 | 해설 |
+| 75 | d¹~d¹⁰ CFSE 표·배치 | ch21-132, ch21-133, ch21-134 | 비교표 |
+| 75 | d⁶과 d⁵ 계산 | ch21-135, ch21-136, ch21-137 | 비교표 |
+| 76 | 21.7~8 학습 목표만 제시 | — | 카드 제외 |
+| 77 | 생체 역할과 질소고정효소 클러스터 그림 | ch21-120, ch21-177 | 비교표 · 해설 |
+| 78 | 멍게 V 사례와 B₁₂의 Co 구조 | ch21-115, ch21-120★ | 해설 |
+| 79 | 표 21.18 금속별 기능 | ch21-153, ch21-154, ch21-177 | 비교표 |
+| 80 | 산소 운반·저장과 전자 전달 | ch21-060, ch21-090 | 해설 |
+| 81 | porphine과 heme의 중심 및 네 N | ch21-061, ch21-178 | 비교표 · 해설 |
+| 82 | 엽록소·광합성도와 chlorin 유도체 | ch21-088, ch21-178 | 비교표 · 해설 |
+| 83 | P450 촉매 회로와 CO 흡수 | ch21-090, ch21-179 | 해설 |
+| 84 | myoglobin의 heme과 단백질 배위 | ch21-089, ch21-060★ | 비교표 · 해설 |
+| 85 | His와 산소의 여섯째 자리 전후 | ch21-089, ch21-062 | 비교표 · 해설 |
+| 86 | 사량체 그림과 혈액 색 정정 | ch21-062, ch21-180, ch21-181 | 해설 |
+| 87 | 야금 5단계 | ch21-063, ch21-182 | 해설 |
+| 88 | 열분해 | ch21-183 | 해설 |
+| 88 | 배소·제련 및 환원제 반응식 | ch21-063, ch21-116 | 해설 |
+| 89 | 광석 | ch21-091 | 해설 |
+| 89 | 고로의 단계별 환원·CO 재생·선철 | ch21-117, ch21-143, ch21-184 | 비교표 · 해설 |
+| 89 | 슬래그 | ch21-064, ch21-063 | 해설 |
 
-## Chapter 22: 페이지별 대조 작업 목록
+## Ch22_2026.pdf
 
-| PDF 쪽 | 원문 주제 단서 | 직접 출처로 지정된 카드 ID | 세부 항목 상태 |
-| --- | --- | --- | --- |
-| 1 | (22.1) Alkanes: Saturated hydrocarbons / To describe the nomenclature system for organic chemistry. | — | 그림·표·예제별 대조 필요 |
-| 2 | and their / Electronic Materials (OLED) | — | 그림·표·예제별 대조 필요 |
-| 3 | 22.1 Organic and Biological Molecules / Organic Chemistry as a Central Science | — | 그림·표·예제별 대조 필요 |
-| 4 | 22.1 Organic and Biological Molecules / Available Feedstocks | — | 그림·표·예제별 대조 필요 |
-| 5 | 22.1 Organic and Biological Molecules / Fossil Feedstocks | — | 그림·표·예제별 대조 필요 |
-| 6 | 22.1 Alkanes: Saturated Hydrocarbons / Organic Chemistry | ch22-001, ch22-002 | 그림·표·예제별 대조 필요 |
-| 7 | 22.1 Alkanes: Saturated Hydrocarbons / Saturated Hydrocarbons | ch22-002, ch22-003 | 그림·표·예제별 대조 필요 |
-| 8 | 22.1 Alkanes: Saturated Hydrocarbons / Normal Alkanes | ch22-002, ch22-095, ch22-227, ch22-228, ch22-229, ch22-230 | 그림·표·예제별 대조 필요 |
-| 9 | 22.1 Alkanes: Saturated Hydrocarbons / Isomerism in Alkanes | ch22-004, ch22-095 | 그림·표·예제별 대조 필요 |
-| 10 | 22.1 Alkanes: Saturated Hydrocarbons / Numbers of Alkanes as Constitutional Isomers | ch22-227, ch22-228, ch22-229, ch22-230 | 그림·표·예제별 대조 필요 |
-| 11 | 22.1 Alkanes: Saturated Hydrocarbons / Cyclic Alkanes | ch22-005, ch22-006 | 그림·표·예제별 대조 필요 |
-| 12 | Cyclopentane (C5H10) and Cyclohexane (C6H12) / Rings have bond angles that are close to the tetrahedral angles | ch22-007 | 그림·표·예제별 대조 필요 |
-| 13 | 22.1 Alkanes: Saturated Hydrocarbons / Rules for Naming Alkanes | ch22-008, ch22-009, ch22-010, ch22-129 | 그림·표·예제별 대조 필요 |
-| 14 | Identify the longest carbon chain. This chain is called the parent chain. / Identify all of the substituents (groups appendin | ch22-008, ch22-009, ch22-010, ch22-129 | 그림·표·예제별 대조 필요 |
-| 15 | 22.1 Alkanes: Saturated Hydrocarbons / If chains of equal length are competing for selection as the parent chain, then the ch | ch22-008, ch22-129 | 그림·표·예제별 대조 필요 |
-| 16 | Alkanes - saturated hydrocarbons / The names of the straight chain saturated hydrocarbons for up to a 12 carbon chain are | ch22-011, ch22-096, ch22-097, ch22-196, ch22-197 | 그림·표·예제별 대조 필요 |
-| 17 | 22.1 Alkanes: Saturated Hydrocarbons / Interactive Example 22.2 – Isomerism and Nomenclature | ch22-012, ch22-188, ch22-189, ch22-190, ch22-191, ch22-192 | 일부 문항 대조 (위 표) |
-| 18 | 22.1 Alkanes: Saturated Hydrocarbons / Interactive Example 22.3 - Structures from Names | ch22-135, ch22-136 | 일부 문항 대조 (위 표) |
-| 19 | 22.1 Alkanes: Saturated Hydrocarbons / Draw all the structural isomers for C8H18 that have the root name | ch22-098 | 일부 문항 대조 (위 표) |
-| 20 | 22.1 Alkanes: Saturated Hydrocarbons / Interactive Example 22.4 - Naming Cyclic Alkanes | ch22-137, ch22-138 | 일부 문항 대조 (위 표) |
-| 21 | A student gave a molecule the following name: / 3-methyl-4-isopropylpentane | ch22-099 | 일부 문항 대조 (위 표) |
-| 22 | 22.1 Alkanes: Saturated Hydrocarbons / Which of the following names is a correct one? | ch22-139, ch22-140 | 일부 문항 대조 (위 표) |
-| 23 | 22.2 Alkenes and Alkynes / Hydrocarbons that contain at least one carbon–carbon double bond | ch22-016, ch22-017 | 그림·표·예제별 대조 필요 |
-| 24 | 22.2 Alkenes and Alkynes / Rules for Naming Alkenes | ch22-018 | 그림·표·예제별 대조 필요 |
-| 25 | 22.2 Alkenes and Alkynes / Isomerism of Alkenes | ch22-019, ch22-101 | 그림·표·예제별 대조 필요 |
-| 26 | 22.2 Alkenes and Alkynes / Unsaturated hydrocarbons that contain at least one triple carbon–carbon | ch22-020, ch22-021 | 그림·표·예제별 대조 필요 |
-| 27 | 22.2 Alkenes and Alkynes / Interactive Example 22.5 - Naming Alkenes and Alkynes | ch22-141, ch22-142 | 일부 문항 대조 (위 표) |
-| 28 | 22.2 Alkenes and Alkynes / Name each of the following alkenes: | ch22-143, ch22-144 | 일부 문항 대조 (위 표) |
-| 29 | 22.2 Alkenes and Alkynes / How many isomers are there with the formula C2H2Br2? | ch22-024, ch22-102, ch22-145 | 일부 문항 대조 (위 표) |
-| 30 | 22.1 Alkanes: Saturated Hydrocarbons / Reactions of Alkanes | ch22-013, ch22-100 | 그림·표·예제별 대조 필요 |
-| 31 | 22.1 Alkanes: Saturated Hydrocarbons / Substitution Reactions of Alkanes | ch22-014, ch22-224 | 그림·표·예제별 대조 필요 |
-| 32 | 22.1 Alkanes: Saturated Hydrocarbons / Dehydrogenation Reactions of Alkanes | ch22-015, ch22-225 | 그림·표·예제별 대조 필요 |
-| 33 | 22.2 Alkenes and Alkynes / Addition Reactions | ch22-022, ch22-226 | 그림·표·예제별 대조 필요 |
-| 34 | 22.2 Alkenes and Alkynes / Halogenation and Polymerization | ch22-023 | 그림·표·예제별 대조 필요 |
-| 35 | (22.3) Aromatic hydrocarbons / To discuss the structures and reactivities of aromatic hydro-carbons. | — | 그림·표·예제별 대조 필요 |
-| 36 | 22.3 Aromatic Hydrocarbons / Aromatic Hydrocarbons | ch22-025 | 그림·표·예제별 대조 필요 |
-| 37 | 22.3 Aromatic Hydrocarbons / Delocalization of the π electrons makes the benzene ring behave | ch22-026, ch22-222, ch22-223 | 그림·표·예제별 대조 필요 |
-| 38 | 22.3 Aromatic Hydrocarbons / Nomenclature of Benzene Derivatives | ch22-027, ch22-193 | 그림·표·예제별 대조 필요 |
-| 39 | 22.3 Aromatic Hydrocarbons / The b of bromo precedes the n of nitro, | ch22-184 | 그림·표·예제별 대조 필요 |
-| 40 | 22.3 Aromatic Hydrocarbons / Table 22.3 - More Complex Aromatic Systems | ch22-028, ch22-194 | 그림·표·예제별 대조 필요 |
-| 41 | How many different “tetramethyl-benzenes” are possible? / 22.3 Aromatic Hydrocarbons | ch22-103 | 일부 문항 대조 (위 표) |
-| 42 | 22.4 Hydrocarbon Derivatives / Hydrocarbon Derivatives - An Introduction | ch22-029 | 그림·표·예제별 대조 필요 |
-| 43 | 22.4 Hydrocarbon Derivatives / Contain the hydroxyl group (—OH) | ch22-030, ch22-032 | 그림·표·예제별 대조 필요 |
-| 44 | 22.4 Hydrocarbon Derivatives / Classification of Alcohols | ch22-031, ch22-130 | 그림·표·예제별 대조 필요 |
-| 45 | 22.4 Hydrocarbon Derivatives / Industrial preparation: Hydrogenation of carbon monoxide | ch22-104, ch22-198 | 그림·표·예제별 대조 필요 |
-| 46 | Found in beer, wine, and whiskey / Produced by the fermentation of glucose in grapes, corn, and barley | ch22-105, ch22-106 | 그림·표·예제별 대조 필요 |
-| 47 | 22.4 Hydrocarbon Derivatives / Polyhydroxyl Alcohols | ch22-033 | 그림·표·예제별 대조 필요 |
-| 48 | 22.4 Hydrocarbon Derivatives / Simplest aromatic compound with an attached —OH group | ch22-034 | 그림·표·예제별 대조 필요 |
-| 49 | Interactive Example 22.6 - Naming and Classifying Alcohols / For the following alcohol, give the systematic name and specify | ch22-146, ch22-147, ch22-148 | 일부 문항 대조 (위 표) |
-| 50 | 22.4 Hydrocarbon Derivatives / Ether: –O– group | ch22-035, ch22-217 | 그림·표·예제별 대조 필요 |
-| 51 | Aldehydes and Ketones / Contain the carbonyl group, which has the following structure: | ch22-036, ch22-037, ch22-107 | 그림·표·예제별 대조 필요 |
-| 52 | 22.4 Hydrocarbon Derivatives / Systematic Nomenclature of Aldehydes and Ketones | ch22-036, ch22-037 | 그림·표·예제별 대조 필요 |
-| 53 | 22.4 Hydrocarbon Derivatives / Aldehydes and Ketones - Uses | ch22-210, ch22-211 | 그림·표·예제별 대조 필요 |
-| 54 | 22.4 Hydrocarbon Derivatives / Carboxylic Acids | ch22-040 | 그림·표·예제별 대조 필요 |
-| 55 | 22.4 Hydrocarbon Derivatives / Carboxylic acid reacts with an alcohol to form an ester and a water | ch22-041, ch22-042, ch22-108 | 그림·표·예제별 대조 필요 |
-| 56 | 22.4 Hydrocarbon Derivatives / Triglyceride: an ester derived from glycerol and three fatty acids | ch22-043 | 그림·표·예제별 대조 필요 |
-| 57 | 22.4 Hydrocarbon Derivatives / Aspirin: Acetylsalicylic acid is the product of the reaction between | ch22-195 | 그림·표·예제별 대조 필요 |
-| 58 | 22.4 Hydrocarbon Derivatives / Derivatives of ammonia | ch22-044 | 그림·표·예제별 대조 필요 |
-| 59 | 22.4 Hydrocarbon Derivatives | ch22-212, ch22-213, ch22-214, ch22-215, ch22-216 | 그림·표·예제별 대조 필요 |
-| 60 | 22.4 Hydrocarbon Derivatives / Carboxylic acid reacts with an amine to form an amide and a water | ch22-045, ch22-046 | 그림·표·예제별 대조 필요 |
-| 61 | 22.4 Hydrocarbon Derivatives / H2CCHCH2N(CH3)2 is: | ch22-109, ch22-149 | 일부 문항 대조 (위 표) |
-| 62 | 22.4 Hydrocarbon Derivatives / Which of the following types of compounds may lack an sp2-hybridized | ch22-150, ch22-151 | 일부 문항 대조 (위 표) |
-| 63 | 22.4 Hydrocarbon Derivatives / Oxidation of secondary alcohols results in: | ch22-038, ch22-039, ch22-110, ch22-130 | 일부 문항 대조 (위 표) |
-| 64 | 22.4 Hydrocarbon Derivatives / Which of the following is optically active (i.e., chiral)? | ch22-038, ch22-047, ch22-111, ch22-152, ch22-234 | 일부 문항 대조 (위 표) |
-| 65 | 22.4 Hydrocarbon Derivatives / The boiling point of methanol is much higher than that of ethane | ch22-185 | 일부 문항 대조 (위 표) |
-| 66 | (22.5) Polymers / To show how polymers are formed from monomers via two types of polymerization reactions. | — | 그림·표·예제별 대조 필요 |
-| 67 | 22.5 Polymers | — | 그림·표·예제별 대조 필요 |
-| 68 | 22.5 Polymers / In 2019, the global production of plastics reached 368 million metric tons, with 57.9 | ch22-231 | 그림·표·예제별 대조 필요 |
-| 69 | 22.5 Polymers / Polymers - An Introduction | ch22-048, ch22-049, ch22-053, ch22-131 | 그림·표·예제별 대조 필요 |
-| 70 | 22.5 Polymers / Types of Polymerization | ch22-049, ch22-050, ch22-052, ch22-131 | 그림·표·예제별 대조 필요 |
-| 71 | 22.5 Polymers / Addition polymerization 1: free radical chain reaction | ch22-050, ch22-055, ch22-131, ch22-153 | 그림·표·예제별 대조 필요 |
-| 72 | 22.5 Polymers / Termination 2 | ch22-050, ch22-153 | 그림·표·예제별 대조 필요 |
-| 73 | 22.5 Polymers / Branched polymeric chain | ch22-204 | 그림·표·예제별 대조 필요 |
-| 74 | Addition polymerization 2: ion initiated chain reaction / Polymerization of acrylonitrile | ch22-112, ch22-154 | 그림·표·예제별 대조 필요 |
-| 75 | 22.5 Polymers / Initiation | ch22-154 | 그림·표·예제별 대조 필요 |
-| 76 | 22.5 Polymers / Condensation polymerization | ch22-051, ch22-052, ch22-058, ch22-113, ch22-132 | 그림·표·예제별 대조 필요 |
-| 77 | Nylon 46: an aliphatic polyamide formed by the polycondensation of / two monomers (1,4-diaminobutane and adipic acid) | ch22-059, ch22-114, ch22-132 | 그림·표·예제별 대조 필요 |
-| 78 | With excess phenol, acid catalyst… / (1) Addition of formaldehyde to phenol to give methylolphenol | ch22-155 | 그림·표·예제별 대조 필요 |
-| 79 | A mixture of phenol / formaldehyde dissolved in acetic acid + HCl / Phenol-formaldehyde polymer | ch22-155 | 그림·표·예제별 대조 필요 |
-| 80 | 22.5 Polymers / With excess formaldehyde … | ch22-065, ch22-155 | 그림·표·예제별 대조 필요 |
-| 81 | 22.5 Polymers / Pure natural and synthetic | ch22-060 | 그림·표·예제별 대조 필요 |
-| 82 | 22.5 Polymers / Table 22.7 - Some Common Synthetic Polymers and Their Monomers and Applications | ch22-056, ch22-205, ch22-206 | 그림·표·예제별 대조 필요 |
-| 83 | Polyethylene / Polypropylene | ch22-231 | 그림·표·예제별 대조 필요 |
-| 84 | 22.5 Polymers | — | 그림·표·예제별 대조 필요 |
-| 85 | • Polycarbonate (PC) / The main polycarbonate material is produced by the reaction of | ch22-059, ch22-115 | 그림·표·예제별 대조 필요 |
-| 86 | 22.5 Polymers / Polyethylene | ch22-061 | 그림·표·예제별 대조 필요 |
-| 87 | High-density polyethylene (HDPE) / Comprises straight-chain molecules | ch22-061, ch22-116 | 그림·표·예제별 대조 필요 |
-| 88 | 22.5 Polymers / Polypropylene | ch22-054, ch22-116 | 그림·표·예제별 대조 필요 |
-| 89 | Tacticity: Types of Chain Arrangements / Isotactic chain: CH3 groups arranged on the same side of the chain | ch22-062, ch22-063, ch22-064 | 그림·표·예제별 대조 필요 |
-| 90 | 22.5 Polymers / Polystyrene | ch22-057 | 그림·표·예제별 대조 필요 |
-| 91 | 22.5 Polymers / Polystyrene-based copolymer, acrylonitrile-butadiene-styrene (ABS) is a | ch22-066 | 그림·표·예제별 대조 필요 |
-| 92 | Polyvinyl chloride(PVC) / Monomer: Vinyl chloride | ch22-055 | 그림·표·예제별 대조 필요 |
-| 93 | (22.6) Natural polymers / To describe the levels of structure and the functions of proteins. | — | 그림·표·예제별 대조 필요 |
-| 94 | Amino acids / - Amine (–NH2) + Carboxylic acid (–COOH) groups | ch22-067, ch22-068, ch22-069, ch22-218, ch22-219, ch22-220 | 그림·표·예제별 대조 필요 |
-| 95 | 22.6 Natural Polymers / α-Amino Acids: Building blocks of all proteins | ch22-067, ch22-117 | 그림·표·예제별 대조 필요 |
-| 96 | 22.6 Natural Polymers | ch22-163, ch22-164, ch22-165, ch22-166, ch22-167, ch22-168, ch22-169, ch22-170, ch22-171, ch22-172, ch22-173, ch22-174, ch22-175, ch22-177, ch22-178, ch22-179, ch22-180, ch22-181, ch22-182, ch22-183 | 그림·표·예제별 대조 필요 |
-| 97 | 22.6 Natural Polymers / Bonding in Amino Acids | ch22-070 | 그림·표·예제별 대조 필요 |
-| 98 | 22.6 Natural Polymers / Molar masses: about 6000 to over 1,000,000 g/mol | ch22-071, ch22-077, ch22-118 | 그림·표·예제별 대조 필요 |
-| 99 | 이미지·도표: 시각적 항목 대조 필요 | ch22-163, ch22-164, ch22-165, ch22-166, ch22-167, ch22-168, ch22-169, ch22-170, ch22-171, ch22-172, ch22-173, ch22-174, ch22-175, ch22-176, ch22-177, ch22-178, ch22-179, ch22-180, ch22-181, ch22-182, ch22-183 | 그림·표·예제별 대조 필요 |
-| 100 | 22.6 Natural Polymers / Secondary Structure | ch22-072 | 그림·표·예제별 대조 필요 |
-| 101 | 22.6 Natural Polymers / Fibrous proteins: only play a structural function | ch22-119 | 그림·표·예제별 대조 필요 |
-| 102 | 22.6 Natural Polymers / Pleated Sheet Arrangement | ch22-072, ch22-074 | 그림·표·예제별 대조 필요 |
-| 103 | α-Helical Arrangement / α-helix: Result of intrachain hydrogen bonding | ch22-072, ch22-073 | 그림·표·예제별 대조 필요 |
-| 104 | 22.6 Natural Polymers / Random-Coil Arrangement of Proteins | ch22-186 | 그림·표·예제별 대조 필요 |
-| 105 | 이미지·도표: 시각적 항목 대조 필요 | ch22-232 | 그림·표·예제별 대조 필요 |
-| 106 | 22.6 Natural Polymers / Tertiary Structure | ch22-075, ch22-076 | 그림·표·예제별 대조 필요 |
-| 107 | 22.6 Natural Polymers | ch22-221 | 그림·표·예제별 대조 필요 |
-| 108 | 22.6 Natural Polymers / Protein Damage | ch22-078 | 그림·표·예제별 대조 필요 |
-| 109 | Interactive Example 22.7 - Tripeptide Sequences / Write the sequences of all possible tripeptides composed of the amino | ch22-120, ch22-156, ch22-203 | 일부 문항 대조 (위 표) |
-| 110 | 22.6 Natural Polymers / Carbohydrates, Cn(H2O)m | ch22-079, ch22-080, ch22-121 | 그림·표·예제별 대조 필요 |
-| 111 | Cyclic Structure of Monosaccharides / Monosaccharides cyclize or form a ring structure in aqueous solutions | ch22-081, ch22-133 | 그림·표·예제별 대조 필요 |
-| 112 | Optical Isomerism in Simple Sugars / A carbon atom with four different groups bonded to it in a tetrahedral | ch22-082, ch22-133, ch22-157, ch22-158 | 그림·표·예제별 대조 필요 |
-| 113 | 22.6 Natural Polymers | ch22-199, ch22-200, ch22-201, ch22-202, ch22-209 | 그림·표·예제별 대조 필요 |
-| 114 | 22.6 Natural Polymers | ch22-159, ch22-199, ch22-200, ch22-201, ch22-202, ch22-209 | 그림·표·예제별 대조 필요 |
-| 115 | 22.6 Natural Polymers / Interactive Example 22.9 - Chiral Carbons in Carbohydrates | ch22-122 | 일부 문항 대조 (위 표) |
-| 116 | Cyclic Structure of Monosaccharides / Monosaccharides cyclize or form a ring structure in aqueous solutions | ch22-080 | 그림·표·예제별 대조 필요 |
-| 117 | 22.6 Natural Polymers / Disaccharides | ch22-083, ch22-160 | 그림·표·예제별 대조 필요 |
-| 118 | Two simple sugars condensed with elimination of H2O / Lactose : glucose + galactose | ch22-084, ch22-085, ch22-086 | 그림·표·예제별 대조 필요 |
-| 119 | 22.6 Natural Polymers / Polysaccharides | ch22-087, ch22-123, ch22-124, ch22-134 | 그림·표·예제별 대조 필요 |
-| 120 | 22.6 Natural Polymers / Cellulose | ch22-088, ch22-089, ch22-125, ch22-134 | 그림·표·예제별 대조 필요 |
-| 121 | 22.6 Natural Polymers / Polysaccharides | ch22-088 | 그림·표·예제별 대조 필요 |
-| 122 | 22.6 Natural Polymers / Nucleic Acids and Nucleotides | ch22-090, ch22-091, ch22-126, ch22-161, ch22-207, ch22-208 | 그림·표·예제별 대조 필요 |
-| 123 | 22.6 Natural Polymers / Nucleic Acids and Nucleotides | ch22-091, ch22-092, ch22-093, ch22-127 | 그림·표·예제별 대조 필요 |
-| 124 | Structure of the nucleotide, adenosine monophosphate (AMP). / The OH- group in the inset is replaced by H- in the deoxy form  | ch22-187 | 그림·표·예제별 대조 필요 |
-| 125 | Key to DNA’s functioning is its double-helical structure with / complementary bases on the two strands | ch22-092, ch22-233 | 그림·표·예제별 대조 필요 |
-| 126 | 22.6 Natural Polymers | ch22-233 | 그림·표·예제별 대조 필요 |
-| 127 | 22.6 Natural Polymers / Unwinding of DNA Strands | ch22-093 | 그림·표·예제별 대조 필요 |
-| 128 | 22.6 Natural Polymers / Protein Synthesis | ch22-094, ch22-128, ch22-162 | 그림·표·예제별 대조 필요 |
+|쪽|교안 항목|연결 카드|정답 화면|
+|---|---|---|---|
+| 1 | 22.1~2 학습 목표 | — | 카드 제외 |
+| 2 | 농약·향료·OLED·의약품과 고분자 사례에서 작용기 찾기 | ch22-235, ch22-237 | 구조식 |
+| 3 | 같은 구조의 작용기 강조와 MMA 중합 | ch22-235, ch22-237 | 구조식 |
+| 4 | 화석·바이오 원료 구조 비교 | ch22-236 | 해설 |
+| 5 | 원료에서 표적 분자로 이어지는 합성 개념도 | ch22-236, ch22-235, ch22-237 | 구조식 · 해설 |
+| 6 | 탄화수소와 포화 여부 | ch22-001, ch22-002 | 해설 |
+| 7 | 메테인의 혼성과 에테인~뷰테인 모형 | ch22-003, ch22-238 | 비교표 · 해설 |
+| 8 | 표 22.1 직쇄식·물성 | ch22-002, ch22-238 | 비교표 · 해설 |
+| 8 | 이성질체 수 | ch22-095, ch22-227, ch22-228, ch22-229, ch22-230 | 구조식 · 비교표 |
+| 9 | 뷰테인 두 골격 | ch22-004, ch22-239 | 구조식 · 해설 |
+| 9 | 펜테인 세 골격 | ch22-095 | 구조식 |
+| 10 | C₁~C₅₀ 이성질체 수 증가표의 대표값 | ch22-239, ch22-227, ch22-228, ch22-229, ch22-230 | 구조식 · 비교표 |
+| 11 | 고리 3~6각형과 60° 결합각 변형 | ch22-005, ch22-006 | 해설 |
+| 12 | 의자형·배형과 고리 긴장 | ch22-007 | 해설 |
+| 13 | 접미사와 치환기 | ch22-008, ch22-009, ch22-010, ch22-129 | 해설 |
+| 13 | 두 주사슬 그림 | ch22-240 | 구조식 |
+| 14 | 첫 차이·배수사·알파벳순 | ch22-008, ch22-009, ch22-010, ch22-129, ch22-240 | 구조식 · 해설 |
+| 15 | 같은 길이 사슬·고리 접두사·구두점 | ch22-008, ch22-129, ch22-240 | 구조식 · 해설 |
+| 16 | C₁~C₁₂ 명칭 | ch22-011, ch22-241 | 해설 |
+| 16 | 네 가지 가지형 알킬 | ch22-096, ch22-097, ch22-196, ch22-197 | 해설 |
+| 17 | 문제 22.2 다섯 골격과 이름 | ch22-012, ch22-188, ch22-189, ch22-190, ch22-191, ch22-192 | 구조식 |
+| 18 | 문제 22.3a nonane | ch22-135 | 구조식 |
+| 18 | 문제 22.3b heptane | ch22-136 | 구조식 |
+| 19 | 문제 methylheptane 세 위치 | ch22-098 | 구조식 |
+| 20 | 문제 22.4a 치환 육각형 | ch22-137 | 구조식 |
+| 20 | 문제 22.4b 치환 사각형 | ch22-138 | 구조식 |
+| 21 | 문제 최장 사슬 수정 | ch22-099 | 도식 |
+| 22 | 문제 올바른 명칭 | ch22-139 | 해설 |
+| 22 | 문제 가장 낮은 끓는점 | ch22-140 | 해설 |
+| 23 | 에텐의 σ와 π 및 sp² | ch22-016, ch22-017 | 도식 · 해설 |
+| 24 | 두 뷰텐과 고리 알켄의 번호 | ch22-018, ch22-242 | 구조식 · 해설 |
+| 25 | 2-butene의 cis/trans와 회전 제한 | ch22-019, ch22-101 | 도식 · 해설 |
+| 26 | 에타인의 sp와 두 π 결합 | ch22-020, ch22-021 | 도식 |
+| 27 | 문제 22.5a E 배치 | ch22-141 | 구조식 |
+| 27 | 문제 22.5b 삼중결합 | ch22-142 | 구조식 |
+| 28 | 문제 a 여섯 탄소 | ch22-143 | 구조식 |
+| 28 | 문제 b 일곱 탄소 | ch22-144 | 구조식 |
+| 29 | 문제 C₂H₂Br₂ 세 구조 | ch22-024, ch22-145 | 구조식 · 해설 |
+| 29 | 문제 잘못된 cis 명칭 | ch22-102 | 해설 |
+| 30 | 뷰테인 연소식 | ch22-013, ch22-100 | 해설 |
+| 30 | 연료 분획 | ch22-243 | 해설 |
+| 31 | 빛에 의한 네 차례 치환 | ch22-014, ch22-224, ch22-244 | 해설 |
+| 32 | 에테인 탈수소화 | ch22-015, ch22-225 | 해설 |
+| 33 | 프로펜 접촉 수소화 | ch22-022, ch22-226 | 해설 |
+| 34 | Br₂ 첨가식과 중합 도입 | ch22-023, ch22-245 | 구조식 · 해설 |
+| 35 | 22.3~4 학습 목표 | — | 카드 제외 |
+| 36 | 벤젠 120°·두 공명식·원 표기 | ch22-025 | 도식 |
+| 37 | 염소화·나이트로화·메틸 치환 | ch22-026, ch22-222, ch22-223, ch22-246 | 구조식 · 도식 · 해설 |
+| 38 | 톨루엔과 자일렌 세 구조 | ch22-027, ch22-193 | 구조식 |
+| 39 | 다이브로모·클로로톨루엔·번호 수정과 phenyl | ch22-184, ch22-247 | 구조식 · 해설 |
+| 40 | 표 22.3 융합 고리 2·3·5개 | ch22-028, ch22-194, ch22-248 | 구조식 · 해설 |
+| 41 | 문제 네 methyl의 세 치환 패턴 | ch22-103 | 구조식 |
+| 42 | 작용기 분류표와 R–X | ch22-029, ch22-249 | 비교표 |
+| 43 | 알코올 명명표 | ch22-030 | 도식 |
+| 43 | 끓는점과 몰질량 정정 | ch22-032, ch22-250 | 해설 |
+| 44 | 1·2·3차 알코올 일반식 | ch22-031, ch22-130 | 해설 |
+| 45 | 메탄올 합성·용도와 독성 | ch22-104, ch22-198 | 해설 |
+| 46 | 에탄올 발효와 에텐 수화 | ch22-105, ch22-106 | 해설 |
+| 47 | 에틸렌 글리콜의 OH 두 개 | ch22-033 | 구조식 |
+| 48 | 페놀 구조와 큐멘 공정도 | ch22-034, ch22-251 | 구조식 |
+| 49 | 문제 22.6a 2차 | ch22-146 | 구조식 |
+| 49 | 문제 22.6b 1차 | ch22-147 | 구조식 |
+| 49 | 문제 22.6c 3차 | ch22-148 | 구조식 |
+| 50 | 에터와 알코올의 탄소 수별 끓는점 | ch22-035, ch22-217 | 도식 · 비교표 |
+| 51 | 카보닐 양옆 및 알코올 산화 | ch22-036, ch22-037, ch22-107 | 도식 · 해설 |
+| 52 | 알데하이드·케톤의 계통명과 관용명 | ch22-036, ch22-037, ch22-252 | 구조식 · 도식 |
+| 53 | 바닐린·계피·뷰탄알의 구조 | ch22-210, ch22-211, ch22-252 | 구조식 |
+| 54 | 카복실기와 아세트산 세 경로 | ch22-040, ch22-253 | 도식 · 해설 |
+| 55 | 에스터화·명명 | ch22-041, ch22-042, ch22-108 | 도식 |
+| 55 | 오렌지 향 구조 | ch22-254 | 구조식 |
+| 56 | 글리세롤과 지방산 세 사슬 | ch22-043 | 해설 |
+| 57 | 아스피린 반응식 | ch22-195 | 구조식 |
+| 57 | 진통제 세 구조 비교 | ch22-255 | 구조식 |
+| 58 | 질소에 직접 붙는 탄소기 수 | ch22-044 | 구조식 |
+| 59 | 지방족 및 방향족 아민 표 | ch22-212, ch22-213, ch22-214, ch22-215, ch22-216 | 구조식 |
+| 60 | 탈수와 다이메틸아세트아마이드 | ch22-045, ch22-046, ch22-256 | 구조식 · 도식 · 해설 |
+| 61 | 문제 알켄·3차 아민 | ch22-109 | 구조식 |
+| 61 | 문제 cis/trans 네 후보 | ch22-149, ch22-257 | 도식 · 해설 |
+| 62 | 문제 sp² 없는 예 | ch22-150 | 해설 |
+| 62 | 문제 카보닐만 포함한 조합 | ch22-151 | 해설 |
+| 63 | 문제 2차 산화 | ch22-039 | 해설 |
+| 63 | 문제 2-methylbutan-1-ol | ch22-110, ch22-130 | 해설 |
+| 64 | 문제 키랄성 다섯 후보 | ch22-047, ch22-111, ch22-152, ch22-234 | 구조식 · 해설 |
+| 64 | 문제 1차 산화 | ch22-038 | 해설 |
+| 65 | 문제 메탄올과 에테인의 수소 결합 | ch22-185, ch22-250 | 해설 |
+| 66 | 22.5 학습 목표 | — | 카드 제외 |
+| 67 | 재료 시대를 비교하는 도입 만화 | — | 카드 제외 |
+| 68 | 2019년 플라스틱 비율 원형 차트 | ch22-231 | 비교표 |
+| 69 | 에텐에서 PE로 전환 | ch22-048, ch22-049, ch22-053, ch22-131 | 도식 · 해설 |
+| 70 | 라디칼 성장과 단일 중합체 | ch22-049, ch22-050, ch22-052, ch22-131 | 해설 |
+| 71 | 과산화물 개시와 PVC 성장 | ch22-050, ch22-055, ch22-131, ch22-153 | 도식 · 해설 |
+| 72 | 결합 종결과 불균등화 | ch22-050, ch22-153 | 해설 |
+| 73 | 수소 이동과 가지 생성 | ch22-204 | 해설 |
+| 74 | PAN 단량체·개시종 | ch22-112, ch22-154 | 해설 |
+| 75 | 음이온 개시·성장·종결 | ch22-154, ch22-258 | 해설 |
+| 76 | 나일론 6 축합 | ch22-051, ch22-052, ch22-113 | 해설 |
+| 76 | 6,6의 두 단량체 | ch22-058, ch22-132, ch22-259 | 도식 · 해설 |
+| 77 | 나일론 4,6 | ch22-114, ch22-132, ch22-259 | 도식 · 해설 |
+| 77 | PET 반복 단위 | ch22-059, ch22-260 | 구조식 · 해설 |
+| 78 | 메틸올페놀과 선형 수지 생성 | ch22-155 | 해설 |
+| 79 | 페놀 수지 생성 실험 사진 | ch22-155 | 해설 |
+| 80 | 다중 치환체와 가교 수지 | ch22-065, ch22-155 | 해설 |
+| 81 | 고무의 황 가교 전후와 타이어 | ch22-060 | 해설 |
+| 82 | 표 22.7 여덟 고분자·단량체·용도 | ch22-056, ch22-205, ch22-206 | 비교표 |
+| 83 | 68쪽 비율과 일곱 고분자 목록 반복 | ch22-231 | 비교표 |
+| 84 | 절 제목과 쪽 번호만 있는 빈 화면 | — | 카드 제외 |
+| 85 | PC 원료와 온실 | ch22-115 | 해설 |
+| 85 | PET 원료와 병 | ch22-059, ch22-260 | 구조식 · 해설 |
+| 86 | LDPE 라디칼 분지와 필름 | ch22-061 | 도식 |
+| 87 | HDPE 선형 사슬과 촉매·용기 | ch22-061, ch22-116 | 도식 · 해설 |
+| 88 | PP 단량체와 입체 선택성 | ch22-054, ch22-116, ch22-261 | 해설 |
+| 89 | methyl 배열 세 가지 | ch22-062, ch22-063, ch22-064 | 도식 |
+| 89 | 결정성 | ch22-261 | 해설 |
+| 90 | styrene과 불규칙 phenyl | ch22-057, ch22-262 | 해설 |
+| 91 | ABS 세 단량체와 용도 | ch22-066 | 해설 |
+| 92 | PVC 단량체와 제품 사진 | ch22-055 | 도식 |
+| 93 | 22.6 학습 목표 | — | 카드 제외 |
+| 94 | glycine의 세 pH 구조 | ch22-067, ch22-068, ch22-069, ch22-218, ch22-219, ch22-220 | 도식 · 해설 |
+| 95 | α 탄소와 곁사슬 극성 | ch22-067, ch22-117 | 도식 · 해설 |
+| 96 | L-Ala와 20종의 곁사슬 | ch22-163, ch22-164, ch22-165, ch22-166, ch22-167, ch22-168, ch22-169, ch22-170, ch22-171, ch22-172, ch22-173, ch22-174, ch22-175, ch22-177, ch22-178, ch22-179, ch22-180, ch22-181, ch22-182, ch22-183 | 구조식 |
+| 97 | dipeptide 축합과 나일론 비교 | ch22-070, ch22-263 | 도식 · 해설 |
+| 98 | Lys–Ala–Leu와 N→C 방향 | ch22-071, ch22-077, ch22-118, ch22-263 | 해설 |
+| 99 | 전하·극성·특수 곁사슬별 21종 | ch22-163, ch22-164, ch22-165, ch22-166, ch22-167, ch22-168, ch22-169, ch22-170, ch22-171, ch22-172, ch22-173, ch22-174, ch22-175, ch22-176, ch22-177, ch22-178, ch22-179, ch22-180, ch22-181, ch22-182, ch22-183 | 구조식 |
+| 100 | 주사슬 C=O와 N–H 사이 수소 결합 | ch22-072 | 해설 |
+| 101 | 섬유상과 구상 단백질의 기능 | ch22-119 | 해설 |
+| 102 | 실크 β 병풍의 가닥 사이 결합 | ch22-072, ch22-074 | 해설 |
+| 103 | α 나선 안의 수소 결합 | ch22-072, ch22-073 | 해설 |
+| 104 | myoglobin의 불규칙 구간 | ch22-186 | 해설 |
+| 105 | AlphaFold와 구조 예측 사례 | ch22-232 | 해설 |
+| 106 | 다섯 상호작용과 Cys 산화 | ch22-075, ch22-076 | 해설 |
+| 107 | 파마의 환원·재배열·재산화 | ch22-221 | 해설 |
+| 108 | 변성 원인과 풀림 그림 | ch22-078 | 해설 |
+| 109 | 문제 22.7 여섯 서열 | ch22-120, ch22-203 | 해설 |
+| 109 | 문제 22.8 서로 다른 20종 순열 | ch22-156 | 해설 |
+| 110 | 단당류 분류 | ch22-079, ch22-080, ch22-121 | 해설 |
+| 110 | 포도당 고리 평형 | ch22-264 | 해설 |
+| 111 | 두 아노머와 C1 | ch22-081, ch22-133, ch22-264 | 도식 · 해설 |
+| 112 | glyceraldehyde 거울상·포도당 중심 네 개 | ch22-082, ch22-133, ch22-157, ch22-158 | 도식 · 해설 |
+| 113 | 오탄당 세 구조 | ch22-200, ch22-201, ch22-209 | 도식 |
+| 113 | 육탄당과 지워진 그림 | ch22-199, ch22-202 | 도식 |
+| 114 | 수정 galactose와 glucose | ch22-159 | 도식 |
+| 114 | 나머지 다섯 Fischer 구조 | ch22-199, ch22-200, ch22-201, ch22-202, ch22-209 | 도식 |
+| 115 | 문제 22.9 오탄당 C2~4 | ch22-122 | 해설 |
+| 116 | 과당의 오원환·육원환 | ch22-080, ch22-265 | 해설 |
+| 117 | 설탕의 축합 | ch22-083, ch22-266 | 비교표 · 해설 |
+| 117 | 가수분해 위치 정정 | ch22-160 | 해설 |
+| 118 | 이당류 세 조합과 연결 위치 | ch22-084, ch22-085, ch22-086, ch22-266, ch22-267 | 비교표 · 해설 |
+| 119 | 녹말 두 성분과 분지 | ch22-087, ch22-123, ch22-124, ch22-134 | 해설 |
+| 120 | 셀룰로스 | ch22-088, ch22-125 | 비교표 · 해설 |
+| 120 | 글리코젠과 소화 | ch22-089, ch22-134 | 비교표 · 해설 |
+| 121 | α·β 포도당 결합 방향 | ch22-088 | 비교표 |
+| 122 | 두 당과 인산 | ch22-090, ch22-091, ch22-126, ch22-161 | 해설 |
+| 122 | 염기 다섯 구조 | ch22-207, ch22-208 | 구조식 |
+| 123 | 뉴클레오사이드와 인산 골격·상보성 | ch22-091, ch22-092, ch22-093, ch22-127, ch22-268 | 도식 · 해설 |
+| 124 | AMP 모형과 2′ 차이 | ch22-187, ch22-268 | 해설 |
+| 125 | 염기쌍의 공간 모형 | ch22-092, ch22-233 | 도식 · 해설 |
+| 126 | 이중나선과 수소 결합 2·3개 | ch22-233 | 해설 |
+| 127 | 기존 가닥과 새 상보 가닥 | ch22-093 | 해설 |
+| 128 | 유전자·코돈과 번역 예시 | ch22-094, ch22-128, ch22-162 | 해설 |

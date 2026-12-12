@@ -23,7 +23,7 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.3 배위 화합물|30|보통|What is a chelating ligand?|킬레이트 리간드란?|Chelating ligand: 여러 donor atom으로 같은 금속에 결합해 하나 이상의 고리를 형성한다.
 21.3 배위 화합물|29|보통|How are stepwise and overall formation constants related?|단계별 생성 상수와 전체 생성 상수의 관계는?|Overall formation constant: 단계별 평형 상수를 곱한다. 예: Kf = K₁K₂.
 21.3 배위 화합물|33|높음|What is the naming order for ions and ligands?|이온과 리간드의 명명 순서는?|Naming order: 양이온을 음이온보다 먼저, ligands를 metal보다 먼저 쓴다. 리간드 이름은 알파벳순이다.
-21.3 배위 화합물|33|높음|What are the names of coordinated NH₃, H₂O and CO?|배위된 NH₃, H₂O, CO의 명칭은?|Neutral ligands: NH₃는 ammine, H₂O는 aqua, CO는 carbonyl이다.
+21.3 배위 화합물|33|높음|What are the names of coordinated NH₃, H₂O and CO?|배위된 NH₃, H₂O, CO의 명칭은?|Neutral ligands: NH₃는 ammine, H₂O는 aqua, CO는 carbonyl이다. 교안 34쪽의 NO⁺는 nitrosyl이다.
 21.3 배위 화합물|33|높음|How is the metal named in an anionic complex?|음이온 착물에서 금속 이름은?|Anionic complex: 금속 이름에 -ate를 붙인다. Fe는 ferrate, Cu는 cuprate다.
 21.3 배위 화합물|33|높음|How is metal oxidation state indicated in a complex name?|착물 이름에서 금속 산화수의 표기법은?|Oxidation state: 금속 이름 뒤 괄호 안에 Roman numeral로 쓴다. 예: cobalt(III).
 21.3 배위 화합물|33|보통|When are bis-, tris- and tetrakis- used?|bis-, tris-, tetrakis-는 언제 사용하는가?|Multiplicative prefixes: 복잡한 이름의 리간드에 쓰고 리간드 이름을 괄호로 감싼다.
@@ -63,7 +63,7 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.7 생물학적 착물|84-86|보통|How many oxygen molecules can hemoglobin bind?|헤모글로빈 한 분자는 산소 분자 몇 개를 결합하는가?|Hemoglobin is a tetramer: 네 heme을 갖고 최대 네 O₂ 분자를 결합한다.
 21.8 제련|87-89|보통|What are roasting and smelting?|배소와 제련 환원이란?|Roasting: 황화 광석을 공기 중 가열해 산화물로 바꾼다. Smelting: 금속 이온을 환원해 금속을 얻는다.
 21.8 제련|89|낮음|What is the role of limestone in a blast furnace?|고로에서 석회석의 역할은?|Limestone forms CaO, which reacts with SiO₂ to form CaSiO₃ slag. 불순물을 슬래그로 제거한다.
-21.1 전이 금속|9|보통|What electron configuration does Sc⁺ have in the lecture example?|교안 예제에서 Sc⁺의 전자 배치는?|Sc⁺: [Ar] 3d². 교안은 이온의 에너지 순서를 고려한 배치를 제시한다.
+21.1 전이 금속|9|보통|What electron configuration does Sc⁺ have in the lecture example?|교안 예제에서 Sc⁺의 전자 배치는?|Sc⁺의 교안 9쪽 예상 답은 [Ar] 3d²이다. 정정하면 NIST의 기체 Sc⁺(Sc II) ground state는 [Ar] 3d¹ 4s¹이며 3d²는 들뜬 배치다. 4s 우선 제거 규칙만으로 모든 양이온의 실제 배치를 단정하지 않는다.
 21.1 전이 금속|12|보통|How does first ionization energy generally change across the 3d series?|3d 계열에서 제1 이온화 에너지는 대체로 어떻게 변하는가?|First ionization energy: 왼쪽에서 오른쪽으로 대체로 완만하게 증가한다.
 21.1 전이 금속|15|보통|What is the shielding order of orbital types?|오비탈별 차폐 효과의 일반적인 순서는?|Shielding effectiveness: 같은 껍질에서 대체로 s > p > d > f 순서다.
 21.2 전이 금속 원소|18|낮음|What industrial process uses V₂O₅ as a catalyst?|V₂O₅는 어떤 산업 공정의 촉매인가?|Vanadium(V) oxide: 황산 생산 공정에서 촉매로 사용된다.
@@ -74,7 +74,7 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.3 배위 화합물|33|높음|What ligand names correspond to Cl⁻, OH⁻ and CN⁻ in the lecture?|교안에서 Cl⁻, OH⁻, CN⁻ 리간드 이름은?|Anionic ligands: chloro, hydroxo, cyano. 현대 표기에서는 chlorido, hydroxido, cyanido도 쓰인다.
 21.3 배위 화합물|37|보통|What is the formula of potassium hexafluorocobaltate(III)?|potassium hexafluorocobaltate(III)의 화학식은?|K₃[CoF₆]: Co³⁺와 여섯 F⁻로 착이온은 −3이며 K⁺ 세 개가 필요하다.
 21.3 배위 화합물|38|보통|What is the formula of potassium tetrachlorocobaltate(II)?|potassium tetrachlorocobaltate(II)의 화학식은?|K₂[CoCl₄]: Co²⁺와 네 Cl⁻로 착이온은 −2다.
-21.4 이성질체|43-45|보통|What does optical activity measure?|광학 활성은 무엇을 뜻하는가?|Optical activity: 평면 편광의 진동면을 회전시키는 성질이다. 두 enantiomer는 같은 조건에서 반대 방향으로 회전한다.
+21.4 이성질체|43-45|보통|What does optical activity measure?|광학 활성은 무엇을 뜻하는가?|Optical activity: 평면 편광의 진동면을 회전시키는 성질이다. 두 enantiomer는 같은 조건에서 반대 방향으로 회전한다. 오른쪽은 (+), 왼쪽은 (−)로 쓴다.
 21.4 이성질체|45|보통|Does a racemic mixture rotate plane-polarized light?|라세미 혼합물은 평면 편광을 회전시키는가?|Racemic mixture: 두 enantiomer가 같은 양이면 광회전이 상쇄되어 순회전이 없다.
 21.4 이성질체|47|높음|Does [Co(NH₃)Br(en)₂]²⁺ show geometric isomerism?|[Co(NH₃)Br(en)₂]²⁺에 기하 이성질체가 있는가?|Geometric isomerism: 두 monodentate ligands인 NH₃와 Br이 cis 또는 trans인 팔면체 배치가 가능하다.
 21.4 이성질체|47|높음|Which geometric form of [Co(NH₃)Br(en)₂]²⁺ can be optically active?|[Co(NH₃)Br(en)₂]²⁺의 어느 기하 이성질체가 광학 활성을 가질 수 있는가?|Cis form: 두 en ligands가 만드는 배열이 서로 겹치지 않는 거울상 쌍을 형성한다. Trans form은 거울상과 겹친다.
@@ -87,9 +87,9 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.6 결정장 이론|60|보통|What color does [Ti(H₂O)₆]³⁺ appear and what light does it absorb?|[Ti(H₂O)₆]³⁺의 관찰색과 흡수색은?|[Ti(H₂O)₆]³⁺ appears violet and absorbs yellow-green light. 관찰색은 흡수색의 보색이다.
 21.6 결정장 이론|68|보통|Which d orbital is highest in a linear complex with ligands on the z axis?|리간드가 z축 위에 있는 선형 착물에서 가장 높은 d 오비탈은?|Linear field: dz²가 축상의 리간드를 직접 향해 가장 큰 반발을 받는다.
 21.7 생물학적 착물|82|낮음|What metal is at the center of chlorophyll?|엽록소 중심의 금속은?|Chlorophyll contains magnesium: Mg가 chlorin 계열 고리에 배위되어 광합성에 관여한다.
-21.7 생물학적 착물|84-85|보통|Where does oxygen bind in myoglobin?|미오글로빈에서 산소는 어디에 결합하는가?|Myoglobin: O₂가 heme의 Fe²⁺에 있는 여섯 번째 배위 자리에 결합한다.
+21.7 생물학적 착물|84-85|보통|Where does oxygen bind in myoglobin?|미오글로빈에서 산소는 어디에 결합하는가?|Myoglobin: O₂가 heme의 Fe²⁺에 있는 여섯 번째 배위 자리에 결합한다. 앞선 다섯 자리는 porphyrin의 질소 넷과 근위 histidine의 질소 하나가 차지한다.
 21.7 생물학적 착물|80,83|보통|What role do cytochromes play?|사이토크롬의 역할은?|Cytochromes: heme을 포함한 단백질로 전자 전달 또는 산화 환원 촉매 반응에 관여한다.
-21.8 제련|89|낮음|What are hematite and magnetite?|적철석과 자철석의 화학식은?|Hematite is Fe₂O₃; magnetite is Fe₃O₄, also written FeO·Fe₂O₃.
+21.8 제련|89|낮음|What are hematite and magnetite?|적철석과 자철석의 화학식은?|Hematite is Fe₂O₃; magnetite is Fe₃O₄, also written FeO·Fe₂O₃. 다른 광물로 pyrite는 FeS₂, siderite는 FeCO₃이다.
 21.6 결정장 이론|53-55|높음|How do you determine unpaired electrons in an octahedral complex?|팔면체 착물에서 홀전자 수는 어떤 순서로 구하는가?|Octahedral electron counting: ① 리간드 전하와 착이온 전하로 금속 산화수 계산 ② 금속 이온의 d 전자 수 계산 ③ 리간드 장 세기로 high/low spin 판단 ④ 낮은 t₂g 세 칸과 높은 eᵍ 두 칸을 Hund 규칙에 따라 채운 뒤 홀전자를 센다.
 21.6 결정장 이론|54-55|높음|What is the high-spin octahedral d⁵ configuration?|팔면체 high-spin d⁵의 배치와 홀전자 수는?|High-spin d⁵: t₂g³eᵍ². 다섯 d 오비탈에 먼저 하나씩 들어가므로 홀전자 5개다.
 21.6 결정장 이론|54-55|높음|What is the low-spin octahedral d⁵ configuration?|팔면체 low-spin d⁵의 배치와 홀전자 수는?|Low-spin d⁵: t₂g⁵eᵍ⁰. 낮은 t₂g 세 칸에 다섯 전자를 채워 두 쌍과 홀전자 1개가 된다.
@@ -117,13 +117,13 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.8 제련|88|보통|What is an example of roasting a sulfide ore?|황화 광석 배소의 반응 예는?|Roasting: 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂. 황화물을 공기 중에서 가열하여 산화물로 바꾼다.
 21.8 제련|89|보통|What is the overall reduction of hematite by carbon monoxide?|일산화 탄소에 의한 적철석 환원의 전체 반응은?|Iron reduction: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. 고로에서는 여러 중간 산화물을 거쳐 진행한다.
 21.1 전이 금속|16|보통|Why do some transition metals have high melting points?|일부 전이 금속의 녹는점이 높은 이유는?|Metallic bonding: 교안은 결합에 참여할 수 있는 홀전자가 많으면 금속 결합이 강해져 녹는점이 높아지는 경향을 설명한다. 실제 값은 원소와 결정 구조에도 의존한다.
-21.1 전이 금속|11|보통|How does the maximum oxidation state change across the first five 3d transition metals?|처음 다섯 3d 전이 금속의 최대 산화수는 어떻게 변하는가?|Maximum oxidation state: Sc에서 Mn까지 증가하여 Mn의 최대 산화수는 +7이다. 교안은 4s와 3d 전자가 모두 참여하는 경우와 연결한다.
+21.1 전이 금속|11|보통|How does the maximum oxidation state change across the first five 3d transition metals?|처음 다섯 3d 전이 금속의 최대 산화수는 어떻게 변하는가?|Maximum oxidation state: Sc에서 Mn까지 증가하여 Mn의 최대 산화수는 +7이다. 교안은 4s와 3d 전자가 모두 참여하는 경우와 연결한다. 산화수 그림에서 채운 점은 더 흔한 산화수, 빈 점은 덜 흔한 산화수다.
 21.7 생물학적 착물|77|보통|What biological roles can transition-metal complexes play?|전이 금속 착물의 생물학적 역할은?|Metal complexes: 산소 운반·저장, 전자 전달, 효소 촉매 및 의약품 등에 쓰인다.
 21.6 결정장 이론|73|높음|How many unpaired electrons are in octahedral [CoF₆]³⁻?|팔면체 [CoF₆]³⁻의 홀전자 수는?|Four unpaired electrons: Co³⁺는 d⁶이고 F⁻는 약한 장 리간드이므로 high-spin t₂g⁴eᵍ²로 배치된다. 낮은 세 오비탈에 두 개, 높은 두 오비탈에 두 개의 홀전자가 있다.
 21.6 결정장 이론|70|보통|Is [Cu(CN)₃]²⁻ paramagnetic?|[Cu(CN)₃]²⁻는 상자성인가?|Diamagnetic: CN⁻가 세 개이고 착이온 전체 전하가 −2이므로 Cu는 +1, d¹⁰이다. d 전자가 모두 짝지어져 반자성이다. 교안 70쪽 선택지 c에 해당한다.
 21.6 결정장 이론|73|보통|Are strong-field and weak-field octahedral Ni²⁺ complexes paramagnetic?|강한 장과 약한 장의 팔면체 Ni²⁺ 착물은 상자성인가?|Both are paramagnetic: Ni²⁺는 d⁸이며 팔면체에서 t₂g⁶eᵍ²이다. 두 eᵍ 오비탈에 전자가 하나씩 들어가므로 장의 세기와 무관하게 홀전자 두 개가 있다.
 21.3 배위 화합물|31|높음|What is the denticity of diethylenetriamine (dien)?|diethylenetriamine(dien)의 자리수는?|Tridentate: dien은 세 질소 원자의 비공유 전자쌍으로 한 금속에 결합할 수 있는 세자리 리간드이다.
-21.3 배위 화합물|31,32|보통|What is the denticity of oxalate when it acts as a chelating ligand?|oxalate가 킬레이트로 작용할 때 자리수는?|Bidentate oxalate: C₂O₄²⁻가 두 산소 원자를 통해 한 금속에 결합하면 두자리 리간드로 작용한다.
+21.3 배위 화합물|31,32|보통|What is the denticity of oxalate when it acts as a chelating ligand?|oxalate가 킬레이트로 작용할 때 자리수는?|Bidentate oxalate: C₂O₄²⁻가 두 산소 원자를 통해 한 금속에 결합하면 두자리 리간드로 작용한다. Carbonato(CO₃²⁻)도 O 하나 또는 둘로 배위할 수 있다.
 21.3 배위 화합물|31,32|보통|What is the donor atom in ethylenediamine (en)?|ethylenediamine(en)의 결합 원자는?|Two nitrogen donors: H₂N–CH₂–CH₂–NH₂의 두 N이 비공유 전자쌍을 제공하므로 en은 bidentate이다.
 21.3 배위 화합물|34|보통|What is the difference between nitro and nitrito ligands?|nitro와 nitrito 리간드의 차이는?|Nitro and nitrito: 같은 NO₂⁻가 N으로 결합하면 nitro, O로 결합하면 nitrito이다. 결합 원자가 달라 linkage isomerism이 가능하다.
 21.3 배위 화합물|34|보통|How can thiocyanate act as an ambidentate ligand?|thiocyanate는 어떻게 양끝 결합 리간드로 작용하는가?|Ambidentate thiocyanate: SCN⁻는 S 또는 N을 통해 배위할 수 있다. 결합 원자에 따라 linkage isomer가 된다.
@@ -151,7 +151,35 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Ni?|Ni 원자의 바닥상태 전자 배치는?|Ni: [Ar] 3d⁸ 4s².
 21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Zn?|Zn 원자의 바닥상태 전자 배치는?|Zn: [Ar] 3d¹⁰ 4s². 교안은 3d 계열 표에 포함하지만 엄격한 전이 금속 정의에서는 Zn을 제외한다.
 21.1 전이 금속|6|낮음|What is the general periodic trend in electronegativity?|전기음성도의 일반적인 주기적 경향은?|Electronegativity: 일반적으로 같은 주기에서 오른쪽으로 갈수록 증가하고 같은 족에서 아래로 갈수록 감소한다. 세부 값에는 예외가 있다.
-21.7 생물학적 착물|79|보통|What is a biological role of zinc?|아연의 생물학적 역할은?|Zinc: insulin과 다양한 효소의 구성 요소로 기능한다. 교안은 단백질 및 효소에서의 Zn의 역할을 제시한다.
+21.7 생물학적 착물|79|보통|What is a biological role of zinc?|아연의 생물학적 역할은?|Zinc는 여러 효소의 보조 인자이며 인슐린이 저장될 때 인슐린 분자들의 회합을 돕는다. 인슐린의 아미노산 서열 자체에 포함되지는 않는다.
 21.7 생물학적 착물|79|낮음|Which enzymes in the lecture table contain nickel?|교안 표에서 nickel을 포함하는 효소는?|Nickel: urease와 hydrogenase 등 일부 효소의 구성 금속이다.
 21.4 이성질체|48|보통|Which of coordination, linkage, geometric and optical isomerism are structural isomerism?|coordination, linkage, geometric, optical 중 구조 이성질 현상은?|Coordination and linkage isomerism: 원자 연결이 다른 structural isomers다. Geometric과 optical isomers는 연결은 같고 공간 배열이 다르다.
-21.6 결정장 이론|70|높음|Which is paramagnetic among [Zn(H₂O)₆]²⁺, low-spin [Co(NH₃)₆]³⁺, [Cu(CN)₃]²⁻ and low-spin [Mn(CN)₆]³⁻?|교안의 네 착이온 중 상자성인 것은?|Low-spin [Mn(CN)₆]³⁻: Mn³⁺는 d⁴이고 t₂g⁴에 홀전자 두 개가 있다. Zn²⁺와 Cu⁺는 d¹⁰, low-spin Co³⁺는 d⁶으로 모두 반자성이다.`;
+21.6 결정장 이론|70|높음|Which is paramagnetic among [Zn(H₂O)₆]²⁺, low-spin [Co(NH₃)₆]³⁺, [Cu(CN)₃]²⁻ and low-spin [Mn(CN)₆]³⁻?|교안의 네 착이온 중 상자성인 것은?|Low-spin [Mn(CN)₆]³⁻: Mn³⁺는 d⁴이고 t₂g⁴에 홀전자 두 개가 있다. Zn²⁺와 Cu⁺는 d¹⁰, low-spin Co³⁺는 d⁶으로 모두 반자성이다.
+21.1 전이 금속|1-4|보통|Where is the d block in the periodic table?|주기율표에서 d 블록은 어디인가?|d block은 왼쪽 s와 오른쪽 p 블록 사이의 3~12족이다. 아래에 따로 그리는 f 블록과 구별한다. d 블록 원소가 모두 엄밀한 정의의 전이 금속은 아니다.
+21.1 전이 금속|7,8,10|보통|Which subshells fill in the first three d-block series?|세 d 계열에서 채워지는 부껍질은?|Transition series는 4주기 3d, 5주기 4d, 6주기 5d 순이다. 같은 주기의 ns보다 주양자수가 하나 작다.
+21.1 전이 금속|7,12|보통|Why does the third ionization energy rise more steeply than the first across the 3d series?|3차 이온화 에너지의 증가가 더 가파른 이유는?|Third ionization은 대개 2가 이온에서 더 강하게 붙잡힌 3d 전자를 떼는 과정이다. 오른쪽으로 갈수록 3d가 안정화되며 국소적인 예외도 있다.
+21.1 전이 금속|7,13|보통|Why does copper not liberate H₂ from dilute nonoxidizing acid under standard conditions?|표준 조건에서 구리가 비산화성 산의 H⁺로부터 수소를 내지 않는 이유는?|Cu²⁺/Cu의 standard reduction potential은 +0.34 V다. Cu 산화와 H⁺ 환원을 합치면 −0.34 V다. 13쪽 표는 금속 산화 방향이므로 부호가 반대다.
+21.1 전이 금속|14,15|보통|How does atomic radius vary within a transition series?|전이 계열에서 원자 반지름은 어떻게 변하는가?|Atomic radius는 초반에 감소하고 중간에서 변화가 작으며 끝에서 다시 커지는 경향이 있다. 핵전하 증가와 d 전자 사이의 반발이 경쟁한다.
+21.2 전이 금속 원소|17|보통|What is galvanizing steel?|강철의 아연 도금이란?|Galvanizing은 강철을 Zn으로 덮는 처리다. Zn이 Fe보다 먼저 산화되어 철의 부식을 줄인다.
+21.2 전이 금속 원소|17|보통|Why is titanium useful as a structural material?|Ti가 구조 재료로 쓰이는 이유는?|Titanium은 비교적 가벼우면서 강도가 높아 무게를 줄여야 하는 구조물에 적합하다.
+21.2 전이 금속 원소|20|보통|What is the oxidation state of Mn in MnO₂?|MnO₂에서 Mn의 산화수는?|Manganese(IV) oxide에서 O 두 개의 합은 −4이므로 Mn은 +4다. Mn²⁺ 염의 +2, MnO₄⁻의 +7과 구별한다.
+21.2 전이 금속 원소|21|보통|What are the Co oxidation states in CoSO₄ and K₃[Co(CN)₆]?|두 염에서 Co의 산화수는?|Cobalt는 황산염에서 +2다. 두 번째 염은 착이온이 −3이고 CN⁻가 6개이므로 Co는 +3이다.
+21.2 전이 금속 원소|22|보통|What oxidation state does nickel have in [Ni(NH₃)₆](NO₃)₂?|니켈 암민 착염에서 Ni 산화수는?|Nickel(II)이다. 중성 NH₃ 여섯 개와 바깥 NO₃⁻ 두 개를 보면 Ni는 +2다. 교안의 대표 산화수이며 다른 산화수도 존재한다.
+21.2 전이 금속 원소|23|보통|Which alloying elements distinguish brass and bronze?|황동과 청동의 대표 합금 원소는?|Brass는 구리와 아연, 전통적인 bronze는 구리와 주석이 주성분이다. 합금의 조성은 일정한 정수비로 고정되지 않는다.
+21.3 배위 화합물|26,27|보통|How many ions form when Werner’s four cobalt compounds dissociate?|Werner의 네 착물이 해리할 때 각각 입자가 몇 개 생기는가?|Dissociation으로 바깥 Cl⁻ 3, 2, 1개와 착양이온 하나가 각각 4, 3, 2개의 이온이 된다. 마지막 중성 착물은 이온 0개다. HCl 처리로 NH₃가 쉽게 떨어지지 않은 것도 배위의 근거다.
+21.3 배위 화합물|32|보통|Why is the coordination number of [Pt(en)₃]⁴⁺ six?|[Pt(en)₃]⁴⁺의 배위수가 6인 이유는?|Three bidentate ligands가 각각 N 두 개를 제공해 3 × 2 = 6이다. 한 분자의 EDTA가 여섯 자리를 차지하는 경우와 비교한다.
+21.3 배위 화합물|33,34,36|보통|Which Latin stems appear in the lecture’s anionic complex names?|음이온성 착물 명명에 쓰이는 라틴어 유래 명칭은?|Anionic complexes에서 Fe는 ferrate, Cu는 cuprate, Pb는 plumbate, Ag는 argentate, Au는 aurate, Sn은 stannate로 쓴다.
+21.4 이성질체|42|보통|How do the Cl–Co–Cl angles differ in cis- and trans-[Co(NH₃)₄Cl₂]⁺?|팔면체 착물에서 두 염화 리간드가 이루는 각도는?|Cis는 인접한 두 자리라 90°, trans는 정반대라 180°다. 위아래 축과 적도면의 네 자리를 함께 본다.
+21.4 이성질체|44,45|보통|Why can [Co(en)₃]³⁺ form an enantiomeric pair?|[Co(en)₃]³⁺가 거울상 쌍을 만드는 이유는?|Three chelate rings가 반대 방향으로 감기는 Δ와 Λ 배열은 서로 겹쳐지지 않는다. 이 기호만으로 광회전 부호 (+)나 (−)를 정할 수 없다.
+21.6 결정장 이론|52|보통|Which substitution accounts for the color of ruby?|루비의 색을 내는 치환은?|Ruby에서 Al₂O₃ 격자의 일부 Al³⁺ 자리에 Cr³⁺가 들어간다. 주변 산소가 만드는 결정장에서 Cr³⁺가 특정 파장의 빛을 흡수한다.
+21.6 결정장 이론|60,62|보통|Why can two Cr(III) complexes have different colors?|Cr(III) 착물끼리 색이 다른 이유는?|Ligand substitution으로 Δₒ와 흡수 파장이 달라진다. 교안 표에서 [Cr(H₂O)₆]³⁺는 보라색이고 [Cr(NH₃)₆]³⁺는 노란색이다. 60쪽의 [Co(NH₃)₅Cl]²⁺는 녹황색을 흡수해 자주색으로 보인다.
+21.6 결정장 이론|63|보통|Which of Zn²⁺, Fe²⁺, Mn²⁺, Cu⁺, Cr³⁺, Ti⁴⁺, Ag⁺, Fe³⁺, Cu²⁺ and Ni²⁺ lack d–d transitions?|열 가지 이온 중 d–d 전이가 불가능한 것은?|Ti⁴⁺는 d⁰이고 Zn²⁺, Cu⁺, Ag⁺는 d¹⁰이다. 나머지는 부분 충전 상태다. High-spin d⁵처럼 전이가 매우 약한 경우와 구별한다.
+21.6 결정장 이론|67,69|보통|What happens when the two axial ligands move away from an octahedral complex?|팔면체 착물의 두 축 리간드를 멀리하면 어떻게 되는가?|Axial elongation으로 z 방향 반발이 줄어 dz², dxz, dyz가 상대적으로 안정해진다. 축 리간드를 제거한 평면 사각형에서는 dx²−y²가 가장 높다.
+21.7 생물학적 착물|77,78,79|보통|What metal is shared by the iron–sulfur clusters in the nitrogenase diagram?|질소고정효소 그림의 금속–황 클러스터에 공통인 금속은?|Iron은 전자 전달에 참여하는 Fe–S 중심과 교안의 Fe–Mo 보조인자에 공통으로 들어 있다. 금속이 단백질과 결합해 촉매 기능을 돕는 예다. 교안의 다른 예로 일부 멍게의 혈구에는 V가 축적된다.
+21.7 생물학적 착물|81,82|보통|How many equatorial donor atoms does a porphyrin provide?|포르피린의 적도면 주개 원자 수는?|Porphyrin은 고리 안쪽의 N 네 개가 배위하는 평면 네자리 리간드다. Heme에는 철이, 부분적으로 수소화된 chlorin 계열인 엽록소에는 Mg가 있다.
+21.7 생물학적 착물|83|보통|What does the 450 in cytochrome P450 refer to?|P450의 450은 무엇을 나타내는가?|Reduced heme에 CO가 여섯 번째 리간드로 결합했을 때 약 450 nm에서 강하게 흡수한다. 교안 반응도는 R–H가 R–OH로 바뀌는 산화를 보여 준다.
+21.7 생물학적 착물|86|보통|What is the subunit composition of adult hemoglobin A?|성인 헤모글로빈 A의 소단위 구성은?|Hemoglobin A는 α 사슬 두 개와 β 사슬 두 개로 된 tetramer다. α는 141잔기, β는 146잔기이며 사슬마다 heme이 하나씩 있다.
+21.7 생물학적 착물|86|보통|Is deoxygenated human blood blue?|산소가 적은 혈액은 파란색인가?|교안 도식은 blue로 표시하지만 실제 deoxygenated blood는 암적색이다. 산소와 결합한 혈액은 선홍색이다.
+21.8 제련|87|보통|What are the principal stages of metallurgy?|야금의 주요 단계는?|Metallurgy는 채광 → 광석 전처리와 농축 → 금속 이온의 환원 → 정련 → 필요에 따른 합금화 순으로 정리한다.
+21.8 제련|88|보통|How does thermal decomposition of a carbonate differ from sulfide roasting?|탄산염의 열분해와 황화물의 배소는 어떻게 다른가?|Thermal decomposition으로 CaCO₃ → CaO + CO₂가 된다. 수산화물은 물을 잃을 수 있다. 황화물의 산화 배소에서는 산소와 반응해 SO₂가 생긴다. 산화물의 환원 예로 WO₃ + 3H₂ → W + 3H₂O와 ZnO + C → Zn + CO가 있다.
+21.8 제련|89|보통|What is the sequence of iron oxides in the blast furnace diagram?|고로에서 철 산화물은 어떤 순서로 환원되는가?|Stepwise reduction은 Fe₂O₃ → Fe₃O₄ → FeO → Fe 순이다. CO는 산소를 받아 CO₂가 된다. 고로 아래에 모이는 탄소 함유 용융 철이 pig iron이다.`;

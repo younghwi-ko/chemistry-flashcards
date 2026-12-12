@@ -1,3 +1,4 @@
+import {ReviewTable} from './ReviewTables';
 import type {Card} from './cards';
 
 type Kind='sugars'|'anomers'|'alkene'|'tacticity'|'branching'|'colors'|'chain'|'amino';
@@ -15,6 +16,28 @@ const amino:Record<string,string>={glycine:'H',alanine:'CH₃',valine:'CH(CH₃)
 const hexaneIsomers=['hexane','2-methylpentane','3-methylpentane','2,2-dimethylbutane','2,3-dimethylbutane'];
 function HexaneStructures({names}:{names:string[]}){return <span className="isomer-gallery">{names.map(name=><span className="isomer-item" key={name}><img src={`${import.meta.env.BASE_URL}structures/isomer-${name}.svg`} alt={`${name}의 골격 구조식`}/><span>{name}</span></span>)}</span>}
 const lectureStructures:Record<string,string[]>={
+ "Which functional groups can you recognize in naproxen?":["naproxen"],
+ "What is the repeat unit of PMMA from methyl methacrylate?":["methyl-methacrylate"],
+ "What are the two constitutional isomers of butane?":["butane", "2-methylpropane"],
+ "How many constitutional isomers does pentane have?":["pentane", "2-methylbutane", "2-2-dimethylpropane"],
+ "Why is the bent six-carbon path in the second example the parent chain?":["3-methylhexane", "3-ethylhexane"],
+ "How is the methylcyclopentene example numbered?":["but-1-ene", "but-2-ene", "4-methylcyclopent-1-ene"],
+ "What is the name of CH₃CH₂CH(CH₃)CH=CHCH₃ with the larger carbon substituents on opposite sides?":["E-4-methylhex-2-ene"],
+ "What is the name of CH₃CH=CHCH(CH₃)CH₂CH₃?":["4-methylhex-2-ene"],
+ "What is the name of CH₃CH₂CH(CH₃)CH=CHCH(CH₃)CH₃?":["2-5-dimethylhept-3-ene"],
+ "What is the product of Br₂ addition to pent-1-ene?":["1-2-dibromopentane"],
+ "What is formed when benzene undergoes methyl substitution with CH₃Cl?":["toluene"],
+ "How many distinct tetramethylbenzene substitution patterns exist?":["1-2-3-4-tetramethylbenzene", "1-2-3-5-tetramethylbenzene", "1-2-4-5-tetramethylbenzene"],
+ "What is a polyhydroxyl alcohol?":["ethylene-glycol"],
+ "Which two products result from the cumene process?":["cumene", "phenol", "acetone"],
+ "What is the systematic name of butyraldehyde?":["butanal"],
+ "Which ester is associated with orange aroma in the lecture?":["octyl-ethanoate"],
+ "Which analgesic in the comparison contains an amide?":["aspirin", "acetaminophen", "ibuprofen"],
+ "Which amide corresponds to acetic acid and dimethylamine?":["N-N-dimethylacetamide"],
+ "Why is CH₂=CHCH₂N(CH₃)₂ a tertiary amine?":["N-N-dimethylallylamine"],
+ "Why is 2-chlorobutane chiral?":["R-2-chlorobutane", "S-2-chlorobutane"],
+ "What is the repeat unit of PET?":["ethylene-glycol", "terephthalic-acid"],
+
  'What is the condensed structure of 4-ethyl-3,5-dimethylnonane?':['4-ethyl-3-5-dimethylnonane'],
  'What is the condensed structure of 4-tert-butylheptane?':['4-tert-butylheptane'],
  'What are the three isomers of C₂H₂Br₂?':['1-1-dibromoethene','cis-1-2-dibromoethene','trans-1-2-dibromoethene'],
@@ -48,9 +71,27 @@ const lectureStructures:Record<string,string[]>={
  ,'Which aldehyde is responsible for the smell of cinnamon?':['cinnamaldehyde']
  ,'Which aldehyde contributes to the aroma of vanilla?':['vanillin']
 };
-function LectureStructures({names}:{names:string[]}){return <span className="isomer-gallery">{names.map(name=><span className="isomer-item" key={name}><img src={`${import.meta.env.BASE_URL}structures/lecture-${name}.svg`} alt={`${name}의 구조식`}/><span>{name==='edta-acid'?'EDTA 산형 (배위 시 탈양성자화 가능)':name}</span></span>)}</span>}
+const labels:Record<string,string> = {
+  "methyl-methacrylate": "methyl methacrylate",
+  "2-2-dimethylpropane": "2,2-dimethylpropane",
+  "E-4-methylhex-2-ene": "(E)-4-methylhex-2-ene",
+  "2-5-dimethylhept-3-ene": "2,5-dimethylhept-3-ene",
+  "1-2-dibromopentane": "1,2-dibromopentane",
+  "1-2-3-4-tetramethylbenzene": "1,2,3,4-tetramethylbenzene",
+  "1-2-3-5-tetramethylbenzene": "1,2,3,5-tetramethylbenzene",
+  "1-2-4-5-tetramethylbenzene": "1,2,4,5-tetramethylbenzene",
+  "ethylene-glycol": "ethylene glycol",
+  "octyl-ethanoate": "octyl ethanoate",
+  "N-N-dimethylacetamide": "N,N-dimethylacetamide",
+  "N-N-dimethylallylamine": "N,N-dimethylallylamine",
+  "R-2-chlorobutane": "(R)-2-chlorobutane",
+  "S-2-chlorobutane": "(S)-2-chlorobutane",
+  "terephthalic-acid": "terephthalic acid"
+};
+const structureLabel = (name:string) => labels[name] ?? name.replace(/(\d)-(\d)/g,'$1,$2');
+function LectureStructures({names}:{names:string[]}){return <span className="isomer-gallery">{names.map(name=><span className="isomer-item" key={name}><img src={`${import.meta.env.BASE_URL}structures/lecture-${name}.svg`} alt={`${structureLabel(name)}의 구조식`}/><span>{name==='edta-acid'?'EDTA 산형 (배위 시 탈양성자화 가능)':structureLabel(name)}</span></span>)}</span>}
 const cfseQuestions=['What is crystal field stabilization energy (CFSE)?','What are the octahedral crystal-field energies of one t₂g and one eᵍ electron?','How is octahedral CFSE calculated from orbital occupancy?','What is the octahedral CFSE for high-spin d⁶?','What is the octahedral CFSE for low-spin d⁶?','What are the high-spin and low-spin octahedral CFSE values for d⁵?'];
-function CfseTable(){const high=['−0.4','−0.8','−1.2','−0.6','0','−0.4','−0.8','−1.2','−0.6','0'];const low=['−0.4','−0.8','−1.2','−1.6','−2.0','−2.4','−1.8','−1.2','−0.6','0'];return <span className="cfse-table" role="table" aria-label="팔면체 CFSE, Δₒ 단위. 짝지음 에너지 제외"><span className="cfse-title">팔면체 CFSE / Δₒ</span><span className="cfse-row cfse-header" role="row"><span role="columnheader">전자 수</span><span role="columnheader">High spin</span><span role="columnheader">Low spin</span></span>{high.map((value,i)=><span className="cfse-row" role="row" key={i}><span role="cell">d{i+1}</span><span role="cell">{value}</span><span role="cell">{low[i]}</span></span>)}<span className="cfse-note">평균 에너지 기준 · 짝지음 에너지 P 제외</span></span>}
+function CfseTable(){const high=['−0.4','−0.8','−1.2','−0.6','0','−0.4','−0.8','−1.2','−0.6','0'];const low=['−0.4','−0.8','−1.2','−1.6','−2.0','−2.4','−1.8','−1.2','−0.6','0'];return <span className="cfse-table" role="table" aria-label="팔면체 CFSE, Δₒ 단위. 짝지음 에너지 제외"><span className="cfse-title">팔면체 CFSE / Δₒ</span><span className="cfse-row cfse-header" role="row"><span role="columnheader">전자 수</span><span role="columnheader">High spin</span><span role="columnheader">Low spin</span></span>{high.map((value,i)=><span className="cfse-row" role="row" key={i}><span role="cell">d<sup>{i+1}</sup></span><span role="cell">{value}</span><span role="cell">{low[i]}</span></span>)}<span className="cfse-note">평균 에너지 기준 · 짝지음 에너지 P 제외</span></span>}
 const fischerSugars:Record<string,{title:string;centers:number;left:number[];ketone?:boolean}>={
  'What is the Fischer projection of D-mannose?':{title:'D-Mannose',centers:4,left:[2,3]},
  'What is the Fischer projection of D-ribose?':{title:'D-Ribose',centers:3,left:[]},
@@ -69,4 +110,4 @@ function Branching(){return <svg viewBox="0 0 540 190" role="img" aria-label="HD
 function Colors(){const rows=[['400 violet','연두빛 노랑'],['450 blue','노랑'],['490 blue-green','빨강'],['570 yellow-green','보라'],['580 yellow','진한 파랑'],['600 orange','파랑'],['650 red','초록']];return <svg viewBox="0 0 500 265" role="img" aria-label="흡수 파장과 관찰색의 교안상 대략적인 대응표"><text x="25" y="26" className="orbital-label">흡수 파장 / 색</text><text x="280" y="26" className="orbital-label">관찰색</text>{rows.map(([a,b],i)=><g key={a}><line x1="20" x2="480" y1={38+i*29} y2={38+i*29} className="table-line"/><text x="25" y={59+i*29} className="chem-note">{a} nm</text><text x="280" y={59+i*29} className="chem-note">{b}</text></g>)}<text x="250" y="258" textAnchor="middle" className="chem-note">교안의 근사값 · 실제 색은 흡수 스펙트럼에 따라 달라짐</text></svg>}
 function Amino({name}:{name:string}){return <span className="amino-structure"><img src={`${import.meta.env.BASE_URL}structures/${name.replaceAll(' ','-')}.svg`} alt={`${name}의 중성형 골격 구조. 곁사슬: ${amino[name]}`}/><span>중성형 골격 · 입체화학 생략 · 실제 전하는 pH에 따라 달라짐</span></span>}
 function ChainName(){return <svg viewBox="0 0 700 170" role="img" aria-label="2,3,4-trimethylhexane: CH3 CH(CH3) CH(CH3) CH(CH3) CH2 CH3"><text x="350" y="65" textAnchor="middle" className="chain-text">CH₃–CH(CH₃)–CH(CH₃)–CH(CH₃)–CH₂–CH₃</text><text x="350" y="110" textAnchor="middle" className="chem-note">주사슬 C2, C3, C4에 각각 CH₃ 치환</text><text x="350" y="145" textAnchor="middle" className="orbital-label">2,3,4-Trimethylhexane</text></svg>}
-export function ExtraVisual({card}:{card:Card}){if(cfseQuestions.includes(card.question))return <span className="visual extra-visual"><CfseTable/><span className="visual-caption">짝지음 에너지를 제외한 결정장 안정화 에너지 · 출처 {card.source}, PDF {card.page}쪽</span></span>;const lecture=lectureStructures[card.question],sugar=fischerSugars[card.question];if(lecture||sugar)return <span className="visual extra-visual">{lecture?<LectureStructures names={lecture}/>:<SugarProjection s={sugar}/>}<span className="visual-caption">학습용 구조식 · 출처 {card.source}, PDF {card.page}쪽</span></span>;const singleIsomer=hexaneIsomers.find(name=>card.question===`What is the condensed structure of ${name}?`);const isomerList=card.question==='How many constitutional isomers does C₆H₁₄ have?'?hexaneIsomers:singleIsomer?[singleIsomer]:null;if(isomerList)return <span className="visual extra-visual"><HexaneStructures names={isomerList}/><span className="visual-caption">골격식에서 선의 끝과 꺾이는 점은 탄소 · 출처 {card.source}, PDF {card.page}쪽</span></span>;const match=card.question.match(/^What is the side chain of (.+)\?$/);const aminoName=match?.[1];const kind=lookup.get(card.question)||(aminoName&&amino[aminoName]?'amino':null);if(!kind)return null;let figure;if(kind==='sugars')figure=<Sugars/>;else if(kind==='anomers')figure=<Anomers/>;else if(kind==='alkene')figure=<Alkene/>;else if(kind==='tacticity')figure=<Tacticity/>;else if(kind==='branching')figure=<Branching/>;else if(kind==='colors')figure=<Colors/>;else if(kind==='chain')figure=<ChainName/>;else figure=<Amino name={aminoName!}/>;return <span className="visual extra-visual" data-visual={kind}>{figure}<span className="visual-caption">학습용 도식 · 출처 {card.source}, PDF {card.page}쪽</span></span>}
+export function ExtraVisual({card}:{card:Card}){if(cfseQuestions.includes(card.question))return <span className="visual extra-visual"><CfseTable/><span className="visual-caption">짝지음 에너지를 제외한 결정장 안정화 에너지 · 출처 {card.source}, PDF {card.page}쪽</span></span>;const lecture=lectureStructures[card.question],sugar=fischerSugars[card.question];if(lecture||sugar)return <span className="visual extra-visual">{lecture?<LectureStructures names={lecture}/>:<SugarProjection s={sugar}/>}<span className="visual-caption">학습용 구조식 · 출처 {card.source}, PDF {card.page}쪽</span></span>;const singleIsomer=hexaneIsomers.find(name=>card.question===`What is the condensed structure of ${name}?`);const isomerList=card.question==='How many constitutional isomers does C₆H₁₄ have?'?hexaneIsomers:singleIsomer?[singleIsomer]:null;if(isomerList)return <span className="visual extra-visual"><HexaneStructures names={isomerList}/><span className="visual-caption">골격식에서 선의 끝과 꺾이는 점은 탄소 · 출처 {card.source}, PDF {card.page}쪽</span></span>;const match=card.question.match(/^What is the side chain of (.+)\?$/);const aminoName=match?.[1];const kind=lookup.get(card.question)||(aminoName&&amino[aminoName]?'amino':null);if(!kind)return <ReviewTable card={card}/>;let figure;if(kind==='sugars')figure=<Sugars/>;else if(kind==='anomers')figure=<Anomers/>;else if(kind==='alkene')figure=<Alkene/>;else if(kind==='tacticity')figure=<Tacticity/>;else if(kind==='branching')figure=<Branching/>;else if(kind==='colors')figure=<Colors/>;else if(kind==='chain')figure=<ChainName/>;else figure=<Amino name={aminoName!}/>;return <span className="visual extra-visual" data-visual={kind}>{figure}<span className="visual-caption">학습용 도식 · 출처 {card.source}, PDF {card.page}쪽</span></span>}

@@ -2,6 +2,39 @@ from pathlib import Path
 from rdkit import Chem
 from rdkit.Chem import Draw, rdMolDescriptors
 items={
+ 'naproxen':('COc1ccc2cc([C@H](C)C(=O)O)ccc2c1', 'C14H14O3'),
+ 'methyl-methacrylate':('C=C(C)C(=O)OC', 'C5H8O2'),
+ 'butane':('CCCC', 'C4H10'),
+ '2-methylpropane':('CC(C)C', 'C4H10'),
+ 'pentane':('CCCCC', 'C5H12'),
+ '2-methylbutane':('CC(C)CC', 'C5H12'),
+ '2-2-dimethylpropane':('CC(C)(C)C', 'C5H12'),
+ '3-methylhexane':('CCC(C)CCC', 'C7H16'),
+ '3-ethylhexane':('CCC(CC)CCC', 'C8H18'),
+ 'but-1-ene':('C=CCC', 'C4H8'),
+ 'but-2-ene':('CC=CC', 'C4H8'),
+ '4-methylcyclopent-1-ene':('C1=CCC(C)C1', 'C6H10'),
+ 'E-4-methylhex-2-ene':('C/C=C/C(C)CC', 'C7H14'),
+ '4-methylhex-2-ene':('CC=CC(C)CC', 'C7H14'),
+ '2-5-dimethylhept-3-ene':('CC(C)C=CC(C)CC', 'C9H18'),
+ '1-2-dibromopentane':('BrCC(Br)CCC', 'C5H10Br2'),
+ 'toluene':('Cc1ccccc1', 'C7H8'),
+ '1-2-3-4-tetramethylbenzene':('Cc1c(C)c(C)c(C)cc1', 'C10H14'),
+ '1-2-3-5-tetramethylbenzene':('Cc1c(C)c(C)cc(C)c1', 'C10H14'),
+ '1-2-4-5-tetramethylbenzene':('Cc1c(C)cc(C)c(C)c1', 'C10H14'),
+ 'ethylene-glycol':('OCCO', 'C2H6O2'),
+ 'cumene':('CC(C)c1ccccc1', 'C9H12'),
+ 'acetone':('CC(=O)C', 'C3H6O'),
+ 'butanal':('CCCC=O', 'C4H8O'),
+ 'octyl-ethanoate':('CC(=O)OCCCCCCCC', 'C10H20O2'),
+ 'acetaminophen':('CC(=O)Nc1ccc(O)cc1', 'C8H9NO2'),
+ 'ibuprofen':('CC(C)Cc1ccc(C(C)C(=O)O)cc1', 'C13H18O2'),
+ 'N-N-dimethylacetamide':('CC(=O)N(C)C', 'C4H9NO'),
+ 'N-N-dimethylallylamine':('C=CCN(C)C', 'C5H11N'),
+ 'R-2-chlorobutane':('C[C@@H](Cl)CC', 'C4H9Cl'),
+ 'S-2-chlorobutane':('C[C@H](Cl)CC', 'C4H9Cl'),
+ 'terephthalic-acid':('O=C(O)c1ccc(C(=O)O)cc1', 'C8H6O4'),
+
  '4-ethyl-3-5-dimethylnonane':('CCC(C)C(CC)C(C)CCCC','C13H28'),
  '4-tert-butylheptane':('CCCC(C(C)(C)C)CCC','C11H24'),
  '1-1-dibromoethene':('C=C(Br)Br','C2H2Br2'),
@@ -50,5 +83,9 @@ assert len({canonical[n] for n in ('anthracene','phenanthrene')})==2
 assert len({canonical[n] for n in ('o-xylene','m-xylene','p-xylene')})==3
 assert len({canonical[n] for n in ('2-methylheptane','3-methylheptane','4-methylheptane')})==3
 assert len({canonical[n] for n in ('1-1-dibromoethene','cis-1-2-dibromoethene','trans-1-2-dibromoethene')})==3
-assert Chem.FindMolChiralCenters(Chem.MolFromSmiles(items['cis-1-2-dibromoethene'][0]), includeUnassigned=True) == []
+for name, config in [('naproxen','S'),('R-2-chlorobutane','R'),('S-2-chlorobutane','S')]:
+ assert Chem.FindMolChiralCenters(Chem.MolFromSmiles(items[name][0]))[0][1] == config
+for name, config in [('cis-1-2-dibromoethene','STEREOZ'),('trans-1-2-dibromoethene','STEREOE'),('E-4-methylhex-2-ene','STEREOE')]:
+ assert any(str(b.GetStereo()) == config for b in Chem.MolFromSmiles(items[name][0]).GetBonds())
+assert len({v for k,v in canonical.items() if k.endswith('tetramethylbenzene')}) == 3
 print(f'{len(items)} lecture structures: formulas and isomer uniqueness checked')
