@@ -118,4 +118,7 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.8 제련|89|보통|What is the overall reduction of hematite by carbon monoxide?|일산화 탄소에 의한 적철석 환원의 전체 반응은?|Iron reduction: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. 고로에서는 여러 중간 산화물을 거쳐 진행한다.
 21.1 전이 금속|16|보통|Why do some transition metals have high melting points?|일부 전이 금속의 녹는점이 높은 이유는?|Metallic bonding: 교안은 결합에 참여할 수 있는 홀전자가 많으면 금속 결합이 강해져 녹는점이 높아지는 경향을 설명한다. 실제 값은 원소와 결정 구조에도 의존한다.
 21.1 전이 금속|11|보통|How does the maximum oxidation state change across the first five 3d transition metals?|처음 다섯 3d 전이 금속의 최대 산화수는 어떻게 변하는가?|Maximum oxidation state: Sc에서 Mn까지 증가하여 Mn의 최대 산화수는 +7이다. 교안은 4s와 3d 전자가 모두 참여하는 경우와 연결한다.
-21.7 생물학적 착물|77|보통|What biological roles can transition-metal complexes play?|전이 금속 착물의 생물학적 역할은?|Metal complexes: 산소 운반·저장, 전자 전달, 효소 촉매 및 의약품 등에 쓰인다.`;
+21.7 생물학적 착물|77|보통|What biological roles can transition-metal complexes play?|전이 금속 착물의 생물학적 역할은?|Metal complexes: 산소 운반·저장, 전자 전달, 효소 촉매 및 의약품 등에 쓰인다.
+21.6 결정장 이론|73|높음|How many unpaired electrons are in octahedral [CoF₆]³⁻?|팔면체 [CoF₆]³⁻의 홀전자 수는?|Four unpaired electrons: Co³⁺는 d⁶이고 F⁻는 약한 장 리간드이므로 high-spin t₂g⁴eᵍ²로 배치된다. 낮은 세 오비탈에 두 개, 높은 두 오비탈에 두 개의 홀전자가 있다.
+21.6 결정장 이론|70|보통|Is [Cu(CN)₃]²⁻ paramagnetic?|[Cu(CN)₃]²⁻는 상자성인가?|Diamagnetic: CN⁻가 세 개이고 착이온 전체 전하가 −2이므로 Cu는 +1, d¹⁰이다. d 전자가 모두 짝지어져 반자성이다. 교안 70쪽 선택지 c에 해당한다.
+21.6 결정장 이론|73|보통|Are strong-field and weak-field octahedral Ni²⁺ complexes paramagnetic?|강한 장과 약한 장의 팔면체 Ni²⁺ 착물은 상자성인가?|Both are paramagnetic: Ni²⁺는 d⁸이며 팔면체에서 t₂g⁶eᵍ²이다. 두 eᵍ 오비탈에 전자가 하나씩 들어가므로 장의 세기와 무관하게 홀전자 두 개가 있다.`;

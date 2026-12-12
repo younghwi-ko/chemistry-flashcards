@@ -10,7 +10,7 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.1 알케인|13-14|높음|How are alkane substituents numbered?|알케인 치환기의 번호는 어떻게 정하는가?|Lowest locants: 처음 차이가 나는 지점에서 더 작은 번호 집합이 되도록 주사슬에 번호를 붙인다.
 22.1 알케인|13-14|높음|How are alkyl substituents named and ordered?|알킬 치환기의 이름과 순서는?|Alkyl: -ane을 -yl로 바꾼다. 치환기를 알파벳순으로 쓰고 di-, tri-는 알파벳순 결정에서 무시한다.
 22.1 알케인|16|보통|What are the alkane roots for one through ten carbons?|탄소 1~10개의 알케인 어근은?|Alkane roots: meth-, eth-, prop-, but-, pent-, hex-, hept-, oct-, non-, dec-.
-22.1 알케인|17|보통|How many constitutional isomers does C₆H₁₄ have?|C₆H₁₄의 구조 이성질체는 몇 개인가?|Hexane has five constitutional isomers: hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane.
+22.1 알케인|17|보통|How many constitutional isomers does C₆H₁₄ have?|C₆H₁₄의 구조 이성질체는 몇 개인가?|Five constitutional isomers: hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane. 분자식 C₆H₁₄는 같지만 탄소 원자의 연결 방식이 다르다.
 22.1 알케인|30|높음|What are the products of complete alkane combustion?|알케인의 완전 연소 생성물은?|Complete combustion: 충분한 O₂에서 CO₂와 H₂O가 생성되며 열이 방출된다.
 22.1 알케인|31|보통|What is alkane halogen substitution?|알케인의 할로젠 치환 반응이란?|Substitution: 수소 원자가 할로젠 원자로 치환된다. 광개시 라디칼 반응이 대표적이다.
 22.1 알케인|32|보통|What is dehydrogenation?|탈수소 반응이란?|Dehydrogenation: 수소를 제거해 불포화 탄화수소를 만드는 반응이다.
@@ -185,4 +185,9 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.3 방향족 화합물|39|보통|How is a benzene ring numbered in 1-bromo-3-nitrobenzene?|1-bromo-3-nitrobenzene의 치환기 위치는?|1-Bromo-3-nitrobenzene: bromo와 nitro가 1,3 위치인 meta 이치환 벤젠이다. 같은 위치 번호 집합에서는 알파벳순 bromo에 1번을 준다.
 22.4 작용기|65|높음|Why is the boiling point of methanol much higher than that of ethane?|methanol의 끓는점이 ethane보다 훨씬 높은 이유는?|Hydrogen bonding: methanol의 O–H는 분자 간 수소 결합을 형성하지만 ethane은 분산력만 가진다. 비슷한 분자량이라도 끓는점 차이가 커진다.
 22.6 천연 고분자|104|보통|What is a random coil region in a protein?|단백질의 random coil 영역은?|Random coil: α-helix나 β-sheet처럼 규칙적으로 반복되지 않는 사슬 영역이다. 유연한 굽힘을 만들 수 있으며 무조건 기능이 없는 것은 아니다.
-22.6 천연 고분자|124|높음|What are the components of adenosine monophosphate (AMP)?|AMP를 이루는 세 성분은?|AMP: adenine 염기, ribose 당, 인산기 한 개로 이루어진 nucleotide이다. 해당 deoxy 형태에서는 당의 2′-OH가 2′-H로 바뀐다.`;
+22.6 천연 고분자|124|높음|What are the components of adenosine monophosphate (AMP)?|AMP를 이루는 세 성분은?|AMP: adenine 염기, ribose 당, 인산기 한 개로 이루어진 nucleotide이다. 해당 deoxy 형태에서는 당의 2′-OH가 2′-H로 바뀐다.
+22.1 알케인|17|보통|What is the condensed structure of 2-methylpentane?|2-methylpentane의 축약 구조식은?|2-Methylpentane: CH₃–CH(CH₃)–CH₂–CH₂–CH₃. 가장 긴 사슬은 탄소 다섯 개이고 2번 탄소에 methyl기가 있다.
+22.1 알케인|17|보통|What is the condensed structure of 3-methylpentane?|3-methylpentane의 축약 구조식은?|3-Methylpentane: CH₃–CH₂–CH(CH₃)–CH₂–CH₃. 가장 긴 사슬은 탄소 다섯 개이고 3번 탄소에 methyl기가 있다.
+22.1 알케인|17|보통|What is the condensed structure of 2,2-dimethylbutane?|2,2-dimethylbutane의 축약 구조식은?|2,2-Dimethylbutane: CH₃–C(CH₃)₂–CH₂–CH₃. butane의 2번 탄소에 methyl기가 두 개 결합한다.
+22.1 알케인|17|보통|What is the condensed structure of 2,3-dimethylbutane?|2,3-dimethylbutane의 축약 구조식은?|2,3-Dimethylbutane: CH₃–CH(CH₃)–CH(CH₃)–CH₃. butane의 2번과 3번 탄소에 methyl기가 하나씩 결합한다.
+22.1 알케인|17|보통|What is the condensed structure of hexane?|hexane의 축약 구조식은?|Hexane: CH₃–CH₂–CH₂–CH₂–CH₂–CH₃. 가지가 없는 탄소 여섯 개의 사슬이다.`;

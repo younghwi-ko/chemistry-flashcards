@@ -48,6 +48,9 @@ const definitions: Array<[string,string,string,string,string]> = [
  ['What are the three isomers of C₂H₂Br₂?','1,1-형과 cis·trans 1,2-형','1,1-형의 cis·trans와 1,2-형','1,1-형과 1,2-형 두 개뿐','cis·trans 1,2-형 두 개뿐'],
  ['How many sequences are possible if 20 distinct amino acids each occur once in a 20-residue peptide?','20!','20²','20','2²⁰'],
  ['How does ribose differ from 2-deoxyribose at the 2′ carbon?','Ribose는 2′-OH, 2-deoxyribose는 2′-H','Ribose는 2′-H, 2-deoxyribose는 2′-OH','두 당은 2′ 탄소의 치환기가 같다','Ribose에 2′ 탄소가 없다'],
+ ['How many unpaired electrons are in octahedral [CoF₆]³⁻?','4개','0개','1개','2개'],
+ ['Is [Cu(CN)₃]²⁻ paramagnetic?','반자성: Cu⁺는 d¹⁰이다','상자성: Cu²⁺는 d⁹이다','상자성: Cu⁺는 d⁹이다','반자성: Cu³⁺는 d⁸이다'],
+ ['Are strong-field and weak-field octahedral Ni²⁺ complexes paramagnetic?','둘 다 상자성, 홀전자 2개','둘 다 반자성','강한 장만 상자성','약한 장만 상자성'],
 ];
 export const quizItems:QuizItem[] = definitions.map(([question,correct,...wrong])=>{const card=cards.find(c=>c.question===question);if(!card) throw new Error(`Quiz card missing: ${question}`);return {card,correct,choices:[correct,...wrong]};});
 export function shuffle<T>(items:T[]):T[]{const out=[...items];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}return out;}

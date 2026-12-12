@@ -6,7 +6,7 @@ type VisualKey='octa'|'tetra'|'d6'|'d5high'|'d5low'|'d7high'|'d7low'|'d4high'|'d
 const groups:Record<VisualKey,string[]>={
  octa:['Which orbitals form the lower t₂g set in an octahedral field?','Which orbitals form the higher eᵍ set in an octahedral field?','How do you determine unpaired electrons in an octahedral complex?'],
  tetra:['How do orbitals split in a tetrahedral field?'],
- d6:['What are high-spin and low-spin octahedral Co³⁺ configurations?','When is an octahedral complex low spin?','When is an octahedral complex high spin?'],
+ d6:['What are high-spin and low-spin octahedral Co³⁺ configurations?','When is an octahedral complex low spin?','When is an octahedral complex high spin?','How many unpaired electrons are in octahedral [CoF₆]³⁻?'],
  d5high:['What is the high-spin octahedral d⁵ configuration?'], d5low:['What is the low-spin octahedral d⁵ configuration?'],
  d7high:['What is the high-spin octahedral d⁷ configuration?'], d7low:['What is the low-spin octahedral d⁷ configuration?'],
  d4high:['How many unpaired electrons are in high-spin [Mn(H₂O)₆]³⁺?'],d4low:['How many unpaired electrons are in low-spin [Mn(CN)₆]³⁻?','Is [Mn(CN)₆]³⁻ paramagnetic?'],
