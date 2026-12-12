@@ -15,7 +15,7 @@ const key='chemistry-flashcards-progress-v1';
 const labels:Record<Status,string>={unknown:'모름',unsure:'헷갈림',known:'암기 완료'};
 function valid(v:unknown):v is Progress{return !!v&&typeof v==='object'&&!Array.isArray(v)&&Object.values(v).every(x=>x==='unknown'||x==='unsure'||x==='known');}
 function load():{value:Progress;error:boolean}{try{const v=JSON.parse(localStorage.getItem(key)||'{}');return valid(v)?{value:v,error:false}:{value:{},error:true};}catch{return {value:{},error:true};}}
-function Formula({text}:{text:string}){return <>{text.split(/(\$[^$]+\$)/g).map((s,i)=>s.startsWith('$')&&s.endsWith('$')?<span key={i} dangerouslySetInnerHTML={{__html:katex.renderToString(s.slice(1,-1),{throwOnError:false,trust:false})}}/>:<React.Fragment key={i}>{s}</React.Fragment>)}</>;}
+function Formula({text}:{text:string}){return <>{text.split(/(\$[^$]+\$)/g).map((s,i)=>s.startsWith('$')&&s.endsWith('$')?<span key={i} dangerouslySetInnerHTML={{__html:katex.renderToString(s.slice(1,-1),{throwOnError:false,trust:false})}}/>:<React.Fragment key={i}>{s.split(/(eᵍ|t₂g)/g).map((part,j)=>part==='eᵍ'?<span key={j}>e<sub>g</sub></span>:part==='t₂g'?<span key={j}>t<sub>2g</sub></span>:part)}</React.Fragment>)}</>;}
 function App(){
  const [initial]=React.useState(load);
  const [progress,setProgress]=React.useState<Progress>(initial.value),[storageReady,setStorageReady]=React.useState(!initial.error);

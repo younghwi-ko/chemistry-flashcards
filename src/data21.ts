@@ -121,4 +121,12 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.7 생물학적 착물|77|보통|What biological roles can transition-metal complexes play?|전이 금속 착물의 생물학적 역할은?|Metal complexes: 산소 운반·저장, 전자 전달, 효소 촉매 및 의약품 등에 쓰인다.
 21.6 결정장 이론|73|높음|How many unpaired electrons are in octahedral [CoF₆]³⁻?|팔면체 [CoF₆]³⁻의 홀전자 수는?|Four unpaired electrons: Co³⁺는 d⁶이고 F⁻는 약한 장 리간드이므로 high-spin t₂g⁴eᵍ²로 배치된다. 낮은 세 오비탈에 두 개, 높은 두 오비탈에 두 개의 홀전자가 있다.
 21.6 결정장 이론|70|보통|Is [Cu(CN)₃]²⁻ paramagnetic?|[Cu(CN)₃]²⁻는 상자성인가?|Diamagnetic: CN⁻가 세 개이고 착이온 전체 전하가 −2이므로 Cu는 +1, d¹⁰이다. d 전자가 모두 짝지어져 반자성이다. 교안 70쪽 선택지 c에 해당한다.
-21.6 결정장 이론|73|보통|Are strong-field and weak-field octahedral Ni²⁺ complexes paramagnetic?|강한 장과 약한 장의 팔면체 Ni²⁺ 착물은 상자성인가?|Both are paramagnetic: Ni²⁺는 d⁸이며 팔면체에서 t₂g⁶eᵍ²이다. 두 eᵍ 오비탈에 전자가 하나씩 들어가므로 장의 세기와 무관하게 홀전자 두 개가 있다.`;
+21.6 결정장 이론|73|보통|Are strong-field and weak-field octahedral Ni²⁺ complexes paramagnetic?|강한 장과 약한 장의 팔면체 Ni²⁺ 착물은 상자성인가?|Both are paramagnetic: Ni²⁺는 d⁸이며 팔면체에서 t₂g⁶eᵍ²이다. 두 eᵍ 오비탈에 전자가 하나씩 들어가므로 장의 세기와 무관하게 홀전자 두 개가 있다.
+21.3 배위 화합물|31|높음|What is the denticity of diethylenetriamine (dien)?|diethylenetriamine(dien)의 자리수는?|Tridentate: dien은 세 질소 원자의 비공유 전자쌍으로 한 금속에 결합할 수 있는 세자리 리간드이다.
+21.3 배위 화합물|31,32|보통|What is the denticity of oxalate when it acts as a chelating ligand?|oxalate가 킬레이트로 작용할 때 자리수는?|Bidentate oxalate: C₂O₄²⁻가 두 산소 원자를 통해 한 금속에 결합하면 두자리 리간드로 작용한다.
+21.3 배위 화합물|31,32|보통|What is the donor atom in ethylenediamine (en)?|ethylenediamine(en)의 결합 원자는?|Two nitrogen donors: H₂N–CH₂–CH₂–NH₂의 두 N이 비공유 전자쌍을 제공하므로 en은 bidentate이다.
+21.3 배위 화합물|34|보통|What is the difference between nitro and nitrito ligands?|nitro와 nitrito 리간드의 차이는?|Nitro and nitrito: 같은 NO₂⁻가 N으로 결합하면 nitro, O로 결합하면 nitrito이다. 결합 원자가 달라 linkage isomerism이 가능하다.
+21.3 배위 화합물|34|보통|How can thiocyanate act as an ambidentate ligand?|thiocyanate는 어떻게 양끝 결합 리간드로 작용하는가?|Ambidentate thiocyanate: SCN⁻는 S 또는 N을 통해 배위할 수 있다. 결합 원자에 따라 linkage isomer가 된다.
+21.4 이성질체|40,48|높음|What is coordination isomerism in a salt containing complex ions?|양이온과 음이온이 모두 착이온인 염의 coordination isomerism은?|Coordination isomerism: 착양이온과 착음이온 사이에 리간드가 서로 바뀌어 결합 연결이 달라지는 구조 이성질 현상이다. 교안 40쪽의 착물과 반대 이온이 바뀌는 예는 보통 ionization isomerism으로 구분한다.
+21.2 전이 금속 원소|17,22|보통|Why is nickel used for protective plating and alloys?|nickel이 도금과 합금에 쓰이는 이유는?|Nickel: 내식성과 전기·열전도성이 좋아 도금과 스테인리스강 등 합금에 쓰인다.
+21.3 배위 화합물|29|보통|How is the overall formation constant calculated for [Ag(NH₃)₂]⁺?|[Ag(NH₃)₂]⁺의 전체 생성 상수는 어떻게 구하는가?|Overall formation constant: Kf = K₁K₂. Ag⁺에 NH₃가 두 단계로 결합하는 각 평형 상수를 곱하며 교안 값 2.1×10³ × 8.2×10³ ≈ 1.7×10⁷이다.`;

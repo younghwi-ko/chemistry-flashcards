@@ -51,6 +51,14 @@ const definitions: Array<[string,string,string,string,string]> = [
  ['How many unpaired electrons are in octahedral [CoF₆]³⁻?','4개','0개','1개','2개'],
  ['Is [Cu(CN)₃]²⁻ paramagnetic?','반자성: Cu⁺는 d¹⁰이다','상자성: Cu²⁺는 d⁹이다','상자성: Cu⁺는 d⁹이다','반자성: Cu³⁺는 d⁸이다'],
  ['Are strong-field and weak-field octahedral Ni²⁺ complexes paramagnetic?','둘 다 상자성, 홀전자 2개','둘 다 반자성','강한 장만 상자성','약한 장만 상자성'],
+ ['What is the denticity of diethylenetriamine (dien)?','Tridentate: 세 자리','Monodentate: 한 자리','Bidentate: 두 자리','Hexadentate: 여섯 자리'],
+ ['What is the donor atom in ethylenediamine (en)?','두 질소 원자','두 산소 원자','두 탄소 원자','한 질소와 한 산소 원자'],
+ ['What is the difference between nitro and nitrito ligands?','Nitro는 N, nitrito는 O로 결합한다','Nitro는 O, nitrito는 N으로 결합한다','둘 다 N으로만 결합한다','서로 분자식이 전혀 다르다'],
+ ['How do the ring arrangements of anthracene and phenanthrene differ?','Anthracene은 일렬, phenanthrene은 굽은 세 고리','Anthracene은 굽은 세 고리, phenanthrene은 일렬','Anthracene은 두 고리, phenanthrene은 네 고리','둘은 고리 배열이 동일하다'],
+ ['What is the Fischer projection of D-mannose?','C2·C3 OH 왼쪽, C4·C5 오른쪽','C2만 왼쪽, C3·C4·C5 오른쪽','C2·C3 오른쪽, C4·C5 왼쪽','C2·C3·C4·C5 모두 오른쪽'],
+ ['What is the Fischer projection of D-ribose?','C2·C3·C4의 OH가 모두 오른쪽','C2·C3·C4의 OH가 모두 왼쪽','C2만 왼쪽, C3·C4는 오른쪽','C2는 ketone이고 C3·C4는 오른쪽'],
+ ['What is the Fischer projection of D-arabinose?','C2 OH 왼쪽, C3·C4 오른쪽','C2·C3·C4의 OH가 모두 오른쪽','C2·C3 왼쪽, C4 오른쪽','C2·C3·C4의 OH가 모두 왼쪽'],
+ ['What is the Fischer projection of D-fructose?','C2 ketone, C3 OH 왼쪽, C4·C5 오른쪽','C1 aldehyde, C2·C3 OH 왼쪽','C2 ketone, C3·C4 OH 오른쪽, C5 왼쪽','C1 aldehyde, C2·C3·C4 OH 오른쪽'],
 ];
 export const quizItems:QuizItem[] = definitions.map(([question,correct,...wrong])=>{const card=cards.find(c=>c.question===question);if(!card) throw new Error(`Quiz card missing: ${question}`);return {card,correct,choices:[correct,...wrong]};});
 export function shuffle<T>(items:T[]):T[]{const out=[...items];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}return out;}

@@ -190,4 +190,23 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.1 알케인|17|보통|What is the condensed structure of 3-methylpentane?|3-methylpentane의 축약 구조식은?|3-Methylpentane: CH₃–CH₂–CH(CH₃)–CH₂–CH₃. 가장 긴 사슬은 탄소 다섯 개이고 3번 탄소에 methyl기가 있다.
 22.1 알케인|17|보통|What is the condensed structure of 2,2-dimethylbutane?|2,2-dimethylbutane의 축약 구조식은?|2,2-Dimethylbutane: CH₃–C(CH₃)₂–CH₂–CH₃. butane의 2번 탄소에 methyl기가 두 개 결합한다.
 22.1 알케인|17|보통|What is the condensed structure of 2,3-dimethylbutane?|2,3-dimethylbutane의 축약 구조식은?|2,3-Dimethylbutane: CH₃–CH(CH₃)–CH(CH₃)–CH₃. butane의 2번과 3번 탄소에 methyl기가 하나씩 결합한다.
-22.1 알케인|17|보통|What is the condensed structure of hexane?|hexane의 축약 구조식은?|Hexane: CH₃–CH₂–CH₂–CH₂–CH₂–CH₃. 가지가 없는 탄소 여섯 개의 사슬이다.`;
+22.1 알케인|17|보통|What is the condensed structure of hexane?|hexane의 축약 구조식은?|Hexane: CH₃–CH₂–CH₂–CH₂–CH₂–CH₃. 가지가 없는 탄소 여섯 개의 사슬이다.
+22.3 방향족 화합물|38|보통|What are the structures of ortho-, meta- and para-xylene?|ortho-, meta-, para-xylene의 구조는?|Xylene: 벤젠 고리에 CH₃가 두 개 결합한 dimethylbenzene이다. 두 치환기의 위치는 ortho 1,2, meta 1,3, para 1,4이다.
+22.3 방향족 화합물|40|보통|How do the ring arrangements of anthracene and phenanthrene differ?|anthracene과 phenanthrene의 고리 배열은 어떻게 다른가?|Anthracene has three linearly fused benzene rings; phenanthrene has three angularly fused rings. 둘은 모두 C₁₄H₁₀이지만 고리 연결 방식이 다른 구조 이성질체다.
+22.4 작용기|57|보통|What functional groups are present in aspirin?|aspirin에 포함된 작용기는?|Aspirin (acetylsalicylic acid): 방향족 고리에 carboxylic acid와 ester 작용기가 결합해 있다.
+22.1 알케인|16|보통|What is the structure of an isobutyl group?|isobutyl기의 구조는?|Isobutyl (2-methylpropyl): –CH₂–CH(CH₃)₂. 분자의 나머지 부분과 결합하는 위치는 CH₂다.
+22.1 알케인|16|보통|What is the structure of a sec-butyl group?|sec-butyl기의 구조는?|sec-Butyl (butan-2-yl): –CH(CH₃)–CH₂–CH₃. 분자의 나머지 부분과 결합하는 탄소가 2차 탄소다.
+22.4 작용기|45|보통|How is methanol produced from synthesis gas?|합성 가스에서 methanol을 만드는 반응은?|Methanol synthesis: CO + 2 H₂ → CH₃OH. 일산화탄소를 수소화하며 실제 공정에는 촉매와 조건이 필요하다.
+22.6 천연 고분자|113,114|보통|What is the Fischer projection of D-mannose?|D-mannose의 Fischer 투영식은?|D-Mannose: 사슬형 aldohexose이며 C2와 C3의 OH는 왼쪽, C4와 C5의 OH는 오른쪽이다. D-glucose와 C2 epimer이다.
+22.6 천연 고분자|113,114|보통|What is the Fischer projection of D-ribose?|D-ribose의 Fischer 투영식은?|D-Ribose: 사슬형 aldopentose이며 C2, C3, C4의 OH가 모두 오른쪽이다.
+22.6 천연 고분자|113,114|보통|What is the Fischer projection of D-arabinose?|D-arabinose의 Fischer 투영식은?|D-Arabinose: 사슬형 aldopentose이며 C2의 OH는 왼쪽, C3와 C4의 OH는 오른쪽이다.
+22.6 천연 고분자|113,114|보통|What is the Fischer projection of D-fructose?|D-fructose의 Fischer 투영식은?|D-Fructose: 사슬형 ketohexose로 C2에 ketone이 있으며 C3의 OH는 왼쪽, C4와 C5의 OH는 오른쪽이다.
+22.6 천연 고분자|109|보통|What are all tripeptide sequences containing Tyr, His and Cys once each?|Tyr, His, Cys를 한 번씩 쓴 트라이펩타이드 서열 여섯 개는?|Six sequences: Tyr–His–Cys, Tyr–Cys–His, His–Tyr–Cys, His–Cys–Tyr, Cys–Tyr–His, Cys–His–Tyr. N말단에서 C말단 순서로 쓰며 3! = 6이다.
+22.5 고분자|73|보통|How can a branched polymer chain form by chain transfer?|사슬 전달로 가지 친 고분자는 어떻게 생기는가?|Chain transfer and branching: 성장 라디칼이 고분자 사슬에서 H를 떼면 사슬에 새로운 라디칼이 생긴다. 그 위치에서 단량체가 더해져 가지가 자랄 수 있다.
+22.5 고분자|82|높음|What monomer and repeat unit form polybutadiene by 1,4-addition?|1,4-첨가로 형성되는 polybutadiene의 단량체와 반복 단위는?|Polybutadiene: 1,3-butadiene CH₂=CH–CH=CH₂ → [–CH₂–CH=CH–CH₂–]ₙ. 1,4-첨가 반복 단위에는 C=C가 남는다.
+22.5 고분자|82|보통|What monomers form styrene-butadiene rubber (SBR)?|styrene-butadiene rubber의 단량체는?|Styrene-butadiene rubber (SBR): styrene과 1,3-butadiene에서 만들어지는 copolymer로 타이어 등에 사용한다.
+22.6 천연 고분자|122|보통|Which nucleobases are purines?|어떤 핵산 염기가 purine인가?|Purines: adenine(A)과 guanine(G). 두 염기는 각각 융합된 두 개의 질소 함유 고리를 가진다.
+22.6 천연 고분자|122|보통|Which nucleobases are pyrimidines?|어떤 핵산 염기가 pyrimidine인가?|Pyrimidines: cytosine(C), thymine(T), uracil(U). 각각 질소를 포함한 하나의 여섯 원자 고리를 가진다.
+22.6 천연 고분자|113,114|보통|What is the Fischer projection of D-ribulose?|D-ribulose의 Fischer 투영식은?|D-Ribulose: 사슬형 ketopentose로 C2에 ketone이 있고 C3와 C4의 OH가 오른쪽이다.
+22.4 작용기|53|낮음|Which aldehyde is responsible for the smell of cinnamon?|계피 향의 대표적인 aldehyde는?|Cinnamaldehyde: 계피의 특징적인 향에 기여하는 방향족 aldehyde이다.
+22.4 작용기|53|낮음|Which aldehyde contributes to the aroma of vanilla?|바닐라 향에 기여하는 aldehyde는?|Vanillin: aldehyde 작용기를 가진 방향족 화합물로 바닐라 향에 기여한다.`;
