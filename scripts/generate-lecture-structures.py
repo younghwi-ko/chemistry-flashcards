@@ -2,6 +2,11 @@ from pathlib import Path
 from rdkit import Chem
 from rdkit.Chem import Draw, rdMolDescriptors
 items={
+ '4-ethyl-3-5-dimethylnonane':('CCC(C)C(CC)C(C)CCCC','C13H28'),
+ '4-tert-butylheptane':('CCCC(C(C)(C)C)CCC','C11H24'),
+ '1-1-dibromoethene':('C=C(Br)Br','C2H2Br2'),
+ 'cis-1-2-dibromoethene':('Br/C=C\\Br','C2H2Br2'),
+ 'trans-1-2-dibromoethene':('Br/C=C/Br','C2H2Br2'),
  '1-isopropyl-3-methylcyclohexane':('CC(C)C1CC(C)CCC1','C10H20'),
  '1-ethyl-2-propylcyclobutane':('CCC1C(CCC)CC1','C9H18'),
  'butan-2-ol':('CC(O)CC','C4H10O'),
@@ -44,4 +49,6 @@ for name,(smiles,formula) in items.items():
 assert len({canonical[n] for n in ('anthracene','phenanthrene')})==2
 assert len({canonical[n] for n in ('o-xylene','m-xylene','p-xylene')})==3
 assert len({canonical[n] for n in ('2-methylheptane','3-methylheptane','4-methylheptane')})==3
-print('17 lecture structures: formulas and isomer uniqueness checked')
+assert len({canonical[n] for n in ('1-1-dibromoethene','cis-1-2-dibromoethene','trans-1-2-dibromoethene')})==3
+assert Chem.FindMolChiralCenters(Chem.MolFromSmiles(items['cis-1-2-dibromoethene'][0]), includeUnassigned=True) == []
+print(f'{len(items)} lecture structures: formulas and isomer uniqueness checked')

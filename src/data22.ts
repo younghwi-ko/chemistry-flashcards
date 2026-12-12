@@ -231,4 +231,5 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.1 알케인|8,10|낮음|How many constitutional isomers does decane have?|decane의 구조 이성질체는 몇 개인가?|Decane C₁₀H₂₂: 구조 이성질체 75개다.
 22.5 고분자|68,83|낮음|Which polymer has the largest share in the lecture's 2019 plastics chart?|교안의 2019년 플라스틱 생산 비율 도표에서 가장 큰 고분자는?|Polyethylene (PE): 교안의 2019년 도표에서 38%로 가장 큰 비율이다. 이 값은 해당 도표의 시점과 분류에 한정된다.
 22.6 천연 고분자|105|낮음|What does AlphaFold predict from an amino-acid sequence?|AlphaFold는 아미노산 서열에서 무엇을 예측하는가?|Protein structure prediction: AlphaFold는 아미노산 서열을 바탕으로 단백질의 3차원 구조를 예측하는 도구다. 예측은 실험 검증과 구별한다.
-22.6 천연 고분자|125,126|높음|How many hydrogen bonds are in the standard A–T and G–C base pairs?|표준 A–T와 G–C 염기쌍의 수소 결합 수는?|Base-pair hydrogen bonds: A–T는 두 개, G–C는 세 개다. 결합 개수와 염기쌍의 상보성을 함께 구별한다.`;
+22.6 천연 고분자|125,126|높음|How many hydrogen bonds are in the standard A–T and G–C base pairs?|표준 A–T와 G–C 염기쌍의 수소 결합 수는?|Base-pair hydrogen bonds: A–T는 두 개, G–C는 세 개다. 결합 개수와 염기쌍의 상보성을 함께 구별한다.
+22.4 작용기|64|보통|Which is chiral among dimethylamine, dichloromethane, 2-chloropropane, 2-chlorobutane and 3-chloropentane?|교안의 다섯 선택지 중 키랄 분자는?|2-Chlorobutane: 2번 탄소의 네 치환기는 H, Cl, methyl, ethyl로 서로 다르다. 나머지 분자는 같은 치환기가 반복되거나 안정적인 키랄 중심이 없다.`;

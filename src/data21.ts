@@ -152,4 +152,6 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Zn?|Zn 원자의 바닥상태 전자 배치는?|Zn: [Ar] 3d¹⁰ 4s². 교안은 3d 계열 표에 포함하지만 엄격한 전이 금속 정의에서는 Zn을 제외한다.
 21.1 전이 금속|6|낮음|What is the general periodic trend in electronegativity?|전기음성도의 일반적인 주기적 경향은?|Electronegativity: 일반적으로 같은 주기에서 오른쪽으로 갈수록 증가하고 같은 족에서 아래로 갈수록 감소한다. 세부 값에는 예외가 있다.
 21.7 생물학적 착물|79|보통|What is a biological role of zinc?|아연의 생물학적 역할은?|Zinc: insulin과 다양한 효소의 구성 요소로 기능한다. 교안은 단백질 및 효소에서의 Zn의 역할을 제시한다.
-21.7 생물학적 착물|79|낮음|Which enzymes in the lecture table contain nickel?|교안 표에서 nickel을 포함하는 효소는?|Nickel: urease와 hydrogenase 등 일부 효소의 구성 금속이다.`;
+21.7 생물학적 착물|79|낮음|Which enzymes in the lecture table contain nickel?|교안 표에서 nickel을 포함하는 효소는?|Nickel: urease와 hydrogenase 등 일부 효소의 구성 금속이다.
+21.4 이성질체|48|보통|Which of coordination, linkage, geometric and optical isomerism are structural isomerism?|coordination, linkage, geometric, optical 중 구조 이성질 현상은?|Coordination and linkage isomerism: 원자 연결이 다른 structural isomers다. Geometric과 optical isomers는 연결은 같고 공간 배열이 다르다.
+21.6 결정장 이론|70|높음|Which is paramagnetic among [Zn(H₂O)₆]²⁺, low-spin [Co(NH₃)₆]³⁺, [Cu(CN)₃]²⁻ and low-spin [Mn(CN)₆]³⁻?|교안의 네 착이온 중 상자성인 것은?|Low-spin [Mn(CN)₆]³⁻: Mn³⁺는 d⁴이고 t₂g⁴에 홀전자 두 개가 있다. Zn²⁺와 Cu⁺는 d¹⁰, low-spin Co³⁺는 d⁶으로 모두 반자성이다.`;

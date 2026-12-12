@@ -15,6 +15,9 @@ const amino:Record<string,string>={glycine:'H',alanine:'CH₃',valine:'CH(CH₃)
 const hexaneIsomers=['hexane','2-methylpentane','3-methylpentane','2,2-dimethylbutane','2,3-dimethylbutane'];
 function HexaneStructures({names}:{names:string[]}){return <span className="isomer-gallery">{names.map(name=><span className="isomer-item" key={name}><img src={`${import.meta.env.BASE_URL}structures/isomer-${name}.svg`} alt={`${name}의 골격 구조식`}/><span>{name}</span></span>)}</span>}
 const lectureStructures:Record<string,string[]>={
+ 'What is the condensed structure of 4-ethyl-3,5-dimethylnonane?':['4-ethyl-3-5-dimethylnonane'],
+ 'What is the condensed structure of 4-tert-butylheptane?':['4-tert-butylheptane'],
+ 'What are the three isomers of C₂H₂Br₂?':['1-1-dibromoethene','cis-1-2-dibromoethene','trans-1-2-dibromoethene'],
  'What are naphthalene, anthracene and phenanthrene?':['naphthalene','anthracene','phenanthrene'],
  'How do the ring arrangements of anthracene and phenanthrene differ?':['anthracene','phenanthrene'],
  'What are the structures of ortho-, meta- and para-xylene?':['o-xylene','m-xylene','p-xylene'],

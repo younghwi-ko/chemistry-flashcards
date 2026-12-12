@@ -1,6 +1,6 @@
 # 일반화학 플래시카드
 
-React, TypeScript, Vite 기반 정적 학습 화면입니다. 제공된 Ch21_2026.pdf와 Ch22_2026.pdf의 전체 217페이지를 대조해 387개 카드를 작성하고 핵심 그림과 연습문제를 추가했습니다. 페이지는 PDF 뷰어에서 세는 실제 페이지 번호입니다. 모든 그림·구조식과 연습문제를 빠짐없이 검증한 완전판은 아니며, 제공받은 두 PDF는 수정 교안이며, 과제 해설은 제공되지 않아 반영하지 못했습니다. 강의 PDF 원본은 저장소에 포함하지 않습니다.
+React, TypeScript, Vite 기반 정적 학습 화면입니다. 제공된 Ch21_2026.pdf와 Ch22_2026.pdf의 전체 217페이지를 검토해 390개 카드를 작성하고 핵심 그림과 연습문제를 추가했습니다. 페이지는 PDF 뷰어에서 세는 실제 페이지 번호입니다. 모든 그림·구조식과 연습문제를 빠짐없이 검증한 완전판은 아니며, 제공받은 두 PDF는 수정 교안이며, 과제 해설은 제공되지 않아 반영하지 못했습니다. 강의 PDF 원본은 저장소에 포함하지 않습니다.
 
 ## 실행 및 빌드
 
@@ -20,6 +20,6 @@ GitHub Pages는 저장소 Settings → Pages → Build and deployment → Source
 
 일부 카드의 정답과 퀴즈 해설에는 교안을 참고해 직접 그린 SVG 구조식이나 d 오비탈 도표가 표시됩니다. 도식은 `src/Visual.tsx`와 `src/ExtraVisual.tsx`에서 관련 카드 질문에 연결하며, 그림마다 설명과 원본 PDF 페이지가 함께 표시됩니다. 아미노산 21종의 중성형 골격은 RDKit으로 생성했으며 입체화학은 생략했습니다. 모든 카드와 모든 교안 그림을 재현한 것은 아닙니다. 구조식 생성 코드는 `scripts/generate-amino.py`, `scripts/generate-isomers.py`, `scripts/generate-lecture-structures.py`이고 재생성할 때만 Python용 RDKit이 필요합니다.
 
-[PDF 페이지별 카드 출처 현황](docs/coverage.md)에서 직접 연결된 카드와 미연결 페이지를 확인할 수 있습니다. `python scripts/check-content.py`는 카드 형식, 페이지 범위, 기존 카드 ID 및 퀴즈 연결을 검사합니다.
+[교안 대조표](docs/reconciliation.md)에서 페이지별 확인 상태와 개별 대조한 연습문제를 볼 수 있습니다. [PDF 페이지별 카드 출처 현황](docs/coverage.md)은 직접 연결된 카드와 미연결 페이지를 보여 줍니다. 출처 연결은 모든 내용의 검증을 의미하지 않습니다. `python scripts/check-content.py`는 카드 형식, 페이지 범위, 기존 카드 ID 및 퀴즈 연결을 검사합니다.
 
 키보드 단축키: 좌우 방향키로 이동, 스페이스바로 정답 표시, 1·2·3으로 모름·헷갈림·암기 완료를 선택합니다.
