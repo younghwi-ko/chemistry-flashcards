@@ -25,7 +25,7 @@ const tables: [string, string, string[]][] = [
  ['22-088 22-089','포도당 중합체',['종류|주사슬|가지','Amylose|α1→4|거의 없음','Amylopectin|α1→4|α1→6','Glycogen|α1→4|더 잦은 α1→6','Cellulose|β1→4|없음']]
 ]
 const byId = new Map(tables.flatMap(([ids,title,rows]) =>
-  ids.split(' ').map(id => ['ch'+id, {title, rows}] as const)
+  ids.split(' ').map(id => ['ch'+id, {title, rows, werner:ids.startsWith('21-168 ')}] as const)
 ))
 export function ReviewTable({card}:{card:Card}) {
   const table = byId.get(card.id)
@@ -36,8 +36,9 @@ export function ReviewTable({card}:{card:Card}) {
       {table.rows.map((row,i) => {
         const cells = row.split('|')
         return <span key={row} role="row" className={i ? 'cfse-row' : 'cfse-row cfse-header'}
-          style={{gridTemplateColumns:'repeat('+cells.length+', minmax(0,1fr))',overflowWrap:'anywhere',gap:4}}>
-          {cells.map((value,j) => <span role={i?'cell':'columnheader'} key={j}>{value}</span>)}
+          style={{gridTemplateColumns:table.werner ? 'minmax(max-content, 1.7fr) 1fr 1fr' : 'repeat('+cells.length+', minmax(0,1fr))',overflowWrap:'anywhere',gap:4}}>
+          {cells.map((value,j) => <span role={i?'cell':'columnheader'} key={j}
+            style={table.werner && j===0 ? {whiteSpace:'nowrap'} : undefined}>{value}</span>)}
         </span>
       })}
     </span>
