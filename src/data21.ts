@@ -129,4 +129,27 @@ export const rows21 = `21.1 전이 금속|4|높음|What is a transition metal?|�
 21.3 배위 화합물|34|보통|How can thiocyanate act as an ambidentate ligand?|thiocyanate는 어떻게 양끝 결합 리간드로 작용하는가?|Ambidentate thiocyanate: SCN⁻는 S 또는 N을 통해 배위할 수 있다. 결합 원자에 따라 linkage isomer가 된다.
 21.4 이성질체|40,48|높음|What is coordination isomerism in a salt containing complex ions?|양이온과 음이온이 모두 착이온인 염의 coordination isomerism은?|Coordination isomerism: 착양이온과 착음이온 사이에 리간드가 서로 바뀌어 결합 연결이 달라지는 구조 이성질 현상이다. 교안 40쪽의 착물과 반대 이온이 바뀌는 예는 보통 ionization isomerism으로 구분한다.
 21.2 전이 금속 원소|17,22|보통|Why is nickel used for protective plating and alloys?|nickel이 도금과 합금에 쓰이는 이유는?|Nickel: 내식성과 전기·열전도성이 좋아 도금과 스테인리스강 등 합금에 쓰인다.
-21.3 배위 화합물|29|보통|How is the overall formation constant calculated for [Ag(NH₃)₂]⁺?|[Ag(NH₃)₂]⁺의 전체 생성 상수는 어떻게 구하는가?|Overall formation constant: Kf = K₁K₂. Ag⁺에 NH₃가 두 단계로 결합하는 각 평형 상수를 곱하며 교안 값 2.1×10³ × 8.2×10³ ≈ 1.7×10⁷이다.`;
+21.3 배위 화합물|29|보통|How is the overall formation constant calculated for [Ag(NH₃)₂]⁺?|[Ag(NH₃)₂]⁺의 전체 생성 상수는 어떻게 구하는가?|Overall formation constant: Kf = K₁K₂. Ag⁺에 NH₃가 두 단계로 결합하는 각 평형 상수를 곱하며 교안 값 2.1×10³ × 8.2×10³ ≈ 1.7×10⁷이다.
+21.6 결정장 이론|53,75|높음|What is crystal field stabilization energy (CFSE)?|결정장 안정화 에너지(CFSE)란?|Crystal field stabilization energy: 분리 전 평균 에너지를 기준으로 d 전자가 갈라진 오비탈에 배치되어 얻는 에너지 변화다. 짝지음 에너지는 별도로 고려한다.
+21.6 결정장 이론|53,75|높음|What are the octahedral crystal-field energies of one t₂g and one eᵍ electron?|팔면체 장에서 t₂g와 eᵍ 전자 하나의 에너지는?|Octahedral energies: t₂g 전자 하나는 −0.4Δₒ, eᵍ 전자 하나는 +0.6Δₒ이다. 기준은 분리 전 d 오비탈의 평균 에너지다.
+21.6 결정장 이론|75|높음|How is octahedral CFSE calculated from orbital occupancy?|팔면체 CFSE는 전자 점유수에서 어떻게 계산하는가?|Octahedral CFSE = (−0.4n(t₂g) + 0.6n(eᵍ))Δₒ. 이 값은 오비탈 에너지 합이며 전자 짝지음 에너지 P는 포함하지 않는다.
+21.6 결정장 이론|75|보통|What is the octahedral CFSE for high-spin d⁶?|팔면체 high-spin d⁶의 CFSE는?|High-spin d⁶: t₂g⁴eᵍ²이므로 CFSE = [4(−0.4)+2(0.6)]Δₒ = −0.4Δₒ. 짝지음 에너지는 제외한 값이다.
+21.6 결정장 이론|75|보통|What is the octahedral CFSE for low-spin d⁶?|팔면체 low-spin d⁶의 CFSE는?|Low-spin d⁶: t₂g⁶eᵍ⁰이므로 CFSE = 6(−0.4)Δₒ = −2.4Δₒ. 짝지음 에너지는 제외한 값이다.
+21.6 결정장 이론|75|보통|What are the high-spin and low-spin octahedral CFSE values for d⁵?|팔면체 d⁵의 high-spin과 low-spin CFSE는?|d⁵ CFSE: high spin t₂g³eᵍ²은 0, low spin t₂g⁵eᵍ⁰은 −2.0Δₒ이다. 짝지음 에너지는 포함하지 않는다.
+21.2 전이 금속 원소|18|보통|What colors does the lecture associate with aqueous vanadium oxidation states?|교안에서 수용액 속 vanadium 산화수별 색은?|Vanadium colors: V(V) VO₂⁺ 노랑, V(IV) VO²⁺ 파랑, V(III) V³⁺ 청록, V(II) V²⁺ 보라. 실제 색은 용액 조건에 따라 달라질 수 있다.
+21.2 전이 금속 원소|21|보통|Which common oxidation states appear in iron compounds?|철 화합물에서 흔한 두 산화수는?|Iron: Fe(II)와 Fe(III)가 흔하다. Fe₃O₄는 Fe(II)와 Fe(III)를 함께 포함하는 혼합 원자가 산화물이다.
+21.2 전이 금속 원소|19|보통|What colors are associated with chromate and dichromate in the lecture table?|교안 표에서 chromate와 dichromate의 색은?|Chromate CrO₄²⁻는 노랑, dichromate Cr₂O₇²⁻는 주황이다. 두 이온의 Cr 산화수는 +6이다.
+21.3 배위 화합물|31|보통|What is the structure of diethylenetriamine (dien)?|diethylenetriamine(dien)의 구조는?|Diethylenetriamine: H₂N–CH₂–CH₂–NH–CH₂–CH₂–NH₂. 세 N의 전자쌍으로 tridentate 배위가 가능하다.
+21.3 배위 화합물|31,32|높음|Which atoms of EDTA coordinate to a metal ion?|EDTA에서 어떤 원자들이 금속에 배위하는가?|EDTA: 두 아민 N과 네 카복실레이트 O가 결합하는 hexadentate ligand이다. 총 여섯 donor atom을 제공한다.
+21.8 제련|89|보통|How is carbon monoxide regenerated in the blast furnace?|고로에서 일산화 탄소는 어떻게 다시 만들어지는가?|Boudouard reaction: CO₂ + C → 2 CO. 생성된 CO는 철 산화물을 환원하는 데 참여한다.
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Sc?|Sc 원자의 바닥상태 전자 배치는?|Sc: [Ar] 3d¹ 4s². 중성 원자의 전자 배치이며 이온화 시 전자가 빠지는 순서와 구별한다.
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Ti?|Ti 원자의 바닥상태 전자 배치는?|Ti: [Ar] 3d² 4s².
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of V?|V 원자의 바닥상태 전자 배치는?|V: [Ar] 3d³ 4s².
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Mn?|Mn 원자의 바닥상태 전자 배치는?|Mn: [Ar] 3d⁵ 4s².
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Fe?|Fe 원자의 바닥상태 전자 배치는?|Fe: [Ar] 3d⁶ 4s².
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Co?|Co 원자의 바닥상태 전자 배치는?|Co: [Ar] 3d⁷ 4s².
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Ni?|Ni 원자의 바닥상태 전자 배치는?|Ni: [Ar] 3d⁸ 4s².
+21.1 전이 금속|7,8|보통|What is the ground-state electron configuration of Zn?|Zn 원자의 바닥상태 전자 배치는?|Zn: [Ar] 3d¹⁰ 4s². 교안은 3d 계열 표에 포함하지만 엄격한 전이 금속 정의에서는 Zn을 제외한다.
+21.1 전이 금속|6|낮음|What is the general periodic trend in electronegativity?|전기음성도의 일반적인 주기적 경향은?|Electronegativity: 일반적으로 같은 주기에서 오른쪽으로 갈수록 증가하고 같은 족에서 아래로 갈수록 감소한다. 세부 값에는 예외가 있다.
+21.7 생물학적 착물|79|보통|What is a biological role of zinc?|아연의 생물학적 역할은?|Zinc: insulin과 다양한 효소의 구성 요소로 기능한다. 교안은 단백질 및 효소에서의 Zn의 역할을 제시한다.
+21.7 생물학적 착물|79|낮음|Which enzymes in the lecture table contain nickel?|교안 표에서 nickel을 포함하는 효소는?|Nickel: urease와 hydrogenase 등 일부 효소의 구성 금속이다.`;

@@ -2,6 +2,23 @@ from pathlib import Path
 from rdkit import Chem
 from rdkit.Chem import Draw, rdMolDescriptors
 items={
+ '1-isopropyl-3-methylcyclohexane':('CC(C)C1CC(C)CCC1','C10H20'),
+ '1-ethyl-2-propylcyclobutane':('CCC1C(CCC)CC1','C9H18'),
+ 'butan-2-ol':('CC(O)CC','C4H10O'),
+ '3-chloropropan-1-ol':('ClCCCO','C3H7ClO'),
+ '6-bromo-2-methylhexan-2-ol':('CC(O)(C)CCCCBr','C7H15BrO'),
+ '5-ethylhept-3-yne':('CCC#CC(CC)CC','C9H16'),
+ 'vanillin':('COc1cc(C=O)ccc1O','C8H8O3'),
+ 'cinnamaldehyde':('O=CC=Cc1ccccc1','C9H8O'),
+ 'methylamine':('CN','CH5N'),
+ 'dimethylamine':('CNC','C2H7N'),
+ 'trimethylamine':('CN(C)C','C3H9N'),
+ 'aniline':('Nc1ccccc1','C6H7N'),
+ 'diphenylamine':('c1ccc(Nc2ccccc2)cc1','C12H11N'),
+ 'ethylenediamine':('NCCN','C2H8N2'),
+ 'diethylenetriamine':('NCCNCCN','C4H13N3'),
+ 'oxalate':('[O-]C(=O)C(=O)[O-]','C2O4-2'),
+ 'edta-acid':('O=C(O)CN(CC(=O)O)CCN(CC(=O)O)CC(=O)O','C10H16N2O8'),
  'adenine':('Nc1ncnc2[nH]cnc12','C5H5N5'),
  'guanine':('Nc1nc2[nH]cnc2c(=O)[nH]1','C5H5N5O'),
  'cytosine':('C1=CN=C(NC1=O)N','C4H5N3O'),

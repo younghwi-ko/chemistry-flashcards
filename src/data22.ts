@@ -209,4 +209,26 @@ export const rows22 = `22.1 알케인|6|높음|What is a hydrocarbon?|탄화수�
 22.6 천연 고분자|122|보통|Which nucleobases are pyrimidines?|어떤 핵산 염기가 pyrimidine인가?|Pyrimidines: cytosine(C), thymine(T), uracil(U). 각각 질소를 포함한 하나의 여섯 원자 고리를 가진다.
 22.6 천연 고분자|113,114|보통|What is the Fischer projection of D-ribulose?|D-ribulose의 Fischer 투영식은?|D-Ribulose: 사슬형 ketopentose로 C2에 ketone이 있고 C3와 C4의 OH가 오른쪽이다.
 22.4 작용기|53|낮음|Which aldehyde is responsible for the smell of cinnamon?|계피 향의 대표적인 aldehyde는?|Cinnamaldehyde: 계피의 특징적인 향에 기여하는 방향족 aldehyde이다.
-22.4 작용기|53|낮음|Which aldehyde contributes to the aroma of vanilla?|바닐라 향에 기여하는 aldehyde는?|Vanillin: aldehyde 작용기를 가진 방향족 화합물로 바닐라 향에 기여한다.`;
+22.4 작용기|53|낮음|Which aldehyde contributes to the aroma of vanilla?|바닐라 향에 기여하는 aldehyde는?|Vanillin: aldehyde 작용기를 가진 방향족 화합물로 바닐라 향에 기여한다.
+22.4 작용기|59|보통|What type of amine is methylamine?|methylamine은 몇 차 아민인가?|Methylamine CH₃NH₂: 질소에 탄소기가 하나 결합하므로 primary amine이다.
+22.4 작용기|59|보통|What type of amine is dimethylamine?|dimethylamine은 몇 차 아민인가?|Dimethylamine (CH₃)₂NH: 질소에 탄소기가 두 개 결합하므로 secondary amine이다.
+22.4 작용기|59|보통|What type of amine is trimethylamine?|trimethylamine은 몇 차 아민인가?|Trimethylamine (CH₃)₃N: 질소에 탄소기가 세 개 결합하므로 tertiary amine이다.
+22.4 작용기|59|보통|What is aniline?|aniline의 구조와 아민 분류는?|Aniline C₆H₅NH₂: 벤젠 고리에 NH₂가 직접 결합한 aromatic primary amine이다.
+22.4 작용기|59|보통|What is diphenylamine?|diphenylamine의 구조와 아민 분류는?|Diphenylamine (C₆H₅)₂NH: 질소에 두 phenyl기가 결합한 aromatic secondary amine이다.
+22.4 작용기|50|높음|Why do comparable alcohols generally boil higher than ethers?|비슷한 분자량에서 alcohol이 ether보다 보통 끓는점이 높은 이유는?|Alcohols have O–H hydrogen-bond donors: 알코올 분자끼리는 수소 결합을 형성하지만 ether 분자끼리는 O–H가 없어 같은 형태의 수소 결합을 할 수 없다.
+22.6 천연 고분자|94|높음|What is the predominant form of glycine at low pH?|낮은 pH에서 glycine의 주된 형태는?|Low-pH glycine: H₃N⁺–CH₂–COOH. 아민과 카복실기가 양성자화된 형태이며 전체 전하는 +1이다.
+22.6 천연 고분자|94|높음|What is the predominant form of glycine near neutral pH?|중성 부근에서 glycine의 주된 형태는?|Zwitterionic glycine: H₃N⁺–CH₂–COO⁻. 양전하와 음전하를 동시에 가지며 전체 전하는 0이다.
+22.6 천연 고분자|94|높음|What is the predominant form of glycine at high pH?|높은 pH에서 glycine의 주된 형태는?|High-pH glycine: H₂N–CH₂–COO⁻. 아민과 카복실기가 탈양성자화된 형태이며 전체 전하는 −1이다.
+22.6 천연 고분자|107|보통|How do reducing and oxidizing agents change disulfide bonds in a hair perm?|파마에서 환원제와 산화제는 이황화 결합을 어떻게 바꾸는가?|Hair perm: 환원제가 keratin의 S–S 결합을 두 –SH로 끊고 모양을 바꾼 후 산화제가 새로운 S–S 결합을 형성한다.
+22.3 방향족 화합물|37|보통|What is the product of benzene chlorination with Cl₂ and FeCl₃?|benzene과 Cl₂가 FeCl₃ 존재하에 반응하면?|Aromatic substitution: C₆H₆ + Cl₂ → C₆H₅Cl + HCl. benzene의 H 하나가 Cl로 치환되어 chlorobenzene이 생성된다.
+22.3 방향족 화합물|37|보통|What is the product of benzene nitration?|benzene의 nitration 생성물은?|Nitrobenzene: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O. 황산이 관여하는 친전자성 방향족 치환이다.
+22.1 알케인|31|보통|What is the first chlorination product of methane under light?|빛을 쪼인 methane의 첫 염소 치환 생성물은?|Chloromethane: CH₄ + Cl₂ → CH₃Cl + HCl. 빛은 라디칼 치환의 개시를 돕는다.
+22.1 알케인|32|보통|What is produced by dehydrogenation of ethane?|ethane의 탈수소 생성물은?|Ethene and hydrogen: CH₃CH₃ → CH₂=CH₂ + H₂. 수소가 빠지면서 C=C가 형성된다.
+22.2 알켄과 알카인|33|보통|What is produced by hydrogenation of propene?|propene의 수소화 생성물은?|Propane: CH₃CH=CH₂ + H₂ → CH₃CH₂CH₃. Ni, Pd 또는 Pt 촉매에서 이중결합에 수소가 첨가된다.
+22.1 알케인|8,10|낮음|How many constitutional isomers does heptane have?|heptane의 구조 이성질체는 몇 개인가?|Heptane C₇H₁₆: 구조 이성질체 9개다.
+22.1 알케인|8,10|낮음|How many constitutional isomers does octane have?|octane의 구조 이성질체는 몇 개인가?|Octane C₈H₁₈: 구조 이성질체 18개다. 교안 19쪽은 이 중 주사슬이 heptane인 것만 묻는다.
+22.1 알케인|8,10|낮음|How many constitutional isomers does nonane have?|nonane의 구조 이성질체는 몇 개인가?|Nonane C₉H₂₀: 구조 이성질체 35개다.
+22.1 알케인|8,10|낮음|How many constitutional isomers does decane have?|decane의 구조 이성질체는 몇 개인가?|Decane C₁₀H₂₂: 구조 이성질체 75개다.
+22.5 고분자|68,83|낮음|Which polymer has the largest share in the lecture's 2019 plastics chart?|교안의 2019년 플라스틱 생산 비율 도표에서 가장 큰 고분자는?|Polyethylene (PE): 교안의 2019년 도표에서 38%로 가장 큰 비율이다. 이 값은 해당 도표의 시점과 분류에 한정된다.
+22.6 천연 고분자|105|낮음|What does AlphaFold predict from an amino-acid sequence?|AlphaFold는 아미노산 서열에서 무엇을 예측하는가?|Protein structure prediction: AlphaFold는 아미노산 서열을 바탕으로 단백질의 3차원 구조를 예측하는 도구다. 예측은 실험 검증과 구별한다.
+22.6 천연 고분자|125,126|높음|How many hydrogen bonds are in the standard A–T and G–C base pairs?|표준 A–T와 G–C 염기쌍의 수소 결합 수는?|Base-pair hydrogen bonds: A–T는 두 개, G–C는 세 개다. 결합 개수와 염기쌍의 상보성을 함께 구별한다.`;

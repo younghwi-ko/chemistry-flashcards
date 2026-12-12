@@ -59,6 +59,13 @@ const definitions: Array<[string,string,string,string,string]> = [
  ['What is the Fischer projection of D-ribose?','C2·C3·C4의 OH가 모두 오른쪽','C2·C3·C4의 OH가 모두 왼쪽','C2만 왼쪽, C3·C4는 오른쪽','C2는 ketone이고 C3·C4는 오른쪽'],
  ['What is the Fischer projection of D-arabinose?','C2 OH 왼쪽, C3·C4 오른쪽','C2·C3·C4의 OH가 모두 오른쪽','C2·C3 왼쪽, C4 오른쪽','C2·C3·C4의 OH가 모두 왼쪽'],
  ['What is the Fischer projection of D-fructose?','C2 ketone, C3 OH 왼쪽, C4·C5 오른쪽','C1 aldehyde, C2·C3 OH 왼쪽','C2 ketone, C3·C4 OH 오른쪽, C5 왼쪽','C1 aldehyde, C2·C3·C4 OH 오른쪽'],
+ ['What are the octahedral crystal-field energies of one t₂g and one eᵍ electron?','t₂g: −0.4Δₒ, eᵍ: +0.6Δₒ','t₂g: +0.6Δₒ, eᵍ: −0.4Δₒ','둘 다 −0.4Δₒ','둘 다 +0.6Δₒ'],
+ ['What is the octahedral CFSE for high-spin d⁶?','−0.4Δₒ','−2.4Δₒ','0','+0.4Δₒ'],
+ ['What is the octahedral CFSE for low-spin d⁶?','−2.4Δₒ','−0.4Δₒ','0','+2.4Δₒ'],
+ ['What type of amine is methylamine?','Primary amine','Secondary amine','Tertiary amine','Amide'],
+ ['What type of amine is dimethylamine?','Secondary amine','Primary amine','Tertiary amine','Amide'],
+ ['What type of amine is trimethylamine?','Tertiary amine','Secondary amine','Primary amine','Amide'],
+ ['What is the predominant form of glycine near neutral pH?','H₃N⁺–CH₂–COO⁻','H₃N⁺–CH₂–COOH','H₂N–CH₂–COO⁻','H₂N–CH₂–COOH만 존재'],
 ];
 export const quizItems:QuizItem[] = definitions.map(([question,correct,...wrong])=>{const card=cards.find(c=>c.question===question);if(!card) throw new Error(`Quiz card missing: ${question}`);return {card,correct,choices:[correct,...wrong]};});
 export function shuffle<T>(items:T[]):T[]{const out=[...items];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}return out;}
